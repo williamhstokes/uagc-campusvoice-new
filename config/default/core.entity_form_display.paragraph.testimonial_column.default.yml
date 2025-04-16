@@ -1,0 +1,68 @@
+uuid: 0597fe64-3bc2-4c65-b3e2-43d2471ddf60
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.testimonial_column.field_degree
+    - field.field.paragraph.testimonial_column.field_testimonial_content
+    - field.field.paragraph.testimonial_column.field_testimonial_location
+    - field.field.paragraph.testimonial_column.field_testimonial_name
+    - field.field.paragraph.testimonial_column.field_testimonial_picture
+    - image.style.thumbnail
+    - paragraphs.paragraphs_type.testimonial_column
+  module:
+    - image
+id: paragraph.testimonial_column.default
+targetEntityType: paragraph
+bundle: testimonial_column
+mode: default
+content:
+  field_degree:
+    type: string_textarea
+    weight: 4
+    region: content
+    settings:
+      rows: 5
+      placeholder: ''
+    third_party_settings: {  }
+  field_testimonial_content:
+    type: string_textarea
+    weight: 3
+    region: content
+    settings:
+      rows: 5
+      placeholder: ''
+    third_party_settings: {  }
+  field_testimonial_location:
+    type: string_textarea
+    weight: 1
+    region: content
+    settings:
+      rows: 5
+      placeholder: ''
+    third_party_settings: {  }
+  field_testimonial_name:
+    type: string_textarea
+    weight: 0
+    region: content
+    settings:
+      rows: 5
+      placeholder: ''
+    third_party_settings: {  }
+  field_testimonial_picture:
+    type: image_image
+    weight: 2
+    region: content
+    settings:
+      progress_indicator: throbber
+      preview_image_style: thumbnail
+    third_party_settings: {  }
+  status:
+    type: boolean_checkbox
+    weight: 5
+    region: content
+    settings:
+      display_label: true
+    third_party_settings: {  }
+hidden:
+  created: true

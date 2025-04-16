@@ -1,0 +1,42 @@
+uuid: e006d2f7-94c2-4d22-ab3f-3866b1b7c3c1
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.success_stories_profile_header.field_header_text
+    - field.field.paragraph.success_stories_profile_header.field_image
+    - field.field.paragraph.success_stories_profile_header.field_success_stories_degrees
+    - paragraphs.paragraphs_type.success_stories_profile_header
+  module:
+    - entity_reference_revisions
+id: paragraph.success_stories_profile_header.default
+targetEntityType: paragraph
+bundle: success_stories_profile_header
+mode: default
+content:
+  field_header_text:
+    type: string
+    label: hidden
+    settings:
+      link_to_entity: false
+    third_party_settings: {  }
+    weight: 1
+    region: content
+  field_image:
+    type: entity_reference_label
+    label: above
+    settings:
+      link: true
+    third_party_settings: {  }
+    weight: 3
+    region: content
+  field_success_stories_degrees:
+    type: entity_reference_revisions_entity_view
+    label: hidden
+    settings:
+      view_mode: default
+      link: ''
+    third_party_settings: {  }
+    weight: 2
+    region: content
+hidden: {  }

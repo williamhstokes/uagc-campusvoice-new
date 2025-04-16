@@ -1,0 +1,19 @@
+uuid: 076c8cdc-3086-4a9b-a27c-549521d28105
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_time
+    - paragraphs.paragraphs_type.degree_finder_fields
+id: paragraph.degree_finder_fields.field_time
+field_name: field_time
+entity_type: paragraph
+bundle: degree_finder_fields
+label: Time
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

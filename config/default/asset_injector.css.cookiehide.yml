@@ -1,0 +1,15 @@
+uuid: ac1cb3fb-429f-4f93-abed-2b286ff351a2
+langcode: en
+status: true
+dependencies: {  }
+id: cookiehide
+label: cookiehide
+code: |-
+  a.ot-sdk-show-settings{
+  	display: none!important;
+  }
+media: all
+preprocess: true
+conditions: {  }
+contexts: {  }
+conditions_require_all: true

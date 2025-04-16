@@ -1,0 +1,21 @@
+uuid: fd77b700-16b3-4fb1-820a-3cadfa528fdf
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_wysiwyg
+    - paragraphs.paragraphs_type.scholarship_banner
+  module:
+    - text
+id: paragraph.scholarship_banner.field_wysiwyg
+field_name: field_wysiwyg
+entity_type: paragraph
+bundle: scholarship_banner
+label: WYSIWYG
+description: ''
+required: true
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: text_long

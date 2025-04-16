@@ -1,0 +1,139 @@
+uuid: 8f524963-75e6-401a-b7bb-4147e13c357a
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.node.zes_pages.field_alternate_phone_number
+    - field.field.node.zes_pages.field_brand_portal_page
+    - field.field.node.zes_pages.field_clientdocumentid
+    - field.field.node.zes_pages.field_degrees
+    - field.field.node.zes_pages.field_disable_hztl_metatag
+    - field.field.node.zes_pages.field_do_not_show_in_search
+    - field.field.node.zes_pages.field_dynamic_phone_numbers
+    - field.field.node.zes_pages.field_exclude_in_partner_search
+    - field.field.node.zes_pages.field_feature_spaces_paragraphs
+    - field.field.node.zes_pages.field_form_id_class
+    - field.field.node.zes_pages.field_hide_modal_form
+    - field.field.node.zes_pages.field_hide_sidebar_journey
+    - field.field.node.zes_pages.field_hztl_metadata_content
+    - field.field.node.zes_pages.field_include_in_partner_search
+    - field.field.node.zes_pages.field_interest
+    - field.field.node.zes_pages.field_meta_tag
+    - field.field.node.zes_pages.field_old_id
+    - field.field.node.zes_pages.field_paragraphs
+    - field.field.node.zes_pages.field_revisionid
+    - field.field.node.zes_pages.field_salesforce_id
+    - field.field.node.zes_pages.field_schemajson
+    - field.field.node.zes_pages.field_set_as_thank_you_page
+    - field.field.node.zes_pages.field_show_paid_footer
+    - field.field.node.zes_pages.field_sourceid
+    - field.field.node.zes_pages.field_summary
+    - field.field.node.zes_pages.field_switch_column_order
+    - field.field.node.zes_pages.field_use_new_menu
+    - field.field.node.zes_pages.field_use_sticky_sidebar
+    - node.type.zes_pages
+  module:
+    - entity_reference_revisions
+    - metatag
+    - user
+id: node.zes_pages.default
+targetEntityType: node
+bundle: zes_pages
+mode: default
+content:
+  content_moderation_control:
+    settings: {  }
+    third_party_settings: {  }
+    weight: 0
+    region: content
+  field_disable_hztl_metatag:
+    type: boolean
+    label: above
+    settings:
+      format: default
+      format_custom_false: ''
+      format_custom_true: ''
+    third_party_settings: {  }
+    weight: 7
+    region: content
+  field_feature_spaces_paragraphs:
+    type: entity_reference_revisions_entity_view
+    label: above
+    settings:
+      view_mode: default
+      link: ''
+    third_party_settings: {  }
+    weight: 1
+    region: content
+  field_hztl_metadata_content:
+    type: string
+    label: above
+    settings:
+      link_to_entity: false
+    third_party_settings: {  }
+    weight: 8
+    region: content
+  field_meta_tag:
+    type: metatag_empty_formatter
+    label: above
+    settings: {  }
+    third_party_settings: {  }
+    weight: 3
+    region: content
+  field_paragraphs:
+    type: entity_reference_revisions_entity_view
+    label: above
+    settings:
+      view_mode: default
+      link: ''
+    third_party_settings: {  }
+    weight: 2
+    region: content
+  field_salesforce_id:
+    type: string
+    label: hidden
+    settings:
+      link_to_entity: false
+    third_party_settings: {  }
+    weight: 6
+    region: content
+  field_schemajson:
+    type: basic_string
+    label: hidden
+    settings: {  }
+    third_party_settings: {  }
+    weight: 9
+    region: content
+  field_summary:
+    type: basic_string
+    label: hidden
+    settings: {  }
+    third_party_settings: {  }
+    weight: 5
+    region: content
+  links:
+    settings: {  }
+    third_party_settings: {  }
+    weight: 4
+    region: content
+hidden:
+  field_alternate_phone_number: true
+  field_brand_portal_page: true
+  field_clientdocumentid: true
+  field_degrees: true
+  field_do_not_show_in_search: true
+  field_dynamic_phone_numbers: true
+  field_exclude_in_partner_search: true
+  field_form_id_class: true
+  field_hide_modal_form: true
+  field_hide_sidebar_journey: true
+  field_include_in_partner_search: true
+  field_interest: true
+  field_old_id: true
+  field_revisionid: true
+  field_set_as_thank_you_page: true
+  field_show_paid_footer: true
+  field_sourceid: true
+  field_switch_column_order: true
+  field_use_new_menu: true
+  field_use_sticky_sidebar: true

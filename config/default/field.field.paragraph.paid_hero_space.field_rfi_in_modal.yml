@@ -1,0 +1,23 @@
+uuid: 7f08b019-327e-4487-9bdb-e296f21fe07a
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_rfi_in_modal
+    - paragraphs.paragraphs_type.paid_hero_space
+id: paragraph.paid_hero_space.field_rfi_in_modal
+field_name: field_rfi_in_modal
+entity_type: paragraph
+bundle: paid_hero_space
+label: 'RFI In Modal'
+description: ''
+required: false
+translatable: true
+default_value:
+  -
+    value: 0
+default_value_callback: ''
+settings:
+  on_label: 'On'
+  off_label: 'Off'
+field_type: boolean

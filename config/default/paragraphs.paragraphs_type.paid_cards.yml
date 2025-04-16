@@ -1,0 +1,10 @@
+uuid: 7a7c179a-f93f-4da4-b43e-6e97c9dcc596
+langcode: en
+status: true
+dependencies: {  }
+id: paid_cards
+label: '3 Degree Cards'
+icon_uuid: null
+icon_default: null
+description: ''
+behavior_plugins: {  }

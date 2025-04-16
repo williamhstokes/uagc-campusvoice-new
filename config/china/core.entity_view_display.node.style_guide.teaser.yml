@@ -1,0 +1,21 @@
+uuid: e942dd9b-2ada-449f-bd4f-c11a5b583954
+langcode: en
+status: true
+dependencies:
+  config:
+    - core.entity_view_mode.node.teaser
+    - node.type.style_guide
+  module:
+    - user
+id: node.style_guide.teaser
+targetEntityType: node
+bundle: style_guide
+mode: teaser
+content:
+  links:
+    settings: {  }
+    third_party_settings: {  }
+    weight: 100
+    region: content
+hidden:
+  langcode: true

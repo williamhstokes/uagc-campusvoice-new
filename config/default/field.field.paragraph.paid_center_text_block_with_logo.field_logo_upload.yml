@@ -1,0 +1,29 @@
+uuid: b104357e-c2d6-4af8-82fa-37584ea0c96b
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_logo_upload
+    - media.type.image
+    - paragraphs.paragraphs_type.paid_center_text_block_with_logo
+id: paragraph.paid_center_text_block_with_logo.field_logo_upload
+field_name: field_logo_upload
+entity_type: paragraph
+bundle: paid_center_text_block_with_logo
+label: 'Center Text Block Logo Upload'
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:media'
+  handler_settings:
+    target_bundles:
+      image: image
+    sort:
+      field: _none
+      direction: ASC
+    auto_create: false
+    auto_create_bundle: ''
+field_type: entity_reference

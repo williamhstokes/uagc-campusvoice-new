@@ -1,0 +1,10 @@
+uuid: 5cb4d7fe-e509-4372-8b1b-1a28835dae17
+langcode: en
+status: true
+dependencies: {  }
+id: dynamic_phone_number_config
+label: 'Dynamic Phone Number Config'
+icon_uuid: null
+icon_default: null
+description: ''
+behavior_plugins: {  }

@@ -1,0 +1,21 @@
+uuid: ea5b7749-d564-4839-a9db-a338f0e65bcd
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_text_align
+    - paragraphs.paragraphs_type.accordion_faq
+  module:
+    - options
+id: paragraph.accordion_faq.field_text_align
+field_name: field_text_align
+entity_type: paragraph
+bundle: accordion_faq
+label: 'Text Align'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: list_string

@@ -1,0 +1,21 @@
+uuid: 526627bb-374e-45f0-a1ab-d24743b27359
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_paid_card_icon
+    - paragraphs.paragraphs_type.paid_card
+  module:
+    - options
+id: paragraph.paid_card.field_paid_card_icon
+field_name: field_paid_card_icon
+entity_type: paragraph
+bundle: paid_card
+label: 'Paid Card Icon'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: list_string

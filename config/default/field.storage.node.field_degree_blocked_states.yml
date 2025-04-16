@@ -1,0 +1,20 @@
+uuid: eb7ec908-aa8a-475e-b523-e71616b0ef28
+langcode: en
+status: true
+dependencies:
+  module:
+    - node
+    - taxonomy
+id: node.field_degree_blocked_states
+field_name: field_degree_blocked_states
+entity_type: node
+type: entity_reference
+settings:
+  target_type: taxonomy_term
+module: core
+locked: false
+cardinality: -1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

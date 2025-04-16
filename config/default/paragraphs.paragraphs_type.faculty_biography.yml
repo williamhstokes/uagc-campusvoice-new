@@ -1,0 +1,10 @@
+uuid: 3a2681bc-1c46-439d-b38f-831bbaae7603
+langcode: en
+status: true
+dependencies: {  }
+id: faculty_biography
+label: 'Faculty Biography'
+icon_uuid: null
+icon_default: null
+description: ''
+behavior_plugins: {  }

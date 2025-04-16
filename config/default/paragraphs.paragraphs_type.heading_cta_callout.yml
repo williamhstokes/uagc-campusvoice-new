@@ -1,0 +1,10 @@
+uuid: ace9e362-49fb-4ad9-814d-343a6bda79f7
+langcode: en
+status: true
+dependencies: {  }
+id: heading_cta_callout
+label: 'ZES Heading cta callout'
+icon_uuid: null
+icon_default: null
+description: ''
+behavior_plugins: {  }

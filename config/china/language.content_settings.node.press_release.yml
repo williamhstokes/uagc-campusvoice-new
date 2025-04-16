@@ -1,0 +1,18 @@
+uuid: 5993e145-10d6-4e3e-ad27-7bd3359976cb
+langcode: zh-hant
+status: true
+dependencies:
+  config:
+    - node.type.press_release
+  module:
+    - content_translation
+third_party_settings:
+  content_translation:
+    enabled: true
+    bundle_settings:
+      untranslatable_fields_hide: '1'
+id: node.press_release
+target_entity_type_id: node
+target_bundle: press_release
+default_langcode: site_default
+language_alterable: true

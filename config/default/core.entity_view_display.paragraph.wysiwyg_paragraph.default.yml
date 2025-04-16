@@ -1,0 +1,75 @@
+uuid: 3ffa35ea-19e6-4688-b36c-eaca127d5721
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.wysiwyg_paragraph.field_emphases_term
+    - field.field.paragraph.wysiwyg_paragraph.field_footnotes_used
+    - field.field.paragraph.wysiwyg_paragraph.field_show_tldr_button
+    - field.field.paragraph.wysiwyg_paragraph.field_summary_paragraph
+    - field.field.paragraph.wysiwyg_paragraph.field_update_global_padding
+    - field.field.paragraph.wysiwyg_paragraph.field_use_large_text_on_summary
+    - field.field.paragraph.wysiwyg_paragraph.field_wysiwyg
+    - paragraphs.paragraphs_type.wysiwyg_paragraph
+  module:
+    - options
+    - text
+id: paragraph.wysiwyg_paragraph.default
+targetEntityType: paragraph
+bundle: wysiwyg_paragraph
+mode: default
+content:
+  field_emphases_term:
+    type: entity_reference_label
+    label: above
+    settings:
+      link: true
+    third_party_settings: {  }
+    weight: 5
+    region: content
+  field_show_tldr_button:
+    type: boolean
+    label: hidden
+    settings:
+      format: boolean
+      format_custom_false: ''
+      format_custom_true: ''
+    third_party_settings: {  }
+    weight: 0
+    region: content
+  field_summary_paragraph:
+    type: text_default
+    label: hidden
+    settings: {  }
+    third_party_settings: {  }
+    weight: 2
+    region: content
+  field_update_global_padding:
+    type: list_default
+    label: hidden
+    settings: {  }
+    third_party_settings: {  }
+    weight: 4
+    region: content
+  field_use_large_text_on_summary:
+    type: boolean
+    label: hidden
+    settings:
+      format: boolean
+      format_custom_false: ''
+      format_custom_true: ''
+    third_party_settings: {  }
+    weight: 1
+    region: content
+  field_wysiwyg:
+    type: text_default
+    label: hidden
+    settings: {  }
+    third_party_settings: {  }
+    weight: 3
+    region: content
+hidden:
+  field_bg_class: true
+  field_footnotes_used: true
+  field_jumplink_label: true
+  field_remove_padding: true

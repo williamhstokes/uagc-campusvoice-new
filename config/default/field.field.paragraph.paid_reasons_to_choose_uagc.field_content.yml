@@ -1,0 +1,21 @@
+uuid: 84a2d30b-dcb1-4dc2-b4fb-0f68e926d02e
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_content
+    - paragraphs.paragraphs_type.paid_reasons_to_choose_uagc
+  module:
+    - text
+id: paragraph.paid_reasons_to_choose_uagc.field_content
+field_name: field_content
+entity_type: paragraph
+bundle: paid_reasons_to_choose_uagc
+label: 'Paid Reasons to Choose Content'
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: text_long

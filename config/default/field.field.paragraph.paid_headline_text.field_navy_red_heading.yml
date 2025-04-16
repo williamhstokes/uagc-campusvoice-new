@@ -1,0 +1,75 @@
+uuid: 6f50bce1-ba97-47ac-8216-78a850f88438
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_navy_red_heading
+    - paragraphs.paragraphs_type.navy_blue_heading
+    - paragraphs.paragraphs_type.paid_headline_text
+    - paragraphs.paragraphs_type.red_heading
+  module:
+    - entity_reference_revisions
+id: paragraph.paid_headline_text.field_navy_red_heading
+field_name: field_navy_red_heading
+entity_type: paragraph
+bundle: paid_headline_text
+label: 'Navy/Red Heading'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:paragraph'
+  handler_settings:
+    target_bundles:
+      red_heading: red_heading
+      navy_blue_heading: navy_blue_heading
+    negate: 0
+    target_bundles_drag_drop:
+      featured_posts:
+        weight: -30
+        enabled: false
+      floating_image_text:
+        weight: -29
+        enabled: false
+      navy_blue_heading:
+        weight: -27
+        enabled: true
+      paid_card:
+        weight: -26
+        enabled: false
+      paid_cards:
+        weight: -25
+        enabled: false
+      paid_headline_text:
+        weight: -31
+        enabled: false
+      paid_text_banner:
+        weight: -24
+        enabled: false
+      paid_two_column:
+        weight: -23
+        enabled: false
+      red_heading:
+        weight: -28
+        enabled: true
+      success_stories_profile_header:
+        weight: -22
+        enabled: false
+      success_stories_profile_header_d:
+        weight: -21
+        enabled: false
+      success_stories_sidebar_quote:
+        weight: -20
+        enabled: false
+      success_stories_video_section:
+        weight: -19
+        enabled: false
+      success_story_profile_video:
+        weight: -18
+        enabled: false
+      wysiwyg_paragraph:
+        weight: -17
+        enabled: false
+field_type: entity_reference_revisions

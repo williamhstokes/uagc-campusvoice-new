@@ -1,0 +1,22 @@
+uuid: 995d29fb-a47a-4bbe-95da-a5b6ff71a020
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.faculty_biography.field_content
+    - paragraphs.paragraphs_type.faculty_biography
+  module:
+    - text
+id: paragraph.faculty_biography.default
+targetEntityType: paragraph
+bundle: faculty_biography
+mode: default
+content:
+  field_content:
+    type: text_default
+    label: hidden
+    settings: {  }
+    third_party_settings: {  }
+    weight: 0
+    region: content
+hidden: {  }

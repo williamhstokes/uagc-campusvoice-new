@@ -1,0 +1,4 @@
+variants:
+  google-news:
+    label: 'Google News'
+    weight: 0

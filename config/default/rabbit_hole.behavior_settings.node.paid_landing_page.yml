@@ -1,0 +1,13 @@
+uuid: 5cf7cdb4-70b9-4cf6-af3e-9ab563ec5c5c
+langcode: en
+status: true
+dependencies:
+  config:
+    - node.type.paid_landing_page
+id: node.paid_landing_page
+targetEntityType: node
+bundle: paid_landing_page
+action: display_page
+no_bypass: false
+bypass_message: false
+configuration: {  }

@@ -1,0 +1,23 @@
+uuid: 1bd70c9b-bbda-4314-89e6-bac4f2d9eef3
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_hide_modal_form
+    - node.type.zes_pages
+id: node.zes_pages.field_hide_modal_form
+field_name: field_hide_modal_form
+entity_type: node
+bundle: zes_pages
+label: 'Hide Modal Form'
+description: ''
+required: false
+translatable: true
+default_value:
+  -
+    value: 0
+default_value_callback: ''
+settings:
+  on_label: 'On'
+  off_label: 'Off'
+field_type: boolean

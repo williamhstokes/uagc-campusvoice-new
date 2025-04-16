@@ -1,0 +1,18 @@
+uuid: e9101322-e121-4e12-92d3-c57a6cfde518
+langcode: zh-hant
+status: true
+dependencies:
+  config:
+    - paragraphs.paragraphs_type.countdown_banner_date_text
+  module:
+    - content_translation
+third_party_settings:
+  content_translation:
+    enabled: true
+    bundle_settings:
+      untranslatable_fields_hide: '1'
+id: paragraph.countdown_banner_date_text
+target_entity_type_id: paragraph
+target_bundle: countdown_banner_date_text
+default_langcode: site_default
+language_alterable: true

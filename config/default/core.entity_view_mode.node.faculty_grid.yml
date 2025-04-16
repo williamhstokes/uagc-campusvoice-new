@@ -1,0 +1,11 @@
+uuid: 6771422b-88f1-4bd8-a8a3-ed00df1f9a05
+langcode: en
+status: true
+dependencies:
+  module:
+    - node
+id: node.faculty_grid
+label: 'Faculty Grid'
+description: ''
+targetEntityType: node
+cache: true

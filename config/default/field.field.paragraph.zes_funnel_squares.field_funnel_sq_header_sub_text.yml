@@ -1,0 +1,19 @@
+uuid: 411a2558-ea6e-4cf7-b18d-a462ae9f5692
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_funnel_sq_header_sub_text
+    - paragraphs.paragraphs_type.zes_funnel_squares
+id: paragraph.zes_funnel_squares.field_funnel_sq_header_sub_text
+field_name: field_funnel_sq_header_sub_text
+entity_type: paragraph
+bundle: zes_funnel_squares
+label: 'Funnel Sq Header Sub Text'
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string_long

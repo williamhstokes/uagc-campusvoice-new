@@ -1,0 +1,10 @@
+uuid: 3c9a02b3-ca90-4325-8b41-91eccfd08338
+langcode: en
+status: true
+dependencies: {  }
+id: intro_block
+label: 'Intro block'
+icon_uuid: null
+icon_default: null
+description: ''
+behavior_plugins: {  }

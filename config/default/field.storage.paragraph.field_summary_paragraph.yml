@@ -1,0 +1,20 @@
+uuid: 84eb3245-56ab-47ca-bc2c-03d8b3440bca
+langcode: en
+status: true
+dependencies:
+  module:
+    - paragraphs
+    - text
+id: paragraph.field_summary_paragraph
+field_name: field_summary_paragraph
+entity_type: paragraph
+type: text
+settings:
+  max_length: 2550
+module: text
+locked: false
+cardinality: 1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

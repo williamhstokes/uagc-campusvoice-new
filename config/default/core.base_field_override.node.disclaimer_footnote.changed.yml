@@ -1,0 +1,18 @@
+uuid: f72f4dca-f5a5-489c-9b05-4a885e8c9527
+langcode: en
+status: true
+dependencies:
+  config:
+    - node.type.disclaimer_footnote
+id: node.disclaimer_footnote.changed
+field_name: changed
+entity_type: node
+bundle: disclaimer_footnote
+label: Changed
+description: 'The time that the node was last edited.'
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: changed

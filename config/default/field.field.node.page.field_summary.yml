@@ -1,0 +1,19 @@
+uuid: d9f56bb0-fa36-4207-bc38-76a48bfe861b
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_summary
+    - node.type.page
+id: node.page.field_summary
+field_name: field_summary
+entity_type: node
+bundle: page
+label: Summary
+description: 'To be used primarily for SEO purposes. Use the token node:field_summary when using this fields value as the meta description'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string_long

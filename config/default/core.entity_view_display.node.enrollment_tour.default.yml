@@ -1,0 +1,56 @@
+uuid: 6e8c9b36-efaf-47f6-9cce-b5b103633ead
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.node.enrollment_tour.field_disable_hztl_metatag
+    - field.field.node.enrollment_tour.field_hztl_metadata_content
+    - field.field.node.enrollment_tour.field_meta_tag
+    - field.field.node.enrollment_tour.field_schemajson
+    - node.type.enrollment_tour
+  module:
+    - metatag
+    - user
+id: node.enrollment_tour.default
+targetEntityType: node
+bundle: enrollment_tour
+mode: default
+content:
+  field_disable_hztl_metatag:
+    type: boolean
+    label: above
+    settings:
+      format: default
+      format_custom_false: ''
+      format_custom_true: ''
+    third_party_settings: {  }
+    weight: 102
+    region: content
+  field_hztl_metadata_content:
+    type: string
+    label: above
+    settings:
+      link_to_entity: false
+    third_party_settings: {  }
+    weight: 103
+    region: content
+  field_meta_tag:
+    type: metatag_empty_formatter
+    label: hidden
+    settings: {  }
+    third_party_settings: {  }
+    weight: 101
+    region: content
+  field_schemajson:
+    type: basic_string
+    label: hidden
+    settings: {  }
+    third_party_settings: {  }
+    weight: 104
+    region: content
+  links:
+    settings: {  }
+    third_party_settings: {  }
+    weight: 100
+    region: content
+hidden: {  }

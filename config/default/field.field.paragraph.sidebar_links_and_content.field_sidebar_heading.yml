@@ -1,0 +1,19 @@
+uuid: 47607e33-effa-4027-92aa-a6af94c6219d
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_sidebar_heading
+    - paragraphs.paragraphs_type.sidebar_links_and_content
+id: paragraph.sidebar_links_and_content.field_sidebar_heading
+field_name: field_sidebar_heading
+entity_type: paragraph
+bundle: sidebar_links_and_content
+label: 'Sidebar Heading'
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

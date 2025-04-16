@@ -1,0 +1,19 @@
+uuid: 062418b6-810a-4d36-8056-b67f5956cd91
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.media.field_old_id
+    - media.type.image
+id: media.image.field_old_id
+field_name: field_old_id
+entity_type: media
+bundle: image
+label: 'Old ID'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

@@ -1,0 +1,23 @@
+uuid: 962370c1-9284-48f7-ad7e-a978b882ca0b
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_percentage
+    - paragraphs.paragraphs_type.stats_data
+id: paragraph.stats_data.field_percentage
+field_name: field_percentage
+entity_type: paragraph
+bundle: stats_data
+label: Percentage
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  min: null
+  max: null
+  prefix: ''
+  suffix: ''
+field_type: integer

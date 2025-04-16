@@ -1,0 +1,13 @@
+uuid: 9ead51d4-6fb3-4e88-ad8e-d7bef3fb249e
+langcode: en
+status: true
+dependencies:
+  config:
+    - node.type.zes_overview
+id: node.zes_overview
+targetEntityType: node
+bundle: zes_overview
+action: display_page
+no_bypass: false
+bypass_message: false
+configuration: {  }

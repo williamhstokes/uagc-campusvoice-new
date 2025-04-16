@@ -1,0 +1,23 @@
+uuid: 29a72fc0-bb61-4161-94e8-b0e8074161f4
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_constrain_width_of_body
+    - node.type.commencement_page
+id: node.commencement_page.field_constrain_width_of_body
+field_name: field_constrain_width_of_body
+entity_type: node
+bundle: commencement_page
+label: 'Constrain Width of Body'
+description: ''
+required: false
+translatable: false
+default_value:
+  -
+    value: 0
+default_value_callback: ''
+settings:
+  on_label: 'On'
+  off_label: 'Off'
+field_type: boolean

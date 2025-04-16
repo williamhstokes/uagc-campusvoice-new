@@ -1,0 +1,19 @@
+uuid: f59b6485-218c-4fb3-8f48-d497583dbaef
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_degree_field
+    - node.type.degree
+id: node.degree.field_degree_field
+field_name: field_degree_field
+entity_type: node
+bundle: degree
+label: 'Degree Name'
+description: 'e.g. "Accounting"'
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

@@ -1,0 +1,14 @@
+uuid: 55204348-c5c8-4ee2-b392-f2dff10e07b4
+langcode: en
+status: true
+dependencies:
+  module:
+    - update
+id: cron.update
+crontab: '*/15 * * * *'
+plugin: cron
+type: update
+configuration: {  }
+provider: update
+single: false
+weight: 0

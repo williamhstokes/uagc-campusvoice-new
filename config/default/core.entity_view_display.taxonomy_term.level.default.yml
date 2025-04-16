@@ -1,0 +1,30 @@
+uuid: f32c6d8a-9200-44e4-a0bd-3cd32999a127
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.taxonomy_term.level.field_old_id
+    - taxonomy.vocabulary.level
+  module:
+    - text
+id: taxonomy_term.level.default
+targetEntityType: taxonomy_term
+bundle: level
+mode: default
+content:
+  description:
+    type: text_default
+    label: hidden
+    settings: {  }
+    third_party_settings: {  }
+    weight: 0
+    region: content
+  field_old_id:
+    type: string
+    label: above
+    settings:
+      link_to_entity: false
+    third_party_settings: {  }
+    weight: 1
+    region: content
+hidden: {  }

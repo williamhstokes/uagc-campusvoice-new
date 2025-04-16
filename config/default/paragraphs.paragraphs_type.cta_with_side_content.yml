@@ -1,0 +1,10 @@
+uuid: 70959481-03dc-40ab-893b-ee519714745a
+langcode: en
+status: true
+dependencies: {  }
+id: cta_with_side_content
+label: 'CTA With Side Content'
+icon_uuid: null
+icon_default: null
+description: ''
+behavior_plugins: {  }

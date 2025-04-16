@@ -1,0 +1,28 @@
+uuid: 9f3b0857-d559-4417-b11f-f5ed4679e9a9
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_degree_blocked_states
+    - node.type.degree
+    - taxonomy.vocabulary.state
+id: node.degree.field_degree_blocked_states
+field_name: field_degree_blocked_states
+entity_type: node
+bundle: degree
+label: 'State block restrictions'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:taxonomy_term'
+  handler_settings:
+    target_bundles:
+      state: state
+    sort:
+      field: _none
+    auto_create: false
+    auto_create_bundle: ''
+field_type: entity_reference

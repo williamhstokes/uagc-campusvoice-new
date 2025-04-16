@@ -1,0 +1,23 @@
+uuid: d2a98540-cff2-4621-a5d0-f9a1b394f903
+langcode: en
+status: true
+dependencies: {  }
+_core:
+  default_config_hash: GbwamktrK8GXKxWeEk8m8o_PWXbPj2vOiFqIANDYIEc
+id: search_form_content
+label: 'Search Form (content tab)'
+selector: 'input#edit-keys.js-regular-search'
+minChar: 3
+autoSubmit: true
+autoRedirect: true
+maxSuggestions: 5
+noResultLabel: 'No results found'
+noResultValue: '[search-phrase]'
+noResultLink: ''
+moreResultsLabel: 'View All Results'
+moreResultsValue: '[search-phrase]'
+moreResultsLink: ''
+source: 'autocompletion_callbacks_words::words_autocompletion_callback'
+theme: basic.css
+editable: true
+deletable: false

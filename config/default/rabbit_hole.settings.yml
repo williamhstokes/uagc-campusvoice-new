@@ -1,0 +1,3 @@
+enabled_entity_types:
+  - node
+  - user

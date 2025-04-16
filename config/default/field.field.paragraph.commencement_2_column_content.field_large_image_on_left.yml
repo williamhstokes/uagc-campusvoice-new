@@ -1,0 +1,23 @@
+uuid: dea566cd-82d4-46a1-b981-d8f622d03c2d
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_large_image_on_left
+    - paragraphs.paragraphs_type.commencement_2_column_content
+id: paragraph.commencement_2_column_content.field_large_image_on_left
+field_name: field_large_image_on_left
+entity_type: paragraph
+bundle: commencement_2_column_content
+label: 'Large Image on Left'
+description: ''
+required: false
+translatable: false
+default_value:
+  -
+    value: 0
+default_value_callback: ''
+settings:
+  on_label: 'On'
+  off_label: 'Off'
+field_type: boolean

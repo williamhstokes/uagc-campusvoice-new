@@ -1,0 +1,13 @@
+uuid: 2107725f-dc23-47c4-acb8-61f57ddeed7b
+langcode: en
+status: true
+dependencies:
+  config:
+    - node.type.catalog
+id: node.catalog
+targetEntityType: node
+bundle: catalog
+action: display_page
+no_bypass: false
+bypass_message: false
+configuration: {  }

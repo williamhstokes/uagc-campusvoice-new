@@ -1,0 +1,21 @@
+uuid: 978974ae-e41d-4053-8e56-082c60fac894
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_quote_content
+    - node.type.success_story_profile_page
+  module:
+    - text
+id: node.success_story_profile_page.field_quote_content
+field_name: field_quote_content
+entity_type: node
+bundle: success_story_profile_page
+label: Quote
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: text_long

@@ -1,0 +1,29 @@
+uuid: 6955656a-3bcc-41c4-9a2b-1966b26b7df0
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_degree_level
+    - paragraphs.paragraphs_type.degree_list_sidebar
+    - taxonomy.vocabulary.level
+id: paragraph.degree_list_sidebar.field_degree_level
+field_name: field_degree_level
+entity_type: paragraph
+bundle: degree_list_sidebar
+label: 'Degree Level'
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:taxonomy_term'
+  handler_settings:
+    target_bundles:
+      level: level
+    sort:
+      field: name
+      direction: asc
+    auto_create: false
+    auto_create_bundle: ''
+field_type: entity_reference

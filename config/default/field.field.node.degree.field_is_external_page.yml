@@ -1,0 +1,23 @@
+uuid: 401bd0c4-3c59-458e-8fc9-41e6ed56fb80
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_is_external_page
+    - node.type.degree
+id: node.degree.field_is_external_page
+field_name: field_is_external_page
+entity_type: node
+bundle: degree
+label: 'Is External Page'
+description: ''
+required: false
+translatable: false
+default_value:
+  -
+    value: 0
+default_value_callback: ''
+settings:
+  on_label: 'On'
+  off_label: 'Off'
+field_type: boolean

@@ -1,0 +1,22 @@
+uuid: a4d1e798-07ca-4a24-83ea-ce62703a3259
+langcode: en
+status: true
+dependencies:
+  config:
+    - block_content.type.mobile_sticky_footer_rfi
+id: block_content.mobile_sticky_footer_rfi.status
+field_name: status
+entity_type: block_content
+bundle: mobile_sticky_footer_rfi
+label: Published
+description: ''
+required: false
+translatable: false
+default_value:
+  -
+    value: 1
+default_value_callback: ''
+settings:
+  on_label: 'On'
+  off_label: 'Off'
+field_type: boolean

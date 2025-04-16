@@ -1,0 +1,20 @@
+uuid: b892840e-92e2-409c-a494-30eea4ce29fd
+langcode: en
+status: true
+dependencies:
+  module:
+    - node
+id: node.field_pr_id
+field_name: field_pr_id
+entity_type: node
+type: integer
+settings:
+  unsigned: false
+  size: normal
+module: core
+locked: false
+cardinality: 1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

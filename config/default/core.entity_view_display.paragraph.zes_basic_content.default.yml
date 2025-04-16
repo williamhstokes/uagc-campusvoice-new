@@ -1,0 +1,58 @@
+uuid: 9e90fc94-7131-4f50-b01c-f57732524596
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.zes_basic_content.field_content
+    - field.field.paragraph.zes_basic_content.field_cta
+    - field.field.paragraph.zes_basic_content.field_display_grey_background
+    - field.field.paragraph.zes_basic_content.field_headline_html
+    - field.field.paragraph.zes_basic_content.field_rfi_in_modal
+    - field.field.paragraph.zes_basic_content.field_swap_order
+    - field.field.paragraph.zes_basic_content.field_text
+    - paragraphs.paragraphs_type.zes_basic_content
+  module:
+    - link
+    - text
+id: paragraph.zes_basic_content.default
+targetEntityType: paragraph
+bundle: zes_basic_content
+mode: default
+content:
+  field_content:
+    type: text_default
+    label: hidden
+    settings: {  }
+    third_party_settings: {  }
+    weight: 1
+    region: content
+  field_cta:
+    type: link
+    label: hidden
+    settings:
+      trim_length: 80
+      url_only: false
+      url_plain: false
+      rel: ''
+      target: ''
+    third_party_settings: {  }
+    weight: 3
+    region: content
+  field_headline_html:
+    type: text_default
+    label: hidden
+    settings: {  }
+    third_party_settings: {  }
+    weight: 0
+    region: content
+  field_text:
+    type: basic_string
+    label: hidden
+    settings: {  }
+    third_party_settings: {  }
+    weight: 2
+    region: content
+hidden:
+  field_display_grey_background: true
+  field_rfi_in_modal: true
+  field_swap_order: true

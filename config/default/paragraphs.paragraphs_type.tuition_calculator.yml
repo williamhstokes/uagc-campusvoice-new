@@ -1,0 +1,10 @@
+uuid: 2da104b1-413e-4134-9367-767e387a180d
+langcode: en
+status: true
+dependencies: {  }
+id: tuition_calculator
+label: 'Tuition Calculator'
+icon_uuid: null
+icon_default: null
+description: ''
+behavior_plugins: {  }

@@ -1,0 +1,10 @@
+uuid: 1c2e31b5-a32f-4aaa-8326-d593a8e12149
+langcode: en
+status: true
+dependencies: {  }
+id: journey_steps
+label: 'Journey Steps'
+icon_uuid: null
+icon_default: null
+description: ''
+behavior_plugins: {  }

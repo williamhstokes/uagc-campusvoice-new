@@ -1,0 +1,8 @@
+uuid: 74b62243-b47f-4648-9e3a-1de001300b5c
+langcode: en
+status: true
+dependencies: {  }
+id: dual_colored_bottom_blocks
+label: 'Dual colored bottom blocks'
+revision: false
+description: ''

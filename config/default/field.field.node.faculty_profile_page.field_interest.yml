@@ -1,0 +1,29 @@
+uuid: 863b913e-8fd7-41d9-ac35-aa9696f0ae36
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_interest
+    - node.type.faculty_profile_page
+    - taxonomy.vocabulary.area_of_interest
+id: node.faculty_profile_page.field_interest
+field_name: field_interest
+entity_type: node
+bundle: faculty_profile_page
+label: Interest
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:taxonomy_term'
+  handler_settings:
+    target_bundles:
+      area_of_interest: area_of_interest
+    sort:
+      field: name
+      direction: asc
+    auto_create: false
+    auto_create_bundle: ''
+field_type: entity_reference

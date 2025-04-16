@@ -1,0 +1,18 @@
+uuid: 0a856cec-8e4a-4d63-b4ff-9b61dd8ca8b0
+langcode: zh-hant
+status: true
+dependencies:
+  config:
+    - paragraphs.paragraphs_type.zes_two_column_tab
+  module:
+    - content_translation
+third_party_settings:
+  content_translation:
+    enabled: true
+    bundle_settings:
+      untranslatable_fields_hide: '1'
+id: paragraph.zes_two_column_tab
+target_entity_type_id: paragraph
+target_bundle: zes_two_column_tab
+default_langcode: site_default
+language_alterable: true

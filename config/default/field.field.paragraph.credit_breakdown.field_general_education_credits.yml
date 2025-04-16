@@ -1,0 +1,19 @@
+uuid: fca30694-d15a-45f0-83af-7a727c4a7640
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_general_education_credits
+    - paragraphs.paragraphs_type.credit_breakdown
+id: paragraph.credit_breakdown.field_general_education_credits
+field_name: field_general_education_credits
+entity_type: paragraph
+bundle: credit_breakdown
+label: 'General Education Credits'
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

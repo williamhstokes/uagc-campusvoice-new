@@ -1,0 +1,10 @@
+uuid: 2f14f847-e9ef-4613-982a-4633a15dd6b8
+langcode: en
+status: true
+dependencies: {  }
+id: commencement_tiles
+label: 'Commencement Tiles'
+icon_uuid: null
+icon_default: null
+description: ''
+behavior_plugins: {  }

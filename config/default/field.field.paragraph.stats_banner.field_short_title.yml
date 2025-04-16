@@ -1,0 +1,19 @@
+uuid: d13e47e7-a20e-4da7-863c-5963aa862983
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_short_title
+    - paragraphs.paragraphs_type.stats_banner
+id: paragraph.stats_banner.field_short_title
+field_name: field_short_title
+entity_type: paragraph
+bundle: stats_banner
+label: 'Source Text'
+description: 'If Link field is used above, the content in this field will be ignored. Use this field if a link is not required for the source text'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

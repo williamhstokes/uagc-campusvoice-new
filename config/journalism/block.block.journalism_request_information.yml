@@ -1,0 +1,26 @@
+uuid: 038964bb-97a3-4e6a-ae76-ccad838dc187
+langcode: en
+status: false
+dependencies:
+  config:
+    - webform.webform.lead_flow_system
+  module:
+    - webform
+  theme:
+    - journalism
+id: journalism_request_information
+theme: journalism
+region: content
+weight: -7
+provider: null
+plugin: webform_block
+settings:
+  id: webform_block
+  label: 'Request Information'
+  label_display: '0'
+  provider: webform
+  webform_id: lead_flow_system
+  default_data: ''
+  redirect: false
+  lazy: false
+visibility: {  }

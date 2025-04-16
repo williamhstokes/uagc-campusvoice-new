@@ -1,0 +1,18 @@
+uuid: efa68e84-82cf-420d-9523-7d0d0d2a6ca0
+langcode: zh-hant
+status: true
+dependencies:
+  config:
+    - paragraphs.paragraphs_type.paid_text_banner
+  module:
+    - content_translation
+third_party_settings:
+  content_translation:
+    enabled: true
+    bundle_settings:
+      untranslatable_fields_hide: '1'
+id: paragraph.paid_text_banner
+target_entity_type_id: paragraph
+target_bundle: paid_text_banner
+default_langcode: site_default
+language_alterable: true

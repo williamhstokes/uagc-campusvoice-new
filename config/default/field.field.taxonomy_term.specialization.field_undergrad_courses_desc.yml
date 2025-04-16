@@ -1,0 +1,21 @@
+uuid: af41dee5-048c-4084-8abb-21f36ff454e9
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.taxonomy_term.field_undergrad_courses_desc
+    - taxonomy.vocabulary.specialization
+  module:
+    - text
+id: taxonomy_term.specialization.field_undergrad_courses_desc
+field_name: field_undergrad_courses_desc
+entity_type: taxonomy_term
+bundle: specialization
+label: 'Undergraduate Courses Desccription'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: text_long

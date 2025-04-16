@@ -1,0 +1,21 @@
+uuid: 9da4cb90-5270-4bd9-a228-35dc0c9e64ce
+langcode: en
+status: false
+dependencies:
+  theme:
+    - journalism
+id: journalism_catalogautocompletesearchform
+theme: journalism
+region: content
+weight: 0
+provider: null
+plugin: 'block_content:e09ab5f9-89fb-4e34-bee9-a40c5bc31b4c'
+settings:
+  id: 'block_content:e09ab5f9-89fb-4e34-bee9-a40c5bc31b4c'
+  label: 'Catalog Autocomplete Search Form'
+  label_display: '0'
+  provider: block_content
+  status: true
+  info: ''
+  view_mode: full
+visibility: {  }

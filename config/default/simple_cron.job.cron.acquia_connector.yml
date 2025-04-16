@@ -1,0 +1,14 @@
+uuid: 298898d0-dad5-48e5-97da-11e751d7c9f5
+langcode: en
+status: true
+dependencies:
+  module:
+    - acquia_connector
+id: cron.acquia_connector
+crontab: '*/15 * * * *'
+plugin: cron
+type: acquia_connector
+configuration: {  }
+provider: acquia_connector
+single: false
+weight: 0

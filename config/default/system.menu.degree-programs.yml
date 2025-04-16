@@ -1,0 +1,8 @@
+uuid: f9a1d677-215f-4a97-9e57-f4e800a5f4b7
+langcode: en
+status: true
+dependencies: {  }
+id: degree-programs
+label: 'Degree Programs'
+description: ''
+locked: false

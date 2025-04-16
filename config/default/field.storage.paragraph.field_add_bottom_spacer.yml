@@ -1,0 +1,18 @@
+uuid: 6e0f9128-431b-4ae0-b88f-016efcd7a4e0
+langcode: en
+status: true
+dependencies:
+  module:
+    - paragraphs
+id: paragraph.field_add_bottom_spacer
+field_name: field_add_bottom_spacer
+entity_type: paragraph
+type: boolean
+settings: {  }
+module: core
+locked: false
+cardinality: 1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

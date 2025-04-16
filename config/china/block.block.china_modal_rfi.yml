@@ -1,0 +1,30 @@
+uuid: a37a5b07-701b-4f7f-ba35-13338f1deeea
+langcode: en
+status: false
+dependencies:
+  config:
+    - webform.webform.modal_request_information
+  module:
+    - system
+    - webform
+  theme:
+    - china
+id: china_modal_rfi
+theme: china
+region: content
+weight: 0
+provider: null
+plugin: webform_block
+settings:
+  id: webform_block
+  label: 'Modal RFI'
+  label_display: visible
+  provider: webform
+  webform_id: modal_request_information
+  default_data: ''
+  redirect: false
+visibility:
+  request_path:
+    id: request_path
+    negate: true
+    pages: /request-information

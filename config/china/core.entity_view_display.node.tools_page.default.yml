@@ -1,0 +1,76 @@
+uuid: 46a99d38-71eb-49f8-bb0f-a655ff714a3f
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.node.tools_page.field_disable_hztl_metatag
+    - field.field.node.tools_page.field_hztl_metadata_content
+    - field.field.node.tools_page.field_meta_tag
+    - field.field.node.tools_page.field_schemajson
+    - field.field.node.tools_page.field_summary
+    - field.field.node.tools_page.field_tool_display
+    - node.type.tools_page
+  module:
+    - entity_reference_revisions
+    - metatag
+    - user
+id: node.tools_page.default
+targetEntityType: node
+bundle: tools_page
+mode: default
+content:
+  field_disable_hztl_metatag:
+    type: boolean
+    label: visually_hidden
+    settings:
+      format: default
+      format_custom_false: ''
+      format_custom_true: ''
+    third_party_settings: {  }
+    weight: 105
+    region: content
+  field_hztl_metadata_content:
+    type: string
+    label: visually_hidden
+    settings:
+      link_to_entity: false
+    third_party_settings: {  }
+    weight: 106
+    region: content
+  field_meta_tag:
+    type: metatag_empty_formatter
+    label: hidden
+    settings: {  }
+    third_party_settings: {  }
+    weight: 104
+    region: content
+  field_schemajson:
+    type: basic_string
+    label: hidden
+    settings: {  }
+    third_party_settings: {  }
+    weight: 107
+    region: content
+  field_summary:
+    type: basic_string
+    label: hidden
+    settings: {  }
+    third_party_settings: {  }
+    weight: 103
+    region: content
+  field_tool_display:
+    type: entity_reference_revisions_entity_view
+    label: above
+    settings:
+      view_mode: default
+      link: ''
+    third_party_settings: {  }
+    weight: 102
+    region: content
+  links:
+    settings: {  }
+    third_party_settings: {  }
+    weight: 100
+    region: content
+hidden:
+  langcode: true

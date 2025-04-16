@@ -1,0 +1,19 @@
+uuid: f6fc7d80-cbe6-4b87-8836-0fbb4ed119b1
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_programid
+    - node.type.degree
+id: node.degree.field_programid
+field_name: field_programid
+entity_type: node
+bundle: degree
+label: 'Salesforce Program ID'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

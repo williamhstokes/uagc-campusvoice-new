@@ -1,0 +1,80 @@
+uuid: 084b66fd-23f8-481e-af31-89c3b6a21a24
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.stats_banner.field_color_picker
+    - field.field.paragraph.stats_banner.field_header
+    - field.field.paragraph.stats_banner.field_link
+    - field.field.paragraph.stats_banner.field_pre_header
+    - field.field.paragraph.stats_banner.field_short_title
+    - field.field.paragraph.stats_banner.field_stat_items
+    - paragraphs.paragraphs_type.stats_banner
+  module:
+    - link
+    - paragraphs
+    - text
+id: paragraph.stats_banner.default
+targetEntityType: paragraph
+bundle: stats_banner
+mode: default
+content:
+  field_color_picker:
+    type: options_select
+    weight: 4
+    region: content
+    settings: {  }
+    third_party_settings: {  }
+  field_header:
+    type: text_textfield
+    weight: 1
+    region: content
+    settings:
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+  field_link:
+    type: link_default
+    weight: 2
+    region: content
+    settings:
+      placeholder_url: ''
+      placeholder_title: ''
+    third_party_settings: {  }
+  field_pre_header:
+    type: text_textfield
+    weight: 0
+    region: content
+    settings:
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+  field_short_title:
+    type: string_textfield
+    weight: 3
+    region: content
+    settings:
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+  field_stat_items:
+    type: entity_reference_paragraphs
+    weight: 5
+    region: content
+    settings:
+      title: Paragraph
+      title_plural: Paragraphs
+      edit_mode: open
+      add_mode: dropdown
+      form_display_mode: default
+      default_paragraph_type: ''
+    third_party_settings: {  }
+  status:
+    type: boolean_checkbox
+    weight: 6
+    region: content
+    settings:
+      display_label: true
+    third_party_settings: {  }
+hidden:
+  created: true

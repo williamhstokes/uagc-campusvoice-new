@@ -1,0 +1,4 @@
+variants:
+  about:
+    label: About
+    weight: 8

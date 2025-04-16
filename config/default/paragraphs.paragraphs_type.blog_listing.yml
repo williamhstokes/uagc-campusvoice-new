@@ -1,0 +1,10 @@
+uuid: ea2bb2bf-5709-4140-813b-5a56be29e5de
+langcode: en
+status: true
+dependencies: {  }
+id: blog_listing
+label: 'Blog Article Grid'
+icon_uuid: null
+icon_default: null
+description: ''
+behavior_plugins: {  }

@@ -1,0 +1,31 @@
+uuid: 557ec24a-9d4d-4e81-a4f5-40143e8df93b
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_accessibility_sidebar
+    - node.type.catalog_sidebar_accessibility
+    - system.menu.catalog-sidebar-accessibility
+  module:
+    - entity_reference_revisions
+id: node.catalog_sidebar_accessibility.field_accessibility_sidebar
+field_name: field_accessibility_sidebar
+entity_type: node
+bundle: catalog_sidebar_accessibility
+label: 'Accessibility Sidebar'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:menu_link_content'
+  handler_settings:
+    target_bundles:
+      catalog-sidebar-accessibility: catalog-sidebar-accessibility
+    sort:
+      field: _none
+      direction: ASC
+    auto_create: false
+    auto_create_bundle: ''
+field_type: entity_reference_revisions

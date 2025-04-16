@@ -1,0 +1,19 @@
+uuid: 827f7159-da3f-4361-80f8-76ea09768cc5
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_header_text
+    - paragraphs.paragraphs_type.success_stories_profile_header
+id: paragraph.success_stories_profile_header.field_header_text
+field_name: field_header_text
+entity_type: paragraph
+bundle: success_stories_profile_header
+label: 'Header Text'
+description: ''
+required: true
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

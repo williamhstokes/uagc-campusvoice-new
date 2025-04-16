@@ -1,0 +1,18 @@
+uuid: a4fe5cd5-daf5-40b7-ab5a-b66bed03b7b8
+langcode: zh-hant
+status: true
+dependencies:
+  config:
+    - paragraphs.paragraphs_type.reasons_to_choose_uagc
+  module:
+    - content_translation
+third_party_settings:
+  content_translation:
+    enabled: true
+    bundle_settings:
+      untranslatable_fields_hide: '1'
+id: paragraph.reasons_to_choose_uagc
+target_entity_type_id: paragraph
+target_bundle: reasons_to_choose_uagc
+default_langcode: site_default
+language_alterable: true

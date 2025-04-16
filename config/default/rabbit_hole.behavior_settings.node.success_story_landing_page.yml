@@ -1,0 +1,13 @@
+uuid: e463b56b-b38f-4b06-bcc7-3b37b81579bb
+langcode: en
+status: true
+dependencies:
+  config:
+    - node.type.success_story_landing_page
+id: node.success_story_landing_page
+targetEntityType: node
+bundle: success_story_landing_page
+action: display_page
+no_bypass: false
+bypass_message: false
+configuration: {  }

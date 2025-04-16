@@ -1,0 +1,21 @@
+uuid: 382c3cf8-02be-4031-96f3-496cba7d941f
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_media_embed_gradient
+    - paragraphs.paragraphs_type.media_bar
+  module:
+    - options
+id: paragraph.media_bar.field_media_embed_gradient
+field_name: field_media_embed_gradient
+entity_type: paragraph
+bundle: media_bar
+label: Gradient
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: list_string

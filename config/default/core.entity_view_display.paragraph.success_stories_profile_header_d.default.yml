@@ -1,0 +1,30 @@
+uuid: 90d1c7d2-f8ed-4624-8781-a27b5e423cd1
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.success_stories_profile_header_d.field_degree_achieved
+    - field.field.paragraph.success_stories_profile_header_d.field_year
+    - paragraphs.paragraphs_type.success_stories_profile_header_d
+id: paragraph.success_stories_profile_header_d.default
+targetEntityType: paragraph
+bundle: success_stories_profile_header_d
+mode: default
+content:
+  field_degree_achieved:
+    type: entity_reference_label
+    label: above
+    settings:
+      link: true
+    third_party_settings: {  }
+    weight: 2
+    region: content
+  field_year:
+    type: string
+    label: hidden
+    settings:
+      link_to_entity: false
+    third_party_settings: {  }
+    weight: 0
+    region: content
+hidden: {  }

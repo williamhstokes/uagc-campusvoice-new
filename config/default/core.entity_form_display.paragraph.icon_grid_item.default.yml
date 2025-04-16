@@ -1,0 +1,58 @@
+uuid: d3dab1d2-ffe5-43c6-abf6-c3333c4decf1
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.icon_grid_item.field_content
+    - field.field.paragraph.icon_grid_item.field_headline_html
+    - field.field.paragraph.icon_grid_item.field_icon
+    - field.field.paragraph.icon_grid_item.field_tooltip
+    - paragraphs.paragraphs_type.icon_grid_item
+  module:
+    - file
+    - text
+id: paragraph.icon_grid_item.default
+targetEntityType: paragraph
+bundle: icon_grid_item
+mode: default
+content:
+  field_content:
+    type: text_textarea
+    weight: 3
+    region: content
+    settings:
+      rows: 1
+      placeholder: ''
+    third_party_settings: {  }
+  field_headline_html:
+    type: text_textarea
+    weight: 2
+    region: content
+    settings:
+      rows: 1
+      placeholder: ''
+    third_party_settings: {  }
+  field_icon:
+    type: file_generic
+    weight: 1
+    region: content
+    settings:
+      progress_indicator: throbber
+    third_party_settings: {  }
+  field_tooltip:
+    type: string_textfield
+    weight: 0
+    region: content
+    settings:
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+  status:
+    type: boolean_checkbox
+    weight: 4
+    region: content
+    settings:
+      display_label: true
+    third_party_settings: {  }
+hidden:
+  created: true

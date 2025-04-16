@@ -1,0 +1,17 @@
+uuid: 114fa152-b1d0-4e87-8950-e75144351c30
+langcode: en
+status: true
+dependencies:
+  module:
+    - focal_point
+name: featured_space_header_tablet_1024x350
+label: 'Featured Space Header Tablet 1024x350'
+effects:
+  76171d74-e3dd-4fbd-b2a8-519543860253:
+    uuid: 76171d74-e3dd-4fbd-b2a8-519543860253
+    id: focal_point_scale_and_crop
+    weight: 1
+    data:
+      width: 1024
+      height: 350
+      crop_type: focal_point

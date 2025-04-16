@@ -1,0 +1,9 @@
+uuid: b26999ad-979c-46f8-9155-ec2e5d15f81b
+langcode: en
+status: true
+dependencies: {  }
+id: node__catalog
+label: 'Content: Catalog'
+tags:
+  robots: noindex
+  title: '[current-page:title] | [site:name]'

@@ -1,0 +1,21 @@
+uuid: 131b42d3-0fe4-43cc-828e-39cb88251ce8
+langcode: en
+status: true
+dependencies:
+  module:
+    - paragraphs
+id: paragraph.field_chat_src_url
+field_name: field_chat_src_url
+entity_type: paragraph
+type: string
+settings:
+  max_length: 1000
+  case_sensitive: false
+  is_ascii: false
+module: core
+locked: false
+cardinality: 1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

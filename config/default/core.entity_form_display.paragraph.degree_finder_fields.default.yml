@@ -1,0 +1,85 @@
+uuid: 4c368411-eaeb-47c4-840d-1cc96c8e6cad
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.degree_finder_fields.field_core_competences
+    - field.field.paragraph.degree_finder_fields.field_credits
+    - field.field.paragraph.degree_finder_fields.field_learning_outcomes
+    - field.field.paragraph.degree_finder_fields.field_popular_emphases
+    - field.field.paragraph.degree_finder_fields.field_potential_jobs
+    - field.field.paragraph.degree_finder_fields.field_short_overview
+    - field.field.paragraph.degree_finder_fields.field_time
+    - paragraphs.paragraphs_type.degree_finder_fields
+  module:
+    - text
+id: paragraph.degree_finder_fields.default
+targetEntityType: paragraph
+bundle: degree_finder_fields
+mode: default
+content:
+  field_core_competences:
+    type: string_textfield
+    weight: 5
+    region: content
+    settings:
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+  field_credits:
+    type: string_textfield
+    weight: 0
+    region: content
+    settings:
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+  field_learning_outcomes:
+    type: string_textfield
+    weight: 3
+    region: content
+    settings:
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+  field_popular_emphases:
+    type: string_textfield
+    weight: 4
+    region: content
+    settings:
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+  field_potential_jobs:
+    type: string_textfield
+    weight: 6
+    region: content
+    settings:
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+  field_short_overview:
+    type: text_textarea
+    weight: 2
+    region: content
+    settings:
+      rows: 5
+      placeholder: ''
+    third_party_settings: {  }
+  field_time:
+    type: string_textfield
+    weight: 1
+    region: content
+    settings:
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+  status:
+    type: boolean_checkbox
+    weight: 7
+    region: content
+    settings:
+      display_label: true
+    third_party_settings: {  }
+hidden:
+  created: true

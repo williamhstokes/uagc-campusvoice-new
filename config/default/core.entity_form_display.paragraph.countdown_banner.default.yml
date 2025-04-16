@@ -1,0 +1,204 @@
+uuid: 2b37d825-b4c5-41f5-90d6-d3e0f9c8bb7a
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.countdown_banner.field_block_icon
+    - field.field.paragraph.countdown_banner.field_countdown_text_and_dates
+    - field.field.paragraph.countdown_banner.field_cta_link
+    - field.field.paragraph.countdown_banner.field_date
+    - field.field.paragraph.countdown_banner.field_header_text
+    - field.field.paragraph.countdown_banner.field_heading
+    - field.field.paragraph.countdown_banner.field_heading_html
+    - field.field.paragraph.countdown_banner.field_images
+    - field.field.paragraph.countdown_banner.field_information
+    - field.field.paragraph.countdown_banner.field_pre_header_top
+    - field.field.paragraph.countdown_banner.field_rfi_in_modal
+    - field.field.paragraph.countdown_banner.field_subheading
+    - field.field.paragraph.countdown_banner.field_use_degree_start_date
+    - paragraphs.paragraphs_type.countdown_banner
+  module:
+    - field_group
+    - media_library
+    - menu_item_extras
+    - paragraphs
+    - text
+    - uagc_module
+third_party_settings:
+  field_group:
+    group_tab:
+      children:
+        - group_left_side
+        - group_right_side
+      label: Tab
+      region: content
+      parent_name: ''
+      weight: 0
+      format_type: tabs
+      format_settings:
+        classes: ''
+        show_empty_fields: false
+        id: ''
+        direction: vertical
+        width_breakpoint: 640
+    group_left_side:
+      children:
+        - field_images
+        - field_heading
+        - field_subheading
+        - field_information
+        - field_cta_link
+        - field_rfi_in_modal
+      label: 'Left side'
+      region: content
+      parent_name: group_tab
+      weight: 20
+      format_type: tab
+      format_settings:
+        classes: ''
+        show_empty_fields: false
+        id: ''
+        formatter: open
+        description: ''
+        required_fields: true
+    group_right_side:
+      children:
+        - field_block_icon
+        - field_pre_header_top
+        - field_header_text
+        - field_use_degree_start_date
+        - field_countdown_text_and_dates
+      label: 'Right side'
+      region: content
+      parent_name: group_tab
+      weight: 22
+      format_type: tab
+      format_settings:
+        classes: ''
+        show_empty_fields: false
+        id: ''
+        formatter: closed
+        description: ''
+        required_fields: true
+id: paragraph.countdown_banner.default
+targetEntityType: paragraph
+bundle: countdown_banner
+mode: default
+content:
+  field_bg_class:
+    type: options_select
+    weight: 30
+    region: content
+    settings: {  }
+    third_party_settings: {  }
+  field_block_icon:
+    type: options_select
+    weight: 4
+    region: content
+    settings: {  }
+    third_party_settings: {  }
+  field_countdown_text_and_dates:
+    type: entity_reference_paragraphs
+    weight: 8
+    region: content
+    settings:
+      title: Paragraph
+      title_plural: Paragraphs
+      edit_mode: open
+      add_mode: dropdown
+      form_display_mode: default
+      default_paragraph_type: countdown_banner_date_text
+    third_party_settings: {  }
+  field_cta_link:
+    type: link_field_widget
+    weight: 5
+    region: content
+    settings:
+      placeholder_url: ''
+      placeholder_title: ''
+      use_color: '1'
+    third_party_settings: {  }
+  field_header_text:
+    type: string_textfield
+    weight: 6
+    region: content
+    settings:
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+  field_heading:
+    type: string_textfield
+    weight: 2
+    region: content
+    settings:
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+  field_images:
+    type: media_library_widget
+    weight: 1
+    region: content
+    settings:
+      media_types: {  }
+    third_party_settings: {  }
+  field_information:
+    type: text_textarea
+    weight: 4
+    region: content
+    settings:
+      rows: 5
+      placeholder: ''
+    third_party_settings: {  }
+  field_jumplink_label:
+    type: menu_item_extras_view_mode_selector_select
+    weight: 30
+    region: content
+    settings: {  }
+    third_party_settings: {  }
+  field_pre_header_top:
+    type: string_textfield
+    weight: 5
+    region: content
+    settings:
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+  field_remove_padding:
+    type: options_select
+    weight: 30
+    region: content
+    settings: {  }
+    third_party_settings: {  }
+  field_rfi_in_modal:
+    type: boolean_checkbox
+    weight: 6
+    region: content
+    settings:
+      display_label: true
+    third_party_settings: {  }
+  field_subheading:
+    type: string_textfield
+    weight: 3
+    region: content
+    settings:
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+  field_use_degree_start_date:
+    type: boolean_checkbox
+    weight: 7
+    region: content
+    settings:
+      display_label: true
+    third_party_settings: {  }
+  status:
+    type: boolean_checkbox
+    weight: 1
+    region: content
+    settings:
+      display_label: true
+    third_party_settings: {  }
+hidden:
+  created: true
+  field_date: true
+  field_heading_html: true

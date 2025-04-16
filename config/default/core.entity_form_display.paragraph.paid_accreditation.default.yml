@@ -1,0 +1,28 @@
+uuid: e76cefa8-7c7d-46ba-bc59-82914783ba25
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.paid_accreditation.field_display_grey_background
+    - paragraphs.paragraphs_type.paid_accreditation
+id: paragraph.paid_accreditation.default
+targetEntityType: paragraph
+bundle: paid_accreditation
+mode: default
+content:
+  field_display_grey_background:
+    type: boolean_checkbox
+    weight: 0
+    region: content
+    settings:
+      display_label: true
+    third_party_settings: {  }
+  status:
+    type: boolean_checkbox
+    weight: 1
+    region: content
+    settings:
+      display_label: true
+    third_party_settings: {  }
+hidden:
+  created: true

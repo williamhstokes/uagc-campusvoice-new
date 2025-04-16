@@ -1,0 +1,29 @@
+uuid: 2d3a9bee-f50f-4afc-b841-733301b5b17b
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_blog_author
+    - node.type.article
+    - node.type.faculty_profile_page
+id: node.article.field_blog_author
+field_name: field_blog_author
+entity_type: node
+bundle: article
+label: 'Blog Byline'
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:node'
+  handler_settings:
+    target_bundles:
+      faculty_profile_page: faculty_profile_page
+    sort:
+      field: _none
+      direction: ASC
+    auto_create: false
+    auto_create_bundle: ''
+field_type: entity_reference

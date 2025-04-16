@@ -1,0 +1,81 @@
+uuid: d792df59-9ade-4453-bd9d-fef592e2ed35
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.zes_medium_form_header.field_background_image
+    - field.field.paragraph.zes_medium_form_header.field_background_image_mobile
+    - field.field.paragraph.zes_medium_form_header.field_background_image_tablet
+    - field.field.paragraph.zes_medium_form_header.field_background_position
+    - field.field.paragraph.zes_medium_form_header.field_form_header
+    - field.field.paragraph.zes_medium_form_header.field_heading
+    - field.field.paragraph.zes_medium_form_header.field_subheading
+    - field.field.paragraph.zes_medium_form_header.field_swap_order
+    - paragraphs.paragraphs_type.zes_medium_form_header
+  module:
+    - image
+id: paragraph.zes_medium_form_header.default
+targetEntityType: paragraph
+bundle: zes_medium_form_header
+mode: default
+content:
+  field_background_image:
+    type: image
+    label: hidden
+    settings:
+      image_link: ''
+      image_style: ''
+      image_loading:
+        attribute: lazy
+    third_party_settings: {  }
+    weight: 0
+    region: content
+  field_background_image_mobile:
+    type: image
+    label: hidden
+    settings:
+      image_link: ''
+      image_style: ''
+      image_loading:
+        attribute: lazy
+    third_party_settings: {  }
+    weight: 2
+    region: content
+  field_background_image_tablet:
+    type: image
+    label: hidden
+    settings:
+      image_link: ''
+      image_style: ''
+      image_loading:
+        attribute: lazy
+    third_party_settings: {  }
+    weight: 1
+    region: content
+  field_form_header:
+    type: string
+    label: hidden
+    settings:
+      link_to_entity: false
+    third_party_settings: {  }
+    weight: 5
+    region: content
+  field_heading:
+    type: string
+    label: hidden
+    settings:
+      link_to_entity: false
+    third_party_settings: {  }
+    weight: 3
+    region: content
+  field_subheading:
+    type: string
+    label: hidden
+    settings:
+      link_to_entity: false
+    third_party_settings: {  }
+    weight: 4
+    region: content
+hidden:
+  field_background_position: true
+  field_swap_order: true

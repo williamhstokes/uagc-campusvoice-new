@@ -1,0 +1,23 @@
+uuid: 4b9b43f3-78ac-4375-8bc3-6591221c0849
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_rfi_in_modal
+    - paragraphs.paragraphs_type.image_card
+id: paragraph.image_card.field_rfi_in_modal
+field_name: field_rfi_in_modal
+entity_type: paragraph
+bundle: image_card
+label: 'RFI In Modal'
+description: ''
+required: false
+translatable: true
+default_value:
+  -
+    value: 0
+default_value_callback: ''
+settings:
+  on_label: 'On'
+  off_label: 'Off'
+field_type: boolean

@@ -1,0 +1,47 @@
+uuid: 138bdad0-8159-4600-bc75-d4edeb16b407
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.heading_cta_callout.field_cta
+    - field.field.paragraph.heading_cta_callout.field_heading
+    - field.field.paragraph.heading_cta_callout.field_rfi_in_modal
+    - field.field.paragraph.heading_cta_callout.field_subheading
+    - paragraphs.paragraphs_type.heading_cta_callout
+  module:
+    - link
+id: paragraph.heading_cta_callout.default
+targetEntityType: paragraph
+bundle: heading_cta_callout
+mode: default
+content:
+  field_cta:
+    type: link
+    label: hidden
+    settings:
+      trim_length: 80
+      url_only: false
+      url_plain: false
+      rel: ''
+      target: ''
+    third_party_settings: {  }
+    weight: 2
+    region: content
+  field_heading:
+    type: string
+    label: hidden
+    settings:
+      link_to_entity: false
+    third_party_settings: {  }
+    weight: 0
+    region: content
+  field_subheading:
+    type: string
+    label: hidden
+    settings:
+      link_to_entity: false
+    third_party_settings: {  }
+    weight: 1
+    region: content
+hidden:
+  field_rfi_in_modal: true

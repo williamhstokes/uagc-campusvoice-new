@@ -1,0 +1,18 @@
+uuid: 9dadaac1-f1ab-48b2-9d9c-9420c03aa732
+langcode: zh-hant
+status: true
+dependencies:
+  config:
+    - paragraphs.paragraphs_type.testimonial_columns
+  module:
+    - content_translation
+third_party_settings:
+  content_translation:
+    enabled: true
+    bundle_settings:
+      untranslatable_fields_hide: '1'
+id: paragraph.testimonial_columns
+target_entity_type_id: paragraph
+target_bundle: testimonial_columns
+default_langcode: site_default
+language_alterable: true

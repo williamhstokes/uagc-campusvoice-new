@@ -1,0 +1,20 @@
+uuid: 7a20cd7b-e072-44cd-9ccb-0f5d4ec82a11
+langcode: en
+status: true
+dependencies:
+  config:
+    - node.type.catalog
+id: node.catalog.menu_link
+field_name: menu_link
+entity_type: node
+bundle: catalog
+label: 'Menu link'
+description: 'Computed menu link for the node (only available during node saving).'
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: default
+  handler_settings: {  }
+field_type: entity_reference

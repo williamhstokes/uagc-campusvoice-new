@@ -1,0 +1,18 @@
+uuid: 238bfe80-8227-447e-9879-1cbd52fff8dc
+langcode: zh-hant
+status: true
+dependencies:
+  config:
+    - paragraphs.paragraphs_type.degree_finder_fields
+  module:
+    - content_translation
+third_party_settings:
+  content_translation:
+    enabled: true
+    bundle_settings:
+      untranslatable_fields_hide: '1'
+id: paragraph.degree_finder_fields
+target_entity_type_id: paragraph
+target_bundle: degree_finder_fields
+default_langcode: site_default
+language_alterable: true

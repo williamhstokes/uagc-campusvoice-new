@@ -1,0 +1,64 @@
+uuid: 1de8e220-d68f-43d7-8cc9-779b8d260582
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.related_articles_dynamic.field_article_categories
+    - field.field.paragraph.related_articles_dynamic.field_cta
+    - field.field.paragraph.related_articles_dynamic.field_heading
+    - field.field.paragraph.related_articles_dynamic.field_rfi_in_modal
+    - field.field.paragraph.related_articles_dynamic.field_use_degree_data
+    - paragraphs.paragraphs_type.related_articles_dynamic
+  module:
+    - link
+id: paragraph.related_articles_dynamic.default
+targetEntityType: paragraph
+bundle: related_articles_dynamic
+mode: default
+content:
+  field_article_categories:
+    type: entity_reference_autocomplete
+    weight: 2
+    region: content
+    settings:
+      match_operator: CONTAINS
+      match_limit: 10
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+  field_cta:
+    type: link_default
+    weight: 1
+    region: content
+    settings:
+      placeholder_url: ''
+      placeholder_title: ''
+    third_party_settings: {  }
+  field_heading:
+    type: string_textfield
+    weight: 0
+    region: content
+    settings:
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+  field_rfi_in_modal:
+    type: boolean_checkbox
+    weight: 3
+    region: content
+    settings:
+      display_label: true
+    third_party_settings: {  }
+  field_use_degree_data:
+    type: boolean_checkbox
+    weight: 4
+    region: content
+    settings:
+      display_label: true
+    third_party_settings: {  }
+hidden:
+  created: true
+  field_bg_class: true
+  field_jumplink_label: true
+  field_remove_padding: true
+  status: true

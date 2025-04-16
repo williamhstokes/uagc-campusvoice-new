@@ -1,0 +1,21 @@
+uuid: 13e18b02-b76f-48a9-ae8a-af26aabe3863
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_body_content
+    - paragraphs.paragraphs_type.partner_display
+  module:
+    - text
+id: paragraph.partner_display.field_body_content
+field_name: field_body_content
+entity_type: paragraph
+bundle: partner_display
+label: 'Body Content'
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: text_long

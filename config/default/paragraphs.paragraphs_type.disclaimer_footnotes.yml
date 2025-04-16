@@ -1,0 +1,10 @@
+uuid: 735b180e-b692-42fe-b290-a8e7d387f880
+langcode: en
+status: true
+dependencies: {  }
+id: disclaimer_footnotes
+label: 'Disclaimer Footnotes'
+icon_uuid: null
+icon_default: null
+description: ''
+behavior_plugins: {  }

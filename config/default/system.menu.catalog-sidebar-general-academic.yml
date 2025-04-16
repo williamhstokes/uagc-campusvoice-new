@@ -1,0 +1,8 @@
+uuid: 60b3c301-38e8-41b2-ad31-60c9ce2446f8
+langcode: en
+status: true
+dependencies: {  }
+id: catalog-sidebar-general-academic
+label: 'Catalog Sidebar General Academic Information and Policies'
+description: ''
+locked: false

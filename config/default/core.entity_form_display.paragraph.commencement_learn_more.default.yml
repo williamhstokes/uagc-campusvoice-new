@@ -1,0 +1,76 @@
+uuid: 916519b8-4000-4449-9526-83b060e238af
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.commencement_learn_more.field_extend_width_of_text_area
+    - field.field.paragraph.commencement_learn_more.field_icon_option
+    - field.field.paragraph.commencement_learn_more.field_learn_more_background
+    - field.field.paragraph.commencement_learn_more.field_learn_more_cta
+    - field.field.paragraph.commencement_learn_more.field_learn_more_heading
+    - field.field.paragraph.commencement_learn_more.field_learn_more_text
+    - paragraphs.paragraphs_type.commencement_learn_more
+  module:
+    - link
+    - text
+id: paragraph.commencement_learn_more.default
+targetEntityType: paragraph
+bundle: commencement_learn_more
+mode: default
+content:
+  field_extend_width_of_text_area:
+    type: boolean_checkbox
+    weight: 2
+    region: content
+    settings:
+      display_label: true
+    third_party_settings: {  }
+  field_icon_option:
+    type: options_buttons
+    weight: 5
+    region: content
+    settings: {  }
+    third_party_settings: {  }
+  field_learn_more_background:
+    type: entity_reference_autocomplete
+    weight: 4
+    region: content
+    settings:
+      match_operator: CONTAINS
+      match_limit: 10
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+  field_learn_more_cta:
+    type: link_default
+    weight: 3
+    region: content
+    settings:
+      placeholder_url: ''
+      placeholder_title: ''
+    third_party_settings: {  }
+  field_learn_more_heading:
+    type: string_textfield
+    weight: 0
+    region: content
+    settings:
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+  field_learn_more_text:
+    type: text_textarea
+    weight: 1
+    region: content
+    settings:
+      rows: 5
+      placeholder: ''
+    third_party_settings: {  }
+  status:
+    type: boolean_checkbox
+    weight: 6
+    region: content
+    settings:
+      display_label: true
+    third_party_settings: {  }
+hidden:
+  created: true

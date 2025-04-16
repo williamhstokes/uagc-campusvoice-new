@@ -1,0 +1,21 @@
+uuid: 8135e36b-bf7a-484f-944f-f63354837569
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_meta_tag
+    - node.type.success_story_profile_page
+  module:
+    - metatag
+id: node.success_story_profile_page.field_meta_tag
+field_name: field_meta_tag
+entity_type: node
+bundle: success_story_profile_page
+label: 'Meta Tag'
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: metatag

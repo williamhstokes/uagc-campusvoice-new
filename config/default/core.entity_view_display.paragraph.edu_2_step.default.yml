@@ -1,0 +1,31 @@
+uuid: 3d86ffad-b49e-4097-b7a4-4aecd16f34c8
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.edu_2_step.field_background
+    - field.field.paragraph.edu_2_step.field_form_header
+    - paragraphs.paragraphs_type.edu_2_step
+  module:
+    - options
+id: paragraph.edu_2_step.default
+targetEntityType: paragraph
+bundle: edu_2_step
+mode: default
+content:
+  field_background:
+    type: list_default
+    label: above
+    settings: {  }
+    third_party_settings: {  }
+    weight: 3
+    region: content
+  field_form_header:
+    type: string
+    label: above
+    settings:
+      link_to_entity: false
+    third_party_settings: {  }
+    weight: 0
+    region: content
+hidden: {  }

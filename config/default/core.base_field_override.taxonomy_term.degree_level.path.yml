@@ -1,0 +1,20 @@
+uuid: 43efe2b8-0fe0-4a9a-8e26-feeaaccbeec1
+langcode: en
+status: true
+dependencies:
+  config:
+    - taxonomy.vocabulary.degree_level
+  module:
+    - path
+id: taxonomy_term.degree_level.path
+field_name: path
+entity_type: taxonomy_term
+bundle: degree_level
+label: 'URL alias'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: path

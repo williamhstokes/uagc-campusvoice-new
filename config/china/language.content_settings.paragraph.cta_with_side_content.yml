@@ -1,0 +1,18 @@
+uuid: 77b2d154-cbce-49ee-ae3d-08b552b837b8
+langcode: zh-hant
+status: true
+dependencies:
+  config:
+    - paragraphs.paragraphs_type.cta_with_side_content
+  module:
+    - content_translation
+third_party_settings:
+  content_translation:
+    enabled: true
+    bundle_settings:
+      untranslatable_fields_hide: '1'
+id: paragraph.cta_with_side_content
+target_entity_type_id: paragraph
+target_bundle: cta_with_side_content
+default_langcode: site_default
+language_alterable: true

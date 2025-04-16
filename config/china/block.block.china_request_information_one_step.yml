@@ -1,0 +1,25 @@
+uuid: a31fd40b-8c1a-4c89-aa0a-70a9eb678a95
+langcode: en
+status: false
+dependencies:
+  config:
+    - webform.webform.lead_flow_cta
+  module:
+    - webform
+  theme:
+    - china
+id: china_request_information_one_step
+theme: china
+region: content
+weight: 0
+provider: null
+plugin: webform_block
+settings:
+  id: webform_block
+  label: 'Request Information One Step'
+  label_display: '0'
+  provider: webform
+  webform_id: lead_flow_cta
+  default_data: ''
+  redirect: false
+visibility: {  }

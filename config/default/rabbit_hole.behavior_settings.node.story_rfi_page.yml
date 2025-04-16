@@ -1,0 +1,13 @@
+uuid: 54f6dab4-28e4-4193-bc03-097942fb1afe
+langcode: en
+status: true
+dependencies:
+  config:
+    - node.type.story_rfi_page
+id: node.story_rfi_page
+targetEntityType: node
+bundle: story_rfi_page
+action: display_page
+no_bypass: false
+bypass_message: false
+configuration: {  }

@@ -1,0 +1,19 @@
+uuid: 27f7715a-6af7-4cbc-933a-9a7f8b6ba332
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_subheading
+    - paragraphs.paragraphs_type.sticky_form_header
+id: paragraph.sticky_form_header.field_subheading
+field_name: field_subheading
+entity_type: paragraph
+bundle: sticky_form_header
+label: 'Sub Heading'
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

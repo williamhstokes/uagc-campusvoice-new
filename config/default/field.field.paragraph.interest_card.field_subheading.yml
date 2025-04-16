@@ -1,0 +1,19 @@
+uuid: fff96230-c24b-41e5-be6c-dcc040f87aa4
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_subheading
+    - paragraphs.paragraphs_type.interest_card
+id: paragraph.interest_card.field_subheading
+field_name: field_subheading
+entity_type: paragraph
+bundle: interest_card
+label: 'Interest Card Subheading'
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

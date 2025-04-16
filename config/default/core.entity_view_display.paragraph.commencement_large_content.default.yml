@@ -1,0 +1,46 @@
+uuid: 55e3f794-f6d1-443b-9569-82e22f66ee63
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.commencement_large_content.field_content
+    - field.field.paragraph.commencement_large_content.field_cta
+    - field.field.paragraph.commencement_large_content.field_headline_html
+    - field.field.paragraph.commencement_large_content.field_rfi_in_modal
+    - paragraphs.paragraphs_type.commencement_large_content
+  module:
+    - link
+    - text
+id: paragraph.commencement_large_content.default
+targetEntityType: paragraph
+bundle: commencement_large_content
+mode: default
+content:
+  field_content:
+    type: text_default
+    label: hidden
+    settings: {  }
+    third_party_settings: {  }
+    weight: 0
+    region: content
+  field_cta:
+    type: link
+    label: hidden
+    settings:
+      trim_length: 80
+      url_only: false
+      url_plain: false
+      rel: ''
+      target: ''
+    third_party_settings: {  }
+    weight: 1
+    region: content
+  field_headline_html:
+    type: text_default
+    label: hidden
+    settings: {  }
+    third_party_settings: {  }
+    weight: 2
+    region: content
+hidden:
+  field_rfi_in_modal: true

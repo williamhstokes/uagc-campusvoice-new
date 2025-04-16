@@ -1,0 +1,10 @@
+uuid: a48e955d-25b8-4b7a-a8c9-bfae813153a4
+langcode: en
+status: true
+dependencies: {  }
+id: link_items
+label: 'Link Item'
+icon_uuid: null
+icon_default: null
+description: ''
+behavior_plugins: {  }

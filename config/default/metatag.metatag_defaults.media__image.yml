@@ -1,0 +1,13 @@
+uuid: c42b1af8-a2f1-44f0-8643-19f3eb57f83d
+langcode: en
+status: true
+dependencies: {  }
+id: media__image
+label: 'Media: Image'
+tags:
+  og_image: '[node:field_image:alt] - [node:title]'
+  og_image_alt: '[node:field_image:alt] - [node:title]'
+  og_image_secure_url: '[node:field_image]'
+  og_image_type: "image/jpeg'"
+  og_image_url: '[node:field_image]'
+  title: '[node:field_image:alt] - [node:title]'

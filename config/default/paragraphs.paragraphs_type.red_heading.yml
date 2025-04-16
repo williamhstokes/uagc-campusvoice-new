@@ -1,0 +1,10 @@
+uuid: 61550864-62c6-4b3d-8d98-b31cb085e36e
+langcode: en
+status: true
+dependencies: {  }
+id: red_heading
+label: 'Red Heading'
+icon_uuid: null
+icon_default: null
+description: ''
+behavior_plugins: {  }

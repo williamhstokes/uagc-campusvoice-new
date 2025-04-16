@@ -1,0 +1,21 @@
+uuid: 2ba10426-9989-48b2-830f-341664b4b8cc
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_content
+    - paragraphs.paragraphs_type.floating_image_text
+  module:
+    - text
+id: paragraph.floating_image_text.field_content
+field_name: field_content
+entity_type: paragraph
+bundle: floating_image_text
+label: 'Floating Image Text'
+description: ''
+required: true
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: text_long

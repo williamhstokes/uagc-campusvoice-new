@@ -1,0 +1,39 @@
+uuid: dc4d2347-b0e3-481a-9472-f8c6aa7612c8
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.reasons.field_content
+    - field.field.paragraph.reasons.field_heading_html
+    - field.field.paragraph.reasons.field_reasons_icon
+    - paragraphs.paragraphs_type.reasons
+  module:
+    - options
+    - text
+id: paragraph.reasons.default
+targetEntityType: paragraph
+bundle: reasons
+mode: default
+content:
+  field_content:
+    type: text_default
+    label: hidden
+    settings: {  }
+    third_party_settings: {  }
+    weight: 0
+    region: content
+  field_heading_html:
+    type: text_default
+    label: hidden
+    settings: {  }
+    third_party_settings: {  }
+    weight: 1
+    region: content
+  field_reasons_icon:
+    type: list_default
+    label: hidden
+    settings: {  }
+    third_party_settings: {  }
+    weight: 2
+    region: content
+hidden: {  }

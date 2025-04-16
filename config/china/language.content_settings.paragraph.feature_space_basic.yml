@@ -1,0 +1,18 @@
+uuid: cf80cb4d-5b6c-452d-8e29-6eda9ca5dc88
+langcode: zh-hant
+status: true
+dependencies:
+  config:
+    - paragraphs.paragraphs_type.feature_space_basic
+  module:
+    - content_translation
+third_party_settings:
+  content_translation:
+    enabled: true
+    bundle_settings:
+      untranslatable_fields_hide: '1'
+id: paragraph.feature_space_basic
+target_entity_type_id: paragraph
+target_bundle: feature_space_basic
+default_langcode: site_default
+language_alterable: true

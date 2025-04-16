@@ -1,0 +1,21 @@
+uuid: 1ed0a99f-dc94-4b4f-b235-56a6fff32672
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_tools_card_color
+    - paragraphs.paragraphs_type.interest_card
+  module:
+    - options
+id: paragraph.interest_card.field_tools_card_color
+field_name: field_tools_card_color
+entity_type: paragraph
+bundle: interest_card
+label: 'Interest Card Color'
+description: ''
+required: true
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: list_string

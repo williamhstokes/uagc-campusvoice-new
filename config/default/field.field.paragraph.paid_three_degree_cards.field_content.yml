@@ -1,0 +1,21 @@
+uuid: a7607d07-d14e-421a-98b8-278edd4d4344
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_content
+    - paragraphs.paragraphs_type.paid_three_degree_cards
+  module:
+    - text
+id: paragraph.paid_three_degree_cards.field_content
+field_name: field_content
+entity_type: paragraph
+bundle: paid_three_degree_cards
+label: 'Paid Cards Content'
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: text_long

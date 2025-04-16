@@ -1,0 +1,18 @@
+uuid: 32ee0e17-17e6-4f1c-804b-3c7a06ad00e6
+langcode: zh-hant
+status: true
+dependencies:
+  config:
+    - paragraphs.paragraphs_type.zes_funnel_square
+  module:
+    - content_translation
+third_party_settings:
+  content_translation:
+    enabled: true
+    bundle_settings:
+      untranslatable_fields_hide: '1'
+id: paragraph.zes_funnel_square
+target_entity_type_id: paragraph
+target_bundle: zes_funnel_square
+default_langcode: site_default
+language_alterable: true

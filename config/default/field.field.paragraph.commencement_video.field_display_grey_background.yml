@@ -1,0 +1,23 @@
+uuid: cfd1642a-6de9-4443-be97-8c3361eb629f
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_display_grey_background
+    - paragraphs.paragraphs_type.commencement_video
+id: paragraph.commencement_video.field_display_grey_background
+field_name: field_display_grey_background
+entity_type: paragraph
+bundle: commencement_video
+label: 'Display Grey Background'
+description: ''
+required: false
+translatable: true
+default_value:
+  -
+    value: 0
+default_value_callback: ''
+settings:
+  on_label: 'On'
+  off_label: 'Off'
+field_type: boolean

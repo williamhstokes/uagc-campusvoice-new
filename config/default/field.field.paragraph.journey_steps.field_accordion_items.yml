@@ -1,0 +1,29 @@
+uuid: a8b5533d-7fdc-4fb8-be9f-a85c9424de8a
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_accordion_items
+    - node.type.course
+    - paragraphs.paragraphs_type.journey_steps
+id: paragraph.journey_steps.field_accordion_items
+field_name: field_accordion_items
+entity_type: paragraph
+bundle: journey_steps
+label: 'Accordion Items'
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:node'
+  handler_settings:
+    target_bundles:
+      course: course
+    sort:
+      field: _none
+      direction: ASC
+    auto_create: false
+    auto_create_bundle: ''
+field_type: entity_reference

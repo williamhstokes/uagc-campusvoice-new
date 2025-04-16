@@ -1,0 +1,21 @@
+uuid: 3f9fd583-fa2a-4237-abe9-5c8706fb7df9
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_content
+    - paragraphs.paragraphs_type.tools_card
+  module:
+    - text
+id: paragraph.tools_card.field_content
+field_name: field_content
+entity_type: paragraph
+bundle: tools_card
+label: 'Tools Card Content'
+description: ''
+required: true
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: text_long

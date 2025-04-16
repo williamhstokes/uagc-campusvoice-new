@@ -1,0 +1,33 @@
+uuid: fa9d4e83-98ed-4a7e-8620-d1532b2aad5e
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.taxonomy_term.interest.field_interest_page
+    - field.field.taxonomy_term.interest.field_old_id
+    - taxonomy.vocabulary.interest
+  module:
+    - text
+id: taxonomy_term.interest.default
+targetEntityType: taxonomy_term
+bundle: interest
+mode: default
+content:
+  description:
+    type: text_default
+    label: hidden
+    settings: {  }
+    third_party_settings: {  }
+    weight: 0
+    region: content
+  field_interest_page:
+    type: entity_reference_label
+    label: above
+    settings:
+      link: true
+    third_party_settings: {  }
+    weight: 1
+    region: content
+hidden:
+  field_old_id: true
+  langcode: true

@@ -1,0 +1,18 @@
+uuid: 5142df64-344f-46bf-bde5-def7d1ba0088
+langcode: en
+status: true
+dependencies:
+  config:
+    - node.type.disclaimer_footnote
+id: node.disclaimer_footnote.title
+field_name: title
+entity_type: node
+bundle: disclaimer_footnote
+label: Title
+description: ''
+required: true
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

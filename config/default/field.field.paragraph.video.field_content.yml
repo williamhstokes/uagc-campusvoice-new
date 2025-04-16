@@ -1,0 +1,21 @@
+uuid: cb8042f9-15f0-4297-a115-9446fd092a8f
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_content
+    - paragraphs.paragraphs_type.video
+  module:
+    - text
+id: paragraph.video.field_content
+field_name: field_content
+entity_type: paragraph
+bundle: video
+label: 'Content HTML'
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: text_long

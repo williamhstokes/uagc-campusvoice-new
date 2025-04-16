@@ -1,0 +1,81 @@
+uuid: 908f93e2-e12f-4d28-9529-850582b85aed
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_navy_red_heading
+    - paragraphs.paragraphs_type.navy_blue_heading
+    - paragraphs.paragraphs_type.reasons_to_choose_uagc
+    - paragraphs.paragraphs_type.red_heading
+  module:
+    - entity_reference_revisions
+id: paragraph.reasons_to_choose_uagc.field_navy_red_heading
+field_name: field_navy_red_heading
+entity_type: paragraph
+bundle: reasons_to_choose_uagc
+label: 'Navy/Red Heading'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:paragraph'
+  handler_settings:
+    target_bundles:
+      red_heading: red_heading
+      navy_blue_heading: navy_blue_heading
+    negate: 0
+    target_bundles_drag_drop:
+      featured_posts:
+        weight: -34
+        enabled: false
+      floating_image_text:
+        weight: -33
+        enabled: false
+      navy_blue_heading:
+        weight: -31
+        enabled: true
+      paid_card:
+        weight: -30
+        enabled: false
+      paid_cards:
+        weight: -29
+        enabled: false
+      paid_headline_text:
+        weight: -28
+        enabled: false
+      paid_text_banner:
+        weight: -27
+        enabled: false
+      paid_two_column:
+        weight: -26
+        enabled: false
+      reasons:
+        weight: -25
+        enabled: false
+      reasons_to_choose_uagc:
+        weight: -35
+        enabled: false
+      red_heading:
+        weight: -32
+        enabled: true
+      success_stories_profile_header:
+        weight: -24
+        enabled: false
+      success_stories_profile_header_d:
+        weight: -23
+        enabled: false
+      success_stories_sidebar_quote:
+        weight: -22
+        enabled: false
+      success_stories_video_section:
+        weight: -21
+        enabled: false
+      success_story_profile_video:
+        weight: -20
+        enabled: false
+      wysiwyg_paragraph:
+        weight: -19
+        enabled: false
+field_type: entity_reference_revisions

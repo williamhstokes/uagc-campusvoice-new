@@ -1,0 +1,19 @@
+uuid: 0448b1f0-b4a2-4b39-a208-7d203c505fc5
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_header_text
+    - paragraphs.paragraphs_type.success_story_profile_video
+id: paragraph.success_story_profile_video.field_header_text
+field_name: field_header_text
+entity_type: paragraph
+bundle: success_story_profile_video
+label: 'Header Text'
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

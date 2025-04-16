@@ -1,0 +1,20 @@
+uuid: da0fd3c3-0d5d-4c04-8d3c-be09a8fee06f
+langcode: en
+status: true
+dependencies:
+  module:
+    - entity_reference_revisions
+    - paragraphs
+id: paragraph.field_yellow_section_3
+field_name: field_yellow_section_3
+entity_type: paragraph
+type: entity_reference_revisions
+settings:
+  target_type: paragraph
+module: entity_reference_revisions
+locked: false
+cardinality: 1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

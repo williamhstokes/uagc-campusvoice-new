@@ -1,0 +1,17 @@
+uuid: bd8b0598-027c-44af-81bf-18e5f0aeefa7
+langcode: en
+status: true
+dependencies:
+  module:
+    - focal_point
+name: side_image
+label: 'Side Image'
+effects:
+  6137d597-00dc-4490-9a21-57f6a6b072ab:
+    uuid: 6137d597-00dc-4490-9a21-57f6a6b072ab
+    id: focal_point_scale_and_crop
+    weight: 2
+    data:
+      width: 314
+      height: 381
+      crop_type: focal_point

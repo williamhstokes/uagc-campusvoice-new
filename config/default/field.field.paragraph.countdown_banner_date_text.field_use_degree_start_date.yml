@@ -1,0 +1,21 @@
+uuid: 2984b04b-931c-4cb0-a638-08b16d73c59d
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_use_degree_start_date
+    - paragraphs.paragraphs_type.countdown_banner_date_text
+id: paragraph.countdown_banner_date_text.field_use_degree_start_date
+field_name: field_use_degree_start_date
+entity_type: paragraph
+bundle: countdown_banner_date_text
+label: 'Use Degree Start Date'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  on_label: 'On'
+  off_label: 'Off'
+field_type: boolean

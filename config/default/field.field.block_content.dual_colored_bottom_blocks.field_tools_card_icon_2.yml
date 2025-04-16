@@ -1,0 +1,21 @@
+uuid: d0d92b6e-66d6-4a11-a543-23c1322450fb
+langcode: en
+status: true
+dependencies:
+  config:
+    - block_content.type.dual_colored_bottom_blocks
+    - field.storage.block_content.field_tools_card_icon_2
+  module:
+    - options
+id: block_content.dual_colored_bottom_blocks.field_tools_card_icon_2
+field_name: field_tools_card_icon_2
+entity_type: block_content
+bundle: dual_colored_bottom_blocks
+label: 'Block 2 Card Icon'
+description: ''
+required: true
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: list_string

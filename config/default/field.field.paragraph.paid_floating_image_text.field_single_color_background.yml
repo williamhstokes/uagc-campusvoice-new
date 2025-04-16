@@ -1,0 +1,21 @@
+uuid: 87b5d5e5-faf2-435a-b6da-37198deee599
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_single_color_background
+    - paragraphs.paragraphs_type.paid_floating_image_text
+  module:
+    - options
+id: paragraph.paid_floating_image_text.field_single_color_background
+field_name: field_single_color_background
+entity_type: paragraph
+bundle: paid_floating_image_text
+label: 'Single Color Background'
+description: 'By default the design for this pattern will display as two toned. If this field is used, it can be a single white or gray background'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: list_string

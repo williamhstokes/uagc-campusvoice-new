@@ -1,0 +1,21 @@
+uuid: f7a6ddab-43da-4942-a61f-47b590f76f69
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_quote
+    - paragraphs.paragraphs_type.header_quote_block
+  module:
+    - text
+id: paragraph.header_quote_block.field_quote
+field_name: field_quote
+entity_type: paragraph
+bundle: header_quote_block
+label: Quote
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: text_long

@@ -1,0 +1,390 @@
+uuid: d4094f12-4316-4d1c-80cd-5ffe5c0e6175
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_navy_red_heading
+    - paragraphs.paragraphs_type.navy_blue_heading
+    - paragraphs.paragraphs_type.paid_reasons_to_choose_uagc
+    - paragraphs.paragraphs_type.red_heading
+  module:
+    - entity_reference_revisions
+id: paragraph.paid_reasons_to_choose_uagc.field_navy_red_heading
+field_name: field_navy_red_heading
+entity_type: paragraph
+bundle: paid_reasons_to_choose_uagc
+label: 'Navy/Red Heading'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:paragraph'
+  handler_settings:
+    target_bundles:
+      red_heading: red_heading
+      navy_blue_heading: navy_blue_heading
+    negate: 0
+    target_bundles_drag_drop:
+      accordion:
+        weight: 122
+        enabled: false
+      accordion_faq:
+        weight: 123
+        enabled: false
+      accordion_item:
+        weight: 124
+        enabled: false
+      accreditation_logos:
+        weight: 125
+        enabled: false
+      advisor_form_cta:
+        weight: 126
+        enabled: false
+      advisor_form_cta_two_step:
+        weight: 127
+        enabled: false
+      benefits_grid:
+        weight: 128
+        enabled: false
+      blog_listing:
+        weight: 129
+        enabled: false
+      blog_tools:
+        weight: 130
+        enabled: false
+      ccpa_webform:
+        weight: 131
+        enabled: false
+      commencement_2_column_content:
+        weight: 132
+        enabled: false
+      commencement_feature_space_with_:
+        weight: 133
+        enabled: false
+      commencement_hero:
+        weight: 134
+        enabled: false
+      commencement_large_content:
+        weight: 135
+        enabled: false
+      commencement_learn_more:
+        weight: 136
+        enabled: false
+      commencement_live_feed:
+        weight: 137
+        enabled: false
+      commencement_tile_grid:
+        weight: 138
+        enabled: false
+      commencement_tiles:
+        weight: 139
+        enabled: false
+      commencement_video:
+        weight: 140
+        enabled: false
+      completion_journey_:
+        weight: 141
+        enabled: false
+      credit_breakdown:
+        weight: 142
+        enabled: false
+      cta_with_side_content:
+        weight: 143
+        enabled: false
+      degree_comparison:
+        weight: 144
+        enabled: false
+      degree_finder:
+        weight: 145
+        enabled: false
+      degree_finder_fields:
+        weight: 146
+        enabled: false
+      degree_list_sidebar:
+        weight: 147
+        enabled: false
+      degrees_by_interest:
+        weight: 148
+        enabled: false
+      disclaimer_footnote_single:
+        weight: 149
+        enabled: false
+      disclaimer_footnotes:
+        weight: 150
+        enabled: false
+      dynamic_phone_number_config:
+        weight: 151
+        enabled: false
+      events_two_column_cards:
+        weight: 152
+        enabled: false
+      faculty_biography:
+        weight: 153
+        enabled: false
+      faculty_grid:
+        weight: 154
+        enabled: false
+      faculty_members_layout:
+        weight: 155
+        enabled: false
+      faculty_profile_background:
+        weight: 156
+        enabled: false
+      feature_space_basic:
+        weight: 157
+        enabled: false
+      feature_space_with_image:
+        weight: 158
+        enabled: false
+      featured_posts:
+        weight: 159
+        enabled: false
+      find_your_path:
+        weight: 160
+        enabled: false
+      floating_image_text:
+        weight: 161
+        enabled: false
+      grid_item:
+        weight: 162
+        enabled: false
+      header_content_with_ctas:
+        weight: 163
+        enabled: false
+      header_cta:
+        weight: 164
+        enabled: false
+      header_quote_block:
+        weight: 165
+        enabled: false
+      header_text_block:
+        weight: 166
+        enabled: false
+      heading_cta_callout:
+        weight: 167
+        enabled: false
+      hero_no_image:
+        weight: 168
+        enabled: false
+      icon_block:
+        weight: 169
+        enabled: false
+      icon_grid:
+        weight: 170
+        enabled: false
+      icon_grid_item:
+        weight: 171
+        enabled: false
+      icon_text_block:
+        weight: 172
+        enabled: false
+      image_card:
+        weight: 173
+        enabled: false
+      image_card_layout:
+        weight: 174
+        enabled: false
+      image_link_blocks:
+        weight: 175
+        enabled: false
+      image_link_list:
+        weight: 176
+        enabled: false
+      image_list:
+        weight: 177
+        enabled: false
+      interest_card:
+        weight: 178
+        enabled: false
+      intro_block:
+        weight: 179
+        enabled: false
+      journey_accordion_item:
+        weight: 180
+        enabled: false
+      journey_steps:
+        weight: 181
+        enabled: false
+      jump_link:
+        weight: 182
+        enabled: false
+      links:
+        weight: 183
+        enabled: false
+      list_items:
+        weight: 184
+        enabled: false
+      media_bar:
+        weight: 185
+        enabled: false
+      navy_blue_heading:
+        weight: 187
+        enabled: true
+      offset_header_content_block:
+        weight: 188
+        enabled: false
+      paid_2_step:
+        weight: 189
+        enabled: false
+      paid_card:
+        weight: 190
+        enabled: false
+      paid_cards:
+        weight: 191
+        enabled: false
+      paid_headline_text:
+        weight: 192
+        enabled: false
+      paid_hero_space:
+        weight: 193
+        enabled: false
+      paid_reasons_to_choose_uagc:
+        weight: 121
+        enabled: false
+      paid_text_banner:
+        weight: 194
+        enabled: false
+      paid_two_column:
+        weight: 195
+        enabled: false
+      paid_two_column_plain:
+        weight: 196
+        enabled: false
+      partner_display:
+        weight: 197
+        enabled: false
+      path_section:
+        weight: 198
+        enabled: false
+      profile_background:
+        weight: 199
+        enabled: false
+      quote_slider:
+        weight: 200
+        enabled: false
+      reasons:
+        weight: 201
+        enabled: false
+      reasons_to_choose_uagc:
+        weight: 202
+        enabled: false
+      red_heading:
+        weight: 186
+        enabled: true
+      related_articles:
+        weight: 203
+        enabled: false
+      rfi_one_step_for_edu_pages:
+        weight: 204
+        enabled: false
+      rfi_two_step_for_edu_pages:
+        weight: 205
+        enabled: false
+      sidebar_background:
+        weight: 206
+        enabled: false
+      sidebar_links_and_content:
+        weight: 207
+        enabled: false
+      skinny_link:
+        weight: 208
+        enabled: false
+      skinny_links:
+        weight: 209
+        enabled: false
+      stats_banner:
+        weight: 210
+        enabled: false
+      stats_data:
+        weight: 211
+        enabled: false
+      sticky_form_header:
+        weight: 212
+        enabled: false
+      success_stories_grid:
+        weight: 213
+        enabled: false
+      success_stories_profile_header:
+        weight: 214
+        enabled: false
+      success_stories_profile_header_d:
+        weight: 215
+        enabled: false
+      success_stories_sidebar_quote:
+        weight: 216
+        enabled: false
+      success_stories_video_section:
+        weight: 217
+        enabled: false
+      success_story_profile_video:
+        weight: 218
+        enabled: false
+      testimonial_column:
+        weight: 219
+        enabled: false
+      testimonial_columns:
+        weight: 220
+        enabled: false
+      testimonial_with_picture:
+        weight: 221
+        enabled: false
+      text_block:
+        weight: 222
+        enabled: false
+      three_column_text_block:
+        weight: 223
+        enabled: false
+      tools_card:
+        weight: 224
+        enabled: false
+      tuition_and_fees:
+        weight: 225
+        enabled: false
+      tuition_and_fees_table:
+        weight: 226
+        enabled: false
+      tuition_and_fees_table_row:
+        weight: 227
+        enabled: false
+      tuition_calculator:
+        weight: 228
+        enabled: false
+      two_column_image_cta:
+        weight: 229
+        enabled: false
+      vertical_path:
+        weight: 230
+        enabled: false
+      wysiwyg_paragraph:
+        weight: 231
+        enabled: false
+      wysiwyg_zes:
+        weight: 232
+        enabled: false
+      zes_basic_content:
+        weight: 233
+        enabled: false
+      zes_funnel_square:
+        weight: 234
+        enabled: false
+      zes_funnel_squares:
+        weight: 235
+        enabled: false
+      zes_medium_form_header:
+        weight: 236
+        enabled: false
+      zes_partner_divider:
+        weight: 237
+        enabled: false
+      zes_tabbed_degree_listing:
+        weight: 238
+        enabled: false
+      zes_two_column_tab:
+        weight: 239
+        enabled: false
+      zes_two_column_tabs:
+        weight: 240
+        enabled: false
+field_type: entity_reference_revisions

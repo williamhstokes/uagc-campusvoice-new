@@ -1,0 +1,22 @@
+uuid: fa5a0d75-ee4c-41f8-90a9-61e793b50184
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_body_content
+    - paragraphs.paragraphs_type.text_with_links_items
+  module:
+    - text
+id: paragraph.text_with_links_items.field_body_content
+field_name: field_body_content
+entity_type: paragraph
+bundle: text_with_links_items
+label: 'Body Content'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  allowed_formats: {  }
+field_type: text_long

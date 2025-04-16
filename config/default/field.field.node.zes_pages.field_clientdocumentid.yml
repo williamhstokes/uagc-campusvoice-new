@@ -1,0 +1,19 @@
+uuid: 043cba49-2bbd-4998-8f65-66a84b60fe20
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_clientdocumentid
+    - node.type.zes_pages
+id: node.zes_pages.field_clientdocumentid
+field_name: field_clientdocumentid
+entity_type: node
+bundle: zes_pages
+label: 'Client Document ID'
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

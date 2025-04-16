@@ -1,0 +1,23 @@
+uuid: 07d58922-483e-4812-bd0f-412518a6ff6c
+langcode: en
+status: true
+dependencies:
+  module:
+    - focal_point
+name: image_card_424x239
+label: 'Image Card (424x239)'
+effects:
+  73839f24-8502-49b0-a3d1-cb318cff0edf:
+    uuid: 73839f24-8502-49b0-a3d1-cb318cff0edf
+    id: focal_point_scale_and_crop
+    weight: 1
+    data:
+      width: 424
+      height: 239
+      crop_type: focal_point
+  c23fd017-0c36-492d-8f7e-8b734c72a09c:
+    uuid: c23fd017-0c36-492d-8f7e-8b734c72a09c
+    id: image_convert
+    weight: 2
+    data:
+      extension: webp

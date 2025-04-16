@@ -1,0 +1,34 @@
+uuid: 37fb590f-f63e-4a25-ad1a-8d55e807c5ef
+langcode: en
+status: true
+dependencies:
+  config:
+    - core.entity_view_mode.node.teaser
+    - field.field.node.landing_page.field_body_paragraphs
+    - field.field.node.landing_page.field_disable_hztl_metatag
+    - field.field.node.landing_page.field_header_paragraphs
+    - field.field.node.landing_page.field_hztl_metadata_content
+    - field.field.node.landing_page.field_meta_tag
+    - field.field.node.landing_page.field_phone_number_override
+    - field.field.node.landing_page.field_schemajson
+    - node.type.landing_page
+  module:
+    - user
+id: node.landing_page.teaser
+targetEntityType: node
+bundle: landing_page
+mode: teaser
+content:
+  links:
+    settings: {  }
+    third_party_settings: {  }
+    weight: 100
+    region: content
+hidden:
+  field_body_paragraphs: true
+  field_disable_hztl_metatag: true
+  field_header_paragraphs: true
+  field_hztl_metadata_content: true
+  field_meta_tag: true
+  field_phone_number_override: true
+  field_schemajson: true

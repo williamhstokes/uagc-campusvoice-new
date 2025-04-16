@@ -1,0 +1,21 @@
+uuid: 51ae1c17-20db-499d-b151-1b5db920ef7c
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_content
+    - paragraphs.paragraphs_type.image_card_layout
+  module:
+    - text
+id: paragraph.image_card_layout.field_content
+field_name: field_content
+entity_type: paragraph
+bundle: image_card_layout
+label: 'Image Card Description'
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: text_long

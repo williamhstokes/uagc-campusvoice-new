@@ -1,0 +1,18 @@
+uuid: dd0add64-e6c1-457f-9ecd-1e65ffee834f
+langcode: en
+status: true
+dependencies:
+  config:
+    - node.type.enrollment_tour
+id: node.enrollment_tour.metatag
+field_name: metatag
+entity_type: node
+bundle: enrollment_tour
+label: 'Metatags (Hidden field for JSON support)'
+description: 'The meta tags for the entity.'
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: map

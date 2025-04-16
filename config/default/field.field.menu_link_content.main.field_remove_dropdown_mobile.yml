@@ -1,0 +1,23 @@
+uuid: cce94da1-03d4-40fd-95e0-82b65fe6223e
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.menu_link_content.field_remove_dropdown_mobile
+    - system.menu.main
+id: menu_link_content.main.field_remove_dropdown_mobile
+field_name: field_remove_dropdown_mobile
+entity_type: menu_link_content
+bundle: main
+label: 'Remove Dropdown on Mobile'
+description: ''
+required: false
+translatable: false
+default_value:
+  -
+    value: 0
+default_value_callback: ''
+settings:
+  on_label: 'On'
+  off_label: 'Off'
+field_type: boolean

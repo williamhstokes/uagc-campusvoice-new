@@ -1,0 +1,42 @@
+uuid: 1998d37e-cc1a-46b4-9f9c-923e58db1b5d
+langcode: en
+status: true
+dependencies:
+  module:
+    - options
+    - paragraphs
+id: paragraph.field_tools_card_color
+field_name: field_tools_card_color
+entity_type: paragraph
+type: list_string
+settings:
+  allowed_values:
+    -
+      value: '--orange'
+      label: Orange
+    -
+      value: '--river'
+      label: River
+    -
+      value: '--purple'
+      label: Purple
+    -
+      value: '--blue'
+      label: Blue
+    -
+      value: '--az-blue'
+      label: 'Arizona Blue'
+    -
+      value: '--az-red'
+      label: 'Arizona Red'
+    -
+      value: '--light-gray'
+      label: 'Light Gray'
+  allowed_values_function: ''
+module: options
+locked: false
+cardinality: 1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

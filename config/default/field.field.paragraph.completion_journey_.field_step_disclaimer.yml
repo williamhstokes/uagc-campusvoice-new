@@ -1,0 +1,21 @@
+uuid: 719c5572-edb1-402a-9384-914abbdcbe42
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_step_disclaimer
+    - paragraphs.paragraphs_type.completion_journey_
+  module:
+    - text
+id: paragraph.completion_journey_.field_step_disclaimer
+field_name: field_step_disclaimer
+entity_type: paragraph
+bundle: completion_journey_
+label: Disclaimer
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: text_long

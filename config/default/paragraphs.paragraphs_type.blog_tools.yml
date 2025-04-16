@@ -1,0 +1,10 @@
+uuid: 1ae41d6f-34cd-4789-a4a2-e93ce59a37d1
+langcode: en
+status: true
+dependencies: {  }
+id: blog_tools
+label: 'Tools Section'
+icon_uuid: null
+icon_default: null
+description: ''
+behavior_plugins: {  }

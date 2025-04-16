@@ -1,0 +1,14 @@
+uuid: f0a209c2-5790-4b97-8664-5d24f9734aee
+langcode: en
+status: true
+dependencies:
+  module:
+    - comment
+id: cron.comment
+crontab: '*/15 * * * *'
+plugin: cron
+type: comment
+configuration: {  }
+provider: comment
+single: false
+weight: 0

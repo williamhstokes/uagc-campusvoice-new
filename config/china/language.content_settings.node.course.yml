@@ -1,0 +1,18 @@
+uuid: ae8b34d7-418c-43fd-a765-468d7f3cb418
+langcode: zh-hant
+status: true
+dependencies:
+  config:
+    - node.type.course
+  module:
+    - content_translation
+third_party_settings:
+  content_translation:
+    enabled: false
+    bundle_settings:
+      untranslatable_fields_hide: '1'
+id: node.course
+target_entity_type_id: node
+target_bundle: course
+default_langcode: site_default
+language_alterable: false

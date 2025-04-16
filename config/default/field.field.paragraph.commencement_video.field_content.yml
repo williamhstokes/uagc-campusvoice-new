@@ -1,0 +1,21 @@
+uuid: 811293a1-997c-4b3a-b806-a866e8dcc23f
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_content
+    - paragraphs.paragraphs_type.commencement_video
+  module:
+    - text
+id: paragraph.commencement_video.field_content
+field_name: field_content
+entity_type: paragraph
+bundle: commencement_video
+label: 'Content HTML'
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: text_long

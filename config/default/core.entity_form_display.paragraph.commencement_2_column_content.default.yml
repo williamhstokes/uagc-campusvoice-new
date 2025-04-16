@@ -1,0 +1,78 @@
+uuid: 2be6ee38-277a-4947-b5cf-6e7d76b39114
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.commencement_2_column_content.field_large_image
+    - field.field.paragraph.commencement_2_column_content.field_large_image_content
+    - field.field.paragraph.commencement_2_column_content.field_large_image_header
+    - field.field.paragraph.commencement_2_column_content.field_large_image_link_url
+    - field.field.paragraph.commencement_2_column_content.field_large_image_on_left
+    - field.field.paragraph.commencement_2_column_content.field_large_image_youtube_url
+    - image.style.thumbnail
+    - paragraphs.paragraphs_type.commencement_2_column_content
+  module:
+    - image
+    - link
+    - text
+id: paragraph.commencement_2_column_content.default
+targetEntityType: paragraph
+bundle: commencement_2_column_content
+mode: default
+content:
+  field_large_image:
+    type: image_image
+    weight: 0
+    region: content
+    settings:
+      progress_indicator: throbber
+      preview_image_style: thumbnail
+    third_party_settings: {  }
+  field_large_image_content:
+    type: text_textarea
+    weight: 1
+    region: content
+    settings:
+      rows: 5
+      placeholder: ''
+    third_party_settings: {  }
+  field_large_image_header:
+    type: string_textfield
+    weight: 2
+    region: content
+    settings:
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+  field_large_image_link_url:
+    type: link_default
+    weight: 3
+    region: content
+    settings:
+      placeholder_url: ''
+      placeholder_title: ''
+    third_party_settings: {  }
+  field_large_image_on_left:
+    type: boolean_checkbox
+    weight: 4
+    region: content
+    settings:
+      display_label: true
+    third_party_settings: {  }
+  field_large_image_youtube_url:
+    type: string_textfield
+    weight: 5
+    region: content
+    settings:
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+  status:
+    type: boolean_checkbox
+    weight: 6
+    region: content
+    settings:
+      display_label: true
+    third_party_settings: {  }
+hidden:
+  created: true

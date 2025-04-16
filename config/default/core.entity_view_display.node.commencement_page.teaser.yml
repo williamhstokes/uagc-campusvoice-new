@@ -1,0 +1,40 @@
+uuid: 3cbeab45-3e66-4f48-a015-e784b03a9517
+langcode: en
+status: true
+dependencies:
+  config:
+    - core.entity_view_mode.node.teaser
+    - field.field.node.commencement_page.field_constrain_width_of_body
+    - field.field.node.commencement_page.field_disable_hztl_metatag
+    - field.field.node.commencement_page.field_header_paragraphs
+    - field.field.node.commencement_page.field_hide_modal_form
+    - field.field.node.commencement_page.field_hide_submenu_on_desktop
+    - field.field.node.commencement_page.field_hztl_metadata_content
+    - field.field.node.commencement_page.field_invert_footer_colors
+    - field.field.node.commencement_page.field_paragraphs
+    - field.field.node.commencement_page.field_schemajson
+    - field.field.node.commencement_page.field_show_graduation_background
+    - node.type.commencement_page
+  module:
+    - user
+id: node.commencement_page.teaser
+targetEntityType: node
+bundle: commencement_page
+mode: teaser
+content:
+  links:
+    settings: {  }
+    third_party_settings: {  }
+    weight: 100
+    region: content
+hidden:
+  field_constrain_width_of_body: true
+  field_disable_hztl_metatag: true
+  field_header_paragraphs: true
+  field_hide_modal_form: true
+  field_hide_submenu_on_desktop: true
+  field_hztl_metadata_content: true
+  field_invert_footer_colors: true
+  field_paragraphs: true
+  field_schemajson: true
+  field_show_graduation_background: true

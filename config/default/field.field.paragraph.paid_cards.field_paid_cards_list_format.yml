@@ -1,0 +1,21 @@
+uuid: 15fa7ad5-2b6b-4180-8fca-94ed3a7600f1
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_paid_cards_list_format
+    - paragraphs.paragraphs_type.paid_cards
+  module:
+    - options
+id: paragraph.paid_cards.field_paid_cards_list_format
+field_name: field_paid_cards_list_format
+entity_type: paragraph
+bundle: paid_cards
+label: 'Paid Cards List Format'
+description: ''
+required: true
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: list_string

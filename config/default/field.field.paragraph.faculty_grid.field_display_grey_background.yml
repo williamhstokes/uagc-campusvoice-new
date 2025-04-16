@@ -1,0 +1,23 @@
+uuid: 2aa20681-fdef-4162-95d4-6a558e6e65fa
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_display_grey_background
+    - paragraphs.paragraphs_type.faculty_grid
+id: paragraph.faculty_grid.field_display_grey_background
+field_name: field_display_grey_background
+entity_type: paragraph
+bundle: faculty_grid
+label: 'Display Grey Background'
+description: ''
+required: false
+translatable: true
+default_value:
+  -
+    value: 0
+default_value_callback: ''
+settings:
+  on_label: 'On'
+  off_label: 'Off'
+field_type: boolean

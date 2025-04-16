@@ -1,0 +1,18 @@
+uuid: c1a1741e-5eb8-4ac7-8aed-db77c50bc860
+langcode: zh-hant
+status: true
+dependencies:
+  config:
+    - paragraphs.paragraphs_type.ccpa_webform
+  module:
+    - content_translation
+third_party_settings:
+  content_translation:
+    enabled: true
+    bundle_settings:
+      untranslatable_fields_hide: '1'
+id: paragraph.ccpa_webform
+target_entity_type_id: paragraph
+target_bundle: ccpa_webform
+default_langcode: site_default
+language_alterable: true

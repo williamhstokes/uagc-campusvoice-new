@@ -1,0 +1,38 @@
+uuid: 223e0387-23a1-4823-9d28-f6461929a0b4
+langcode: en
+status: true
+dependencies:
+  config:
+    - core.entity_view_mode.media.side_image
+    - field.field.media.image.field_cta
+    - field.field.media.image.field_media_image
+    - field.field.media.image.field_old_id
+    - image.style.side_image
+    - media.type.image
+  module:
+    - image
+_core:
+  default_config_hash: B1a2aBHmUulUZN6HrxITEH1tSResuVjXMBEv1lUBtOo
+id: media.image.side_image
+targetEntityType: media
+bundle: image
+mode: side_image
+content:
+  field_media_image:
+    type: image
+    label: visually_hidden
+    settings:
+      image_link: ''
+      image_style: side_image
+      image_loading:
+        attribute: lazy
+    third_party_settings: {  }
+    weight: 0
+    region: content
+hidden:
+  created: true
+  field_cta: true
+  field_old_id: true
+  name: true
+  thumbnail: true
+  uid: true

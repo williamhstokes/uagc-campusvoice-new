@@ -1,0 +1,20 @@
+uuid: ea7f544b-63e9-4868-997f-f3974d121ff4
+langcode: en
+status: true
+dependencies:
+  config:
+    - taxonomy.vocabulary.specialization
+  module:
+    - text
+id: taxonomy_term.specialization.description
+field_name: description
+entity_type: taxonomy_term
+bundle: specialization
+label: Description
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: text_long

@@ -1,0 +1,23 @@
+uuid: e284efed-9655-44e9-b341-5eddc80a91f1
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_is_right
+    - paragraphs.paragraphs_type.offset_header_content_block
+id: paragraph.offset_header_content_block.field_is_right
+field_name: field_is_right
+entity_type: paragraph
+bundle: offset_header_content_block
+label: Left/Right
+description: ''
+required: false
+translatable: true
+default_value:
+  -
+    value: 0
+default_value_callback: ''
+settings:
+  on_label: 'On'
+  off_label: 'Off'
+field_type: boolean

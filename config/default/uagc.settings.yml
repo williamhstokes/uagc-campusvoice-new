@@ -1,0 +1,13 @@
+features:
+  node_user_picture: 1
+  comment_user_picture: 1
+  comment_user_verification: 1
+  favicon: 1
+logo:
+  use_default: 1
+favicon:
+  use_default: 0
+  path: favicon.ico
+  mimetype: image/vnd.microsoft.icon
+googlespeechcreds: "{\r\n  \"type\": \"service_account\",\r\n  \"project_id\": \"text-to-speech-335019\",\r\n  \"private_key_id\": \"08224eb6e58eb3daca11aa21ef19dea9a1dc37b9\",\r\n  \"private_key\": \"-----BEGIN PRIVATE KEY-----\\nMIIEvgIBADANBgkqhkiG9w0BAQEFAASCBKgwggSkAgEAAoIBAQCkIl/7XSQhp92O\\neDCZinuWvn9Ngi+W8t6dD2LBdXSTjM8IGMEH67KzzhmvMfQql/RaR/yIUurPyJ2b\\nTwir27L4CzsBwUUmcYKf5dZ580tWuTBm1hgx+cCUdlPhG1XkwPAqjmtXvF+sjrav\\nOOAUd93imibnBcQJUjnhwWSxThYr5lhBsUzvmXdB5XtrDsQQzRg1bJwjkxmhKjkC\\n6IlNnvDkBydMiBoCd4kmPZPCpIHEBrR8ooW7/aPwLUWFC3boPySOFn+luyqhBL4v\\nFr6+wOvLOGVw+S6wyo99ZQHHIrfQfFZ3KjvWmkWpmj1qDrtMcoQz8j8t8W9g7HHN\\n1NETu7rDAgMBAAECggEANtYTOjA+m43xXCF0nz+gldb0Qil+C9D9pfyXcmny9j7j\\nhmF60FIjRKZVd25ZlIdrCGSnjsYhFCWC3noTvBMtImjiIG55U2Q2D4Ti2KB7qbA6\\nZwkdUUkPWaqE0J7o3gHF23n0i/3v+v89MqJuXvhDJet5ltKa0cBqfS23HfOoPabw\\nKY5lU1AvxNqLZ5Tx3xHKcgav3k9XjoJkRxJcggszkJJnl4n3knn2n2mK2iINXXy6\\nJpgESQolkCJCYk8vbwD38TAz9uxzQaJ3hbHhhKph+umMltx/tRZkLbLqIrXu0+xp\\nmkovJ+oIdoYO9IF93Dfr0z7MNab6Usldo5P5DBhoHQKBgQDmdH33U1Y+/xUzKlMX\\n96ogxLwUAXz8AWUDCHgFW/ygBYiBgNpFhRQy1hN0okWxj6NGV5kZ/V1ZHlg54rN4\\nPzJ0im2vRfc7TTOfXfnnYUV5zAixz1jOhYSEvsndEG6SxithZhAPPvEpOtfOC7wf\\nNFz6mFeVVAoUT59XKYnJHRtdHQKBgQC2U+5z9csMqVMTldEao5uS/cquk37P+V2x\\neXJuk/q/DmWUCskNpvPLlxdt0pRVPw5hut9U2epz6dT4IBtaFTxhI48gBJBOo4eW\\nkzkEKYHMUzK5WYh+gK6JBBoCIKkl479pDc7AGKY2gUL+WpH5vmXrOLftyB4/3n9n\\nS2X0wjZRXwKBgD9A0iJEWXPJB8SXZV86txNvbEABeJCiwVrnxCmUae5yFlmVSFO0\\nhyq833Iv5/kod6Qi/v7HMAv57DVXJ/NlRS//nsNw7L72HaksXh9H743SlsBXLQTi\\nWNEmnLl0fSUEB3wgS2Aj4oVyhTEkv2nBMZQGpGN0QZ/5ir6dxBfTSWNxAoGBAJsI\\ndyPnBka328o1g94w6+JrJuKWzCevlDmKWQEplvbKGRluqlKPeZHN4cAiZLqvqVz0\\nd15BBZiWZd6t/lP05qh6ggLpnoMfjfU9LigZ2yKQQ/tS5Dsc1EvxTuQsPWfYZjO/\\n5+NzkjGabAq3nJRNj4AZdFwd44rPeGmutP0P/vvlAoGBAKvLe5amJUj/iQL4glps\\nUgX0O5jtMu/02dcJRnpKEwT/1IpbXDZM7oLLWS6VBCLY9IRuwRbPWqoEmF+N1IvY\\nd9rpyhT4sUoxu5qGqlRVzMVhWGgdIxEOhDJ7+i5cuDBBtkYTTJGWYdKBHzZ7JQuT\\nOdY0KR9oSoRJV6+MSuWJFcHO\\n-----END PRIVATE KEY-----\\n\",\r\n  \"client_email\": \"text-to-speech-uagc-blog@text-to-speech-335019.iam.gserviceaccount.com\",\r\n  \"client_id\": \"103076003199452972040\",\r\n  \"auth_uri\": \"https://accounts.google.com/o/oauth2/auth\",\r\n  \"token_uri\": \"https://oauth2.googleapis.com/token\",\r\n  \"auth_provider_x509_cert_url\": \"https://www.googleapis.com/oauth2/v1/certs\",\r\n  \"client_x509_cert_url\": \"https://www.googleapis.com/robot/v1/metadata/x509/text-to-speech-uagc-blog%40text-to-speech-335019.iam.gserviceaccount.com\"\r\n}"
+js_page_mapping: ''

@@ -1,0 +1,21 @@
+uuid: 7abb88e5-d72a-487c-801f-19c1c70fef58
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_content
+    - paragraphs.paragraphs_type.three_column_text_block
+  module:
+    - text
+id: paragraph.three_column_text_block.field_content
+field_name: field_content
+entity_type: paragraph
+bundle: three_column_text_block
+label: 'Optional Copy'
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: text_long

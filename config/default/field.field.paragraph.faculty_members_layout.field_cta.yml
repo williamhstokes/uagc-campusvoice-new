@@ -1,0 +1,23 @@
+uuid: 75f59445-e61f-4bba-8fa8-a07dfd60a271
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_cta
+    - paragraphs.paragraphs_type.faculty_members_layout
+  module:
+    - link
+id: paragraph.faculty_members_layout.field_cta
+field_name: field_cta
+entity_type: paragraph
+bundle: faculty_members_layout
+label: 'CTA Link'
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  title: 2
+  link_type: 17
+field_type: link

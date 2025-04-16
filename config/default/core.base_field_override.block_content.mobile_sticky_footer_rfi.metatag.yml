@@ -1,0 +1,18 @@
+uuid: 98b31dae-5fd1-4d1a-8296-7e6fbf79d517
+langcode: en
+status: true
+dependencies:
+  config:
+    - block_content.type.mobile_sticky_footer_rfi
+id: block_content.mobile_sticky_footer_rfi.metatag
+field_name: metatag
+entity_type: block_content
+bundle: mobile_sticky_footer_rfi
+label: 'Metatags (Hidden field for JSON support)'
+description: 'The meta tags for the entity.'
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: map

@@ -1,0 +1,19 @@
+uuid: 6424ac0d-333d-464f-8f0f-5c49c754744e
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_hztl_metadata_content
+    - node.type.tools_page
+id: node.tools_page.field_hztl_metadata_content
+field_name: field_hztl_metadata_content
+entity_type: node
+bundle: tools_page
+label: 'HZTL Metadata Content'
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

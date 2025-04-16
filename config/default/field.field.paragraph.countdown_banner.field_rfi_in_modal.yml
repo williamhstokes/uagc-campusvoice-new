@@ -1,0 +1,23 @@
+uuid: 9decb2d5-6b24-40ca-8bdd-33307685e4f8
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_rfi_in_modal
+    - paragraphs.paragraphs_type.countdown_banner
+id: paragraph.countdown_banner.field_rfi_in_modal
+field_name: field_rfi_in_modal
+entity_type: paragraph
+bundle: countdown_banner
+label: 'RFI In Modal'
+description: ''
+required: false
+translatable: true
+default_value:
+  -
+    value: 0
+default_value_callback: ''
+settings:
+  on_label: 'On'
+  off_label: 'Off'
+field_type: boolean

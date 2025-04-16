@@ -1,0 +1,10 @@
+uuid: 49f73fe0-3f01-4cb9-9bf6-7303fe8ff64c
+langcode: en
+status: true
+dependencies: {  }
+id: media_bar
+label: 'ZES Media Bar'
+icon_uuid: null
+icon_default: null
+description: ''
+behavior_plugins: {  }

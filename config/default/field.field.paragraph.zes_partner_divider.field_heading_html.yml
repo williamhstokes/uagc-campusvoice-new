@@ -1,0 +1,21 @@
+uuid: 5c0ad2d4-8c1b-472a-aa53-882b9eda0c5b
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_heading_html
+    - paragraphs.paragraphs_type.zes_partner_divider
+  module:
+    - text
+id: paragraph.zes_partner_divider.field_heading_html
+field_name: field_heading_html
+entity_type: paragraph
+bundle: zes_partner_divider
+label: 'Center Text Block Heading'
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: text_long

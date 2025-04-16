@@ -1,0 +1,21 @@
+uuid: 9ddd182b-4cfc-4e77-a5fb-9a18a3d0eab5
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_tools_card_icon
+    - paragraphs.paragraphs_type.tools_card
+  module:
+    - options
+id: paragraph.tools_card.field_tools_card_icon
+field_name: field_tools_card_icon
+entity_type: paragraph
+bundle: tools_card
+label: 'Tools Card Icon'
+description: ''
+required: true
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: list_string

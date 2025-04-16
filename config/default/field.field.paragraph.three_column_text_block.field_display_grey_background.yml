@@ -1,0 +1,23 @@
+uuid: 939d1d29-846b-4a81-880b-bff87f0110c7
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_display_grey_background
+    - paragraphs.paragraphs_type.three_column_text_block
+id: paragraph.three_column_text_block.field_display_grey_background
+field_name: field_display_grey_background
+entity_type: paragraph
+bundle: three_column_text_block
+label: 'Display Grey Background'
+description: ''
+required: false
+translatable: true
+default_value:
+  -
+    value: 0
+default_value_callback: ''
+settings:
+  on_label: 'On'
+  off_label: 'Off'
+field_type: boolean

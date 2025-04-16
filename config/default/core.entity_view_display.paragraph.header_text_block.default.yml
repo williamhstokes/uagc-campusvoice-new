@@ -1,0 +1,22 @@
+uuid: 51398b7b-030d-46fe-bd2a-e94ebcc8e15b
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.header_text_block.field_content
+    - paragraphs.paragraphs_type.header_text_block
+  module:
+    - text
+id: paragraph.header_text_block.default
+targetEntityType: paragraph
+bundle: header_text_block
+mode: default
+content:
+  field_content:
+    type: text_default
+    label: hidden
+    settings: {  }
+    third_party_settings: {  }
+    weight: 0
+    region: content
+hidden: {  }

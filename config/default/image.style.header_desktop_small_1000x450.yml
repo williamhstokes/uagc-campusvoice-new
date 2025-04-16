@@ -1,0 +1,17 @@
+uuid: 02728584-a0ca-4a40-9c4a-ec723c5c649b
+langcode: en
+status: true
+dependencies:
+  module:
+    - focal_point
+name: header_desktop_small_1000x450
+label: header_desktop_small_1000x450
+effects:
+  327c37c5-fc51-42f5-af3a-c8617a957fcd:
+    uuid: 327c37c5-fc51-42f5-af3a-c8617a957fcd
+    id: focal_point_scale_and_crop
+    weight: 1
+    data:
+      width: 1000
+      height: 450
+      crop_type: focal_point

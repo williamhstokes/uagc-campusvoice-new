@@ -1,0 +1,21 @@
+uuid: ef1214af-8d4f-4477-ad97-a46b5e1dc7f3
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_header
+    - paragraphs.paragraphs_type.partner_display
+  module:
+    - text
+id: paragraph.partner_display.field_header
+field_name: field_header
+entity_type: paragraph
+bundle: partner_display
+label: Header
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: text

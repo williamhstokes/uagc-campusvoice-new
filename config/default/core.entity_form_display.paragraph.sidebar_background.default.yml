@@ -1,0 +1,44 @@
+uuid: 9e2f0de1-028a-40bf-b6a3-20b2652bb8e9
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.sidebar_background.field_heading
+    - field.field.paragraph.sidebar_background.field_list_items
+    - paragraphs.paragraphs_type.sidebar_background
+  module:
+    - paragraphs
+id: paragraph.sidebar_background.default
+targetEntityType: paragraph
+bundle: sidebar_background
+mode: default
+content:
+  field_heading:
+    type: string_textfield
+    weight: 0
+    region: content
+    settings:
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+  field_list_items:
+    type: entity_reference_paragraphs
+    weight: 1
+    region: content
+    settings:
+      title: Paragraph
+      title_plural: Paragraphs
+      edit_mode: open
+      add_mode: dropdown
+      form_display_mode: default
+      default_paragraph_type: ''
+    third_party_settings: {  }
+  status:
+    type: boolean_checkbox
+    weight: 2
+    region: content
+    settings:
+      display_label: true
+    third_party_settings: {  }
+hidden:
+  created: true

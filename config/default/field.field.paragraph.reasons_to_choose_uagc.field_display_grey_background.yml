@@ -1,0 +1,23 @@
+uuid: f834e148-35a0-4aa5-8007-93af826c5953
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_display_grey_background
+    - paragraphs.paragraphs_type.reasons_to_choose_uagc
+id: paragraph.reasons_to_choose_uagc.field_display_grey_background
+field_name: field_display_grey_background
+entity_type: paragraph
+bundle: reasons_to_choose_uagc
+label: 'Display Grey Background'
+description: ''
+required: false
+translatable: true
+default_value:
+  -
+    value: 0
+default_value_callback: ''
+settings:
+  on_label: 'On'
+  off_label: 'Off'
+field_type: boolean

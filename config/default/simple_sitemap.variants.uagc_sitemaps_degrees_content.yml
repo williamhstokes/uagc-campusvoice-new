@@ -1,0 +1,4 @@
+variants:
+  online-degrees:
+    label: Degrees
+    weight: 3

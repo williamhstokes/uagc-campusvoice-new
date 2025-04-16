@@ -1,0 +1,29 @@
+uuid: 94e1e689-1e8c-479b-83fa-126ce867d8de
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_college
+    - paragraphs.paragraphs_type.degree_list_sidebar
+    - taxonomy.vocabulary.college
+id: paragraph.degree_list_sidebar.field_college
+field_name: field_college
+entity_type: paragraph
+bundle: degree_list_sidebar
+label: College
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:taxonomy_term'
+  handler_settings:
+    target_bundles:
+      college: college
+    sort:
+      field: name
+      direction: asc
+    auto_create: false
+    auto_create_bundle: ''
+field_type: entity_reference

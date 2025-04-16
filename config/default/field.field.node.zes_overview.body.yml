@@ -1,0 +1,28 @@
+uuid: 3f3c0c75-4705-42cb-972b-facc535a3828
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.body
+    - node.type.zes_overview
+  module:
+    - linkchecker
+    - text
+third_party_settings:
+  linkchecker:
+    scan: true
+    extractor: html_link_extractor
+id: node.zes_overview.body
+field_name: body
+entity_type: node
+bundle: zes_overview
+label: Body
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  display_summary: true
+  required_summary: false
+field_type: text_with_summary

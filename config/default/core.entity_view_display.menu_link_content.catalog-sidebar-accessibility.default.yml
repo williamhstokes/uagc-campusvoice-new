@@ -1,0 +1,17 @@
+uuid: 708abcaf-d8b6-4a8d-80c9-55055532ae51
+langcode: en
+status: true
+dependencies:
+  config:
+    - system.menu.catalog-sidebar-accessibility
+id: menu_link_content.catalog-sidebar-accessibility.default
+targetEntityType: menu_link_content
+bundle: catalog-sidebar-accessibility
+mode: default
+content:
+  children:
+    settings: {  }
+    third_party_settings: {  }
+    weight: 1
+    region: content
+hidden: {  }

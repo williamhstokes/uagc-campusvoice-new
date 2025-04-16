@@ -1,0 +1,23 @@
+uuid: ccf8ca26-0943-4024-8d28-88ebafa456a0
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.body
+    - node.type.success_story_profile_page
+  module:
+    - text
+id: node.success_story_profile_page.body
+field_name: body
+entity_type: node
+bundle: success_story_profile_page
+label: 'Featured Summary'
+description: 'Summary that will appear in the, "Featured Stories" section'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  display_summary: false
+  required_summary: false
+field_type: text_with_summary

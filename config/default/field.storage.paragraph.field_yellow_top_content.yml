@@ -1,0 +1,19 @@
+uuid: e149259f-fb2e-47ed-9a57-e42ed9f6f781
+langcode: en
+status: true
+dependencies:
+  module:
+    - paragraphs
+    - text
+id: paragraph.field_yellow_top_content
+field_name: field_yellow_top_content
+entity_type: paragraph
+type: text_long
+settings: {  }
+module: text
+locked: false
+cardinality: 1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

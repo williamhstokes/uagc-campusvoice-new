@@ -1,0 +1,21 @@
+uuid: 145882f9-ab54-4ec1-b490-a4d4842e695c
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_heading_html
+    - paragraphs.paragraphs_type.paid_center_text_block_with_logo
+  module:
+    - text
+id: paragraph.paid_center_text_block_with_logo.field_heading_html
+field_name: field_heading_html
+entity_type: paragraph
+bundle: paid_center_text_block_with_logo
+label: 'Center Text Block Heading'
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: text_long

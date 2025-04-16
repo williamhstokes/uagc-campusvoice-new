@@ -1,0 +1,43 @@
+uuid: 687981c7-c483-417c-a7b0-dfbac2a936d4
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.disclaimer_footnotes.field_custom_css
+    - field.field.paragraph.disclaimer_footnotes.field_disclaimer_footnotes
+    - field.field.paragraph.disclaimer_footnotes.field_display_grey_background
+    - field.field.paragraph.disclaimer_footnotes.field_top_bottom_padding
+    - paragraphs.paragraphs_type.disclaimer_footnotes
+  module:
+    - entity_reference_revisions
+    - options
+id: paragraph.disclaimer_footnotes.default
+targetEntityType: paragraph
+bundle: disclaimer_footnotes
+mode: default
+content:
+  field_custom_css:
+    type: basic_string
+    label: hidden
+    settings: {  }
+    third_party_settings: {  }
+    weight: 2
+    region: content
+  field_disclaimer_footnotes:
+    type: entity_reference_revisions_entity_view
+    label: hidden
+    settings:
+      view_mode: default
+      link: ''
+    third_party_settings: {  }
+    weight: 0
+    region: content
+  field_top_bottom_padding:
+    type: list_default
+    label: hidden
+    settings: {  }
+    third_party_settings: {  }
+    weight: 1
+    region: content
+hidden:
+  field_display_grey_background: true

@@ -1,0 +1,28 @@
+uuid: 6f2befdd-5731-447d-a952-4f80217e6f01
+langcode: en
+status: true
+dependencies:
+  module:
+    - system
+  theme:
+    - journalism
+_core:
+  default_config_hash: X9I1OB0W3WlWtrK-CNcg6hNWwa8wficanpH8pYnDZDE
+id: journalism_local_tasks
+theme: journalism
+region: header
+weight: -16
+provider: null
+plugin: local_tasks_block
+settings:
+  id: local_tasks_block
+  label: Tabs
+  label_display: '0'
+  provider: core
+  primary: true
+  secondary: true
+visibility:
+  request_path:
+    id: request_path
+    negate: true
+    pages: "/search/catalogs\r\n/search/node\r\n"

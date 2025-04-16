@@ -1,0 +1,26 @@
+uuid: b6ba1ed2-4d27-456a-b921-194a0f5b1b10
+langcode: en
+status: false
+dependencies:
+  config:
+    - webform.webform.lead_flow_cta
+  module:
+    - webform
+  theme:
+    - uagc
+id: request_information_one_step
+theme: uagc
+region: content
+weight: -2
+provider: null
+plugin: webform_block
+settings:
+  id: webform_block
+  label: 'Request Information One Step'
+  label_display: '0'
+  provider: webform
+  webform_id: lead_flow_cta
+  default_data: ''
+  redirect: false
+  lazy: false
+visibility: {  }

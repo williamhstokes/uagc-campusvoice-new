@@ -1,0 +1,35 @@
+uuid: 1be8f8a7-3126-438f-a22d-36c464a2b6c2
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.blog_tools.field_tools_card
+    - paragraphs.paragraphs_type.blog_tools
+  module:
+    - paragraphs
+id: paragraph.blog_tools.default
+targetEntityType: paragraph
+bundle: blog_tools
+mode: default
+content:
+  field_tools_card:
+    type: entity_reference_paragraphs
+    weight: 0
+    region: content
+    settings:
+      title: Paragraph
+      title_plural: Paragraphs
+      edit_mode: open
+      add_mode: dropdown
+      form_display_mode: default
+      default_paragraph_type: ''
+    third_party_settings: {  }
+  status:
+    type: boolean_checkbox
+    weight: 1
+    region: content
+    settings:
+      display_label: true
+    third_party_settings: {  }
+hidden:
+  created: true

@@ -1,0 +1,18 @@
+uuid: 037126bf-b87e-463e-af50-79ddfb33a97a
+langcode: zh-hant
+status: true
+dependencies:
+  config:
+    - paragraphs.paragraphs_type.skinny_links
+  module:
+    - content_translation
+third_party_settings:
+  content_translation:
+    enabled: true
+    bundle_settings:
+      untranslatable_fields_hide: '1'
+id: paragraph.skinny_links
+target_entity_type_id: paragraph
+target_bundle: skinny_links
+default_langcode: site_default
+language_alterable: true

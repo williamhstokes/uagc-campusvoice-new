@@ -1,0 +1,19 @@
+uuid: dafa7870-e284-44a5-89ec-da63b3dc8383
+langcode: en
+status: true
+dependencies:
+  module:
+    - link
+    - paragraphs
+id: paragraph.field_top_link
+field_name: field_top_link
+entity_type: paragraph
+type: link
+settings: {  }
+module: link
+locked: false
+cardinality: 1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

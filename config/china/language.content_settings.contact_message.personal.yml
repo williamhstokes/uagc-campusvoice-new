@@ -1,0 +1,11 @@
+uuid: a46445f6-de5c-4019-9258-2892dda77ee0
+langcode: zh-hant
+status: true
+dependencies:
+  config:
+    - contact.form.personal
+id: contact_message.personal
+target_entity_type_id: contact_message
+target_bundle: personal
+default_langcode: site_default
+language_alterable: false

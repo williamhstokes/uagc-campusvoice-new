@@ -1,0 +1,23 @@
+uuid: cf486588-01bb-47c3-871a-dd4113cff7fe
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_disable_hztl_metatag
+    - node.type.enrollment_tour
+id: node.enrollment_tour.field_disable_hztl_metatag
+field_name: field_disable_hztl_metatag
+entity_type: node
+bundle: enrollment_tour
+label: 'Disable HZTL Metatag'
+description: ''
+required: false
+translatable: false
+default_value:
+  -
+    value: 0
+default_value_callback: ''
+settings:
+  on_label: 'On'
+  off_label: 'Off'
+field_type: boolean

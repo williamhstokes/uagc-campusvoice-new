@@ -1,0 +1,10 @@
+uuid: a77de946-1555-4947-9751-34336fb008af
+langcode: en
+status: true
+dependencies: {  }
+id: icon_grid
+label: 'ZES Icon Grid'
+icon_uuid: null
+icon_default: null
+description: ''
+behavior_plugins: {  }

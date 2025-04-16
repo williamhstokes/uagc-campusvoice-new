@@ -1,0 +1,19 @@
+uuid: 43550752-d5ca-492c-8ad8-8c7c09b4447a
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_headline
+    - paragraphs.paragraphs_type.feature_space_with_image
+id: paragraph.feature_space_with_image.field_headline
+field_name: field_headline
+entity_type: paragraph
+bundle: feature_space_with_image
+label: Headline
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

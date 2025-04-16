@@ -1,0 +1,10 @@
+uuid: 9da8a150-2d5b-4fc6-bfdf-edf0f4d43ba6
+langcode: en
+status: true
+dependencies: {  }
+id: paid_headline_text
+label: 'Paid Headline Text'
+icon_uuid: null
+icon_default: null
+description: ''
+behavior_plugins: {  }

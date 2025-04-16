@@ -1,0 +1,23 @@
+uuid: 087f0ca2-0f8c-4596-a65a-cd555af83bc8
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_background_grey
+    - paragraphs.paragraphs_type.completion_journey_
+id: paragraph.completion_journey_.field_background_grey
+field_name: field_background_grey
+entity_type: paragraph
+bundle: completion_journey_
+label: 'Background Grey'
+description: ''
+required: false
+translatable: true
+default_value:
+  -
+    value: 0
+default_value_callback: ''
+settings:
+  on_label: 'On'
+  off_label: 'Off'
+field_type: boolean

@@ -1,0 +1,21 @@
+uuid: e47e01c5-86ca-43ef-aa99-761a36219942
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_icon_selection
+    - paragraphs.paragraphs_type.profile_background
+  module:
+    - options
+id: paragraph.profile_background.field_icon_selection
+field_name: field_icon_selection
+entity_type: paragraph
+bundle: profile_background
+label: 'Profile Background Icon'
+description: ''
+required: true
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: list_string

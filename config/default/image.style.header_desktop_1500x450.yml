@@ -1,0 +1,17 @@
+uuid: b240eae2-769e-4b1e-9f8b-a0b1ae13384e
+langcode: en
+status: true
+dependencies:
+  module:
+    - focal_point
+name: header_desktop_1500x450
+label: 'Header Desktop 1500x450'
+effects:
+  fb3aa26a-6147-4967-8aad-4c25b5b96b1a:
+    uuid: fb3aa26a-6147-4967-8aad-4c25b5b96b1a
+    id: focal_point_scale_and_crop
+    weight: 1
+    data:
+      width: 1500
+      height: 450
+      crop_type: focal_point

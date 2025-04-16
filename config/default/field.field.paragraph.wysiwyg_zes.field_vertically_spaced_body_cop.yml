@@ -1,0 +1,23 @@
+uuid: bc1a319e-1469-4690-b120-f681c62cc6f3
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_vertically_spaced_body_cop
+    - paragraphs.paragraphs_type.wysiwyg_zes
+id: paragraph.wysiwyg_zes.field_vertically_spaced_body_cop
+field_name: field_vertically_spaced_body_cop
+entity_type: paragraph
+bundle: wysiwyg_zes
+label: 'Vertically Spaced Body Copy'
+description: ''
+required: false
+translatable: true
+default_value:
+  -
+    value: 0
+default_value_callback: ''
+settings:
+  on_label: 'On'
+  off_label: 'Off'
+field_type: boolean

@@ -1,0 +1,24 @@
+uuid: c946905a-0366-4800-993b-9bf60bb9e421
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.commencement_tile_grid.field_grid_items
+    - paragraphs.paragraphs_type.commencement_tile_grid
+  module:
+    - entity_reference_revisions
+id: paragraph.commencement_tile_grid.default
+targetEntityType: paragraph
+bundle: commencement_tile_grid
+mode: default
+content:
+  field_grid_items:
+    type: entity_reference_revisions_entity_view
+    label: above
+    settings:
+      view_mode: default
+      link: ''
+    third_party_settings: {  }
+    weight: 0
+    region: content
+hidden: {  }

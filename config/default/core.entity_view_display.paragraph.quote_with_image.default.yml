@@ -1,0 +1,53 @@
+uuid: b15e31fe-8b08-4038-8a2f-2325ffdbe1d5
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.quote_with_image.field_autor
+    - field.field.paragraph.quote_with_image.field_autor_desc
+    - field.field.paragraph.quote_with_image.field_image
+    - field.field.paragraph.quote_with_image.field_paragraph_body
+    - paragraphs.paragraphs_type.quote_with_image
+  module:
+    - text
+id: paragraph.quote_with_image.default
+targetEntityType: paragraph
+bundle: quote_with_image
+mode: default
+content:
+  field_autor:
+    type: string
+    label: above
+    settings:
+      link_to_entity: false
+    third_party_settings: {  }
+    weight: 2
+    region: content
+  field_autor_desc:
+    type: string
+    label: above
+    settings:
+      link_to_entity: false
+    third_party_settings: {  }
+    weight: 3
+    region: content
+  field_image:
+    type: entity_reference_entity_view
+    label: hidden
+    settings:
+      view_mode: autor_image
+      link: false
+    third_party_settings: {  }
+    weight: 0
+    region: content
+  field_paragraph_body:
+    type: text_default
+    label: hidden
+    settings: {  }
+    third_party_settings: {  }
+    weight: 1
+    region: content
+hidden:
+  field_bg_class: true
+  field_jumplink_label: true
+  field_remove_padding: true

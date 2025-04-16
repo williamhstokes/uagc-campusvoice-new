@@ -1,0 +1,23 @@
+uuid: b1d93cb0-4e59-469c-a82c-26dd62b12bbc
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_alternate_phone_number
+    - node.type.zes_pages
+  module:
+    - link
+id: node.zes_pages.field_alternate_phone_number
+field_name: field_alternate_phone_number
+entity_type: node
+bundle: zes_pages
+label: 'Alternate Phone Number'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  title: 1
+  link_type: 17
+field_type: link

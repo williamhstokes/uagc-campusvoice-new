@@ -1,0 +1,35 @@
+uuid: 00e54a98-b01e-4b8f-ad23-3b6ded503a92
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.commencement_feature_space_with_.field_headline
+    - field.field.paragraph.commencement_feature_space_with_.field_img
+    - paragraphs.paragraphs_type.commencement_feature_space_with_
+  module:
+    - image
+id: paragraph.commencement_feature_space_with_.default
+targetEntityType: paragraph
+bundle: commencement_feature_space_with_
+mode: default
+content:
+  field_headline:
+    type: string
+    label: above
+    settings:
+      link_to_entity: false
+    third_party_settings: {  }
+    weight: 0
+    region: content
+  field_img:
+    type: image
+    label: above
+    settings:
+      image_link: ''
+      image_style: ''
+      image_loading:
+        attribute: lazy
+    third_party_settings: {  }
+    weight: 1
+    region: content
+hidden: {  }

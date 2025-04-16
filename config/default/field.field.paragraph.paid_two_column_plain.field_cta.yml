@@ -1,0 +1,23 @@
+uuid: 7d2cda6b-3b78-4674-ba00-28a13b77ffa8
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_cta
+    - paragraphs.paragraphs_type.paid_two_column_plain
+  module:
+    - link
+id: paragraph.paid_two_column_plain.field_cta
+field_name: field_cta
+entity_type: paragraph
+bundle: paid_two_column_plain
+label: 'Paid Two Column Plain CTA'
+description: 'If a pound "#" sign is used for the URL field, then the CTA will smooth scroll to the RFI or open it in modal.'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  title: 2
+  link_type: 17
+field_type: link

@@ -1,0 +1,14 @@
+uuid: 392fd0b8-2e20-406e-bd6b-1b9ec252ad5d
+langcode: en
+status: true
+dependencies:
+  module:
+    - node
+id: cron.node
+crontab: '*/15 * * * *'
+plugin: cron
+type: node
+configuration: {  }
+provider: node
+single: false
+weight: 0

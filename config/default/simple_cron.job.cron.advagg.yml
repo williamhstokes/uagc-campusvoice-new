@@ -1,0 +1,14 @@
+uuid: 94bf9161-1a0b-439c-9c86-6f1d0407bdf0
+langcode: en
+status: true
+dependencies:
+  module:
+    - advagg
+id: cron.advagg
+crontab: '*/15 * * * *'
+plugin: cron
+type: advagg
+configuration: {  }
+provider: advagg
+single: false
+weight: 0

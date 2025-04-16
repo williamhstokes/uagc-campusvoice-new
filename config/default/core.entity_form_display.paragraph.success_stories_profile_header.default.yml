@@ -1,0 +1,53 @@
+uuid: 09ece545-8199-4550-b3e6-3d11b9e314ba
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.success_stories_profile_header.field_header_text
+    - field.field.paragraph.success_stories_profile_header.field_image
+    - field.field.paragraph.success_stories_profile_header.field_success_stories_degrees
+    - paragraphs.paragraphs_type.success_stories_profile_header
+  module:
+    - media_library
+    - paragraphs
+id: paragraph.success_stories_profile_header.default
+targetEntityType: paragraph
+bundle: success_stories_profile_header
+mode: default
+content:
+  field_header_text:
+    type: string_textfield
+    weight: 0
+    region: content
+    settings:
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+  field_image:
+    type: media_library_widget
+    weight: 2
+    region: content
+    settings:
+      media_types: {  }
+    third_party_settings: {  }
+  field_success_stories_degrees:
+    type: entity_reference_paragraphs
+    weight: 1
+    region: content
+    settings:
+      title: Paragraph
+      title_plural: Paragraphs
+      edit_mode: open
+      add_mode: dropdown
+      form_display_mode: default
+      default_paragraph_type: ''
+    third_party_settings: {  }
+  status:
+    type: boolean_checkbox
+    weight: 3
+    region: content
+    settings:
+      display_label: true
+    third_party_settings: {  }
+hidden:
+  created: true

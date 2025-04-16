@@ -1,0 +1,10 @@
+uuid: 80dc2772-118d-41b5-a0b8-9f35fb0efa20
+langcode: en
+status: true
+dependencies: {  }
+id: accordion_faq
+label: 'Accordion FAQ'
+icon_uuid: null
+icon_default: null
+description: ''
+behavior_plugins: {  }

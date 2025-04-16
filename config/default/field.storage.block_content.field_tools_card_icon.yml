@@ -1,0 +1,27 @@
+uuid: 736511cd-b907-4ed0-9be9-8aef0ec9d481
+langcode: en
+status: true
+dependencies:
+  module:
+    - block_content
+    - options
+id: block_content.field_tools_card_icon
+field_name: field_tools_card_icon
+entity_type: block_content
+type: list_string
+settings:
+  allowed_values:
+    -
+      value: find-degree
+      label: 'Find Degree Icon'
+    -
+      value: online-learning
+      label: 'Online Learning Icon'
+  allowed_values_function: ''
+module: options
+locked: false
+cardinality: 1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

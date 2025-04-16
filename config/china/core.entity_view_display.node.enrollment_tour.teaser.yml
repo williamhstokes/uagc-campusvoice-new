@@ -1,0 +1,29 @@
+uuid: 758a7714-0908-4aab-b043-74251367491c
+langcode: en
+status: true
+dependencies:
+  config:
+    - core.entity_view_mode.node.teaser
+    - field.field.node.enrollment_tour.field_disable_hztl_metatag
+    - field.field.node.enrollment_tour.field_hztl_metadata_content
+    - field.field.node.enrollment_tour.field_meta_tag
+    - field.field.node.enrollment_tour.field_schemajson
+    - node.type.enrollment_tour
+  module:
+    - user
+id: node.enrollment_tour.teaser
+targetEntityType: node
+bundle: enrollment_tour
+mode: teaser
+content:
+  links:
+    settings: {  }
+    third_party_settings: {  }
+    weight: 100
+    region: content
+hidden:
+  field_disable_hztl_metatag: true
+  field_hztl_metadata_content: true
+  field_meta_tag: true
+  field_schemajson: true
+  langcode: true

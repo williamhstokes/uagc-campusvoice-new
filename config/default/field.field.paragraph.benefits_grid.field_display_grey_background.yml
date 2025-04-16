@@ -1,0 +1,23 @@
+uuid: 60c5ce31-203f-4ee7-99ad-8ac07d0b3250
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_display_grey_background
+    - paragraphs.paragraphs_type.benefits_grid
+id: paragraph.benefits_grid.field_display_grey_background
+field_name: field_display_grey_background
+entity_type: paragraph
+bundle: benefits_grid
+label: 'Display Grey Background'
+description: ''
+required: false
+translatable: true
+default_value:
+  -
+    value: 0
+default_value_callback: ''
+settings:
+  on_label: 'On'
+  off_label: 'Off'
+field_type: boolean

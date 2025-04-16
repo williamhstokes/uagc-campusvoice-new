@@ -1,0 +1,100 @@
+uuid: b1b9ac57-aa97-402f-9905-b1988d26b517
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_list_items
+    - paragraphs.paragraphs_type.list_items
+    - paragraphs.paragraphs_type.sidebar_background
+  module:
+    - entity_reference_revisions
+id: paragraph.sidebar_background.field_list_items
+field_name: field_list_items
+entity_type: paragraph
+bundle: sidebar_background
+label: 'Sidebar Background Points'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:paragraph'
+  handler_settings:
+    target_bundles:
+      list_items: list_items
+    negate: 0
+    target_bundles_drag_drop:
+      blog_tools:
+        weight: 26
+        enabled: false
+      faculty_profile_background:
+        weight: 27
+        enabled: false
+      featured_posts:
+        weight: 28
+        enabled: false
+      floating_image_text:
+        weight: 29
+        enabled: false
+      list_items:
+        weight: 30
+        enabled: true
+      navy_blue_heading:
+        weight: 31
+        enabled: false
+      paid_card:
+        weight: 32
+        enabled: false
+      paid_cards:
+        weight: 33
+        enabled: false
+      paid_headline_text:
+        weight: 34
+        enabled: false
+      paid_text_banner:
+        weight: 35
+        enabled: false
+      paid_two_column:
+        weight: 36
+        enabled: false
+      reasons:
+        weight: 37
+        enabled: false
+      reasons_to_choose_uagc:
+        weight: 38
+        enabled: false
+      red_heading:
+        weight: 39
+        enabled: false
+      sidebar_background:
+        weight: 25
+        enabled: false
+      success_stories_grid:
+        weight: 40
+        enabled: false
+      success_stories_profile_header:
+        weight: 41
+        enabled: false
+      success_stories_profile_header_d:
+        weight: 42
+        enabled: false
+      success_stories_sidebar_quote:
+        weight: 43
+        enabled: false
+      success_stories_video_section:
+        weight: 44
+        enabled: false
+      success_story_profile_video:
+        weight: 45
+        enabled: false
+      tools_card:
+        weight: 46
+        enabled: false
+      wysiwyg_paragraph:
+        weight: 47
+        enabled: false
+      zes_partner_divider:
+        weight: 48
+        enabled: false
+field_type: entity_reference_revisions

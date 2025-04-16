@@ -1,0 +1,9 @@
+uuid: 0f57a299-d1e4-43aa-87c8-4fbb05e888c6
+langcode: en
+status: true
+dependencies: {  }
+name: Emphasis
+vid: emphasis
+description: 'Course emphases'
+weight: 0
+new_revision: false

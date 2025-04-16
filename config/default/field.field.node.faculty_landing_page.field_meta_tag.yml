@@ -1,0 +1,23 @@
+uuid: 314388ae-611d-48bc-a0cb-729131fa9c8a
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_meta_tag
+    - node.type.faculty_landing_page
+  module:
+    - metatag
+id: node.faculty_landing_page.field_meta_tag
+field_name: field_meta_tag
+entity_type: node
+bundle: faculty_landing_page
+label: 'Meta Tag'
+description: ''
+required: false
+translatable: false
+default_value:
+  -
+    value: 'a:1:{s:19:"schema_person_image";s:82:"a:2:{s:5:"@type";s:11:"ImageObject";s:3:"url";s:27:"[node:field_featured_image]";}";}'
+default_value_callback: ''
+settings: {  }
+field_type: metatag

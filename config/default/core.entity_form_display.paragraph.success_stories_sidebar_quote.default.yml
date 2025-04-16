@@ -1,0 +1,29 @@
+uuid: 4211434d-396d-4523-a762-66bff2c69906
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.success_stories_sidebar_quote.field_quote_text
+    - paragraphs.paragraphs_type.success_stories_sidebar_quote
+id: paragraph.success_stories_sidebar_quote.default
+targetEntityType: paragraph
+bundle: success_stories_sidebar_quote
+mode: default
+content:
+  field_quote_text:
+    type: string_textfield
+    weight: 0
+    region: content
+    settings:
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+  status:
+    type: boolean_checkbox
+    weight: 1
+    region: content
+    settings:
+      display_label: true
+    third_party_settings: {  }
+hidden:
+  created: true

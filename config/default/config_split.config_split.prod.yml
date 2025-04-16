@@ -1,0 +1,17 @@
+uuid: 96c1e986-08c3-4562-b0a5-ade156282dfc
+langcode: en
+status: false
+dependencies: {  }
+id: prod
+label: prod
+description: ''
+weight: 0
+stackable: false
+no_patching: false
+storage: folder
+folder: ../config/prod
+module: {  }
+theme: {  }
+complete_list:
+  - uagc_module.settings
+partial_list: {  }

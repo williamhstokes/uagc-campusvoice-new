@@ -1,0 +1,18 @@
+uuid: 4d896701-a09f-4623-b20a-8fc52cc43d24
+langcode: zh-hant
+status: true
+dependencies:
+  config:
+    - paragraphs.paragraphs_type.zes_tabbed_degree_listing
+  module:
+    - content_translation
+third_party_settings:
+  content_translation:
+    enabled: true
+    bundle_settings:
+      untranslatable_fields_hide: '1'
+id: paragraph.zes_tabbed_degree_listing
+target_entity_type_id: paragraph
+target_bundle: zes_tabbed_degree_listing
+default_langcode: site_default
+language_alterable: true

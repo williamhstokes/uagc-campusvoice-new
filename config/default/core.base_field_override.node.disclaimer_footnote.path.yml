@@ -1,0 +1,20 @@
+uuid: 1e8f5385-8dbb-46e2-92f1-2aadf2945f49
+langcode: en
+status: true
+dependencies:
+  config:
+    - node.type.disclaimer_footnote
+  module:
+    - path
+id: node.disclaimer_footnote.path
+field_name: path
+entity_type: node
+bundle: disclaimer_footnote
+label: 'URL alias'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: path

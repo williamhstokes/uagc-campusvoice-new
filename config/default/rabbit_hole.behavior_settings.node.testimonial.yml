@@ -1,0 +1,13 @@
+uuid: e82d4193-2c3d-4f97-9086-f47a9ced93e2
+langcode: en
+status: true
+dependencies:
+  config:
+    - node.type.testimonial
+id: node.testimonial
+targetEntityType: node
+bundle: testimonial
+action: access_denied
+no_bypass: false
+bypass_message: false
+configuration: {  }

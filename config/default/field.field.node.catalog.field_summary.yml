@@ -1,0 +1,19 @@
+uuid: f44c15e1-4d3b-4492-b0aa-4e721feaef36
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_summary
+    - node.type.catalog
+id: node.catalog.field_summary
+field_name: field_summary
+entity_type: node
+bundle: catalog
+label: Summary
+description: 'To be used primarily for SEO purposes. Use the token node:field_summary when using this fields value as the meta description'
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string_long

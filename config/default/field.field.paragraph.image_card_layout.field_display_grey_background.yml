@@ -1,0 +1,23 @@
+uuid: 5efc12b0-a084-4f08-9dd8-54c930af43c6
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_display_grey_background
+    - paragraphs.paragraphs_type.image_card_layout
+id: paragraph.image_card_layout.field_display_grey_background
+field_name: field_display_grey_background
+entity_type: paragraph
+bundle: image_card_layout
+label: 'Display Grey Background'
+description: ''
+required: false
+translatable: true
+default_value:
+  -
+    value: 0
+default_value_callback: ''
+settings:
+  on_label: 'On'
+  off_label: 'Off'
+field_type: boolean

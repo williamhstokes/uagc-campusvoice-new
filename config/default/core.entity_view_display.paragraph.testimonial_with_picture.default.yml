@@ -1,0 +1,94 @@
+uuid: 44b16e71-5187-47f8-b1af-daaac20a54d6
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.testimonial_with_picture.field_content_override
+    - field.field.paragraph.testimonial_with_picture.field_degree
+    - field.field.paragraph.testimonial_with_picture.field_degree_override
+    - field.field.paragraph.testimonial_with_picture.field_display_grey_background
+    - field.field.paragraph.testimonial_with_picture.field_testimonial_content
+    - field.field.paragraph.testimonial_with_picture.field_testimonial_header
+    - field.field.paragraph.testimonial_with_picture.field_testimonial_location
+    - field.field.paragraph.testimonial_with_picture.field_testimonial_name
+    - field.field.paragraph.testimonial_with_picture.field_testimonial_picture
+    - paragraphs.paragraphs_type.testimonial_with_picture
+  module:
+    - image
+    - text
+id: paragraph.testimonial_with_picture.default
+targetEntityType: paragraph
+bundle: testimonial_with_picture
+mode: default
+content:
+  field_content_override:
+    type: text_default
+    label: hidden
+    settings: {  }
+    third_party_settings: {  }
+    weight: 3
+    region: content
+  field_degree:
+    type: basic_string
+    label: hidden
+    settings: {  }
+    third_party_settings: {  }
+    weight: 7
+    region: content
+  field_degree_override:
+    type: text_default
+    label: hidden
+    settings: {  }
+    third_party_settings: {  }
+    weight: 8
+    region: content
+  field_display_grey_background:
+    type: boolean
+    label: above
+    settings:
+      format: default
+      format_custom_false: ''
+      format_custom_true: ''
+    third_party_settings: {  }
+    weight: 0
+    region: content
+  field_testimonial_content:
+    type: basic_string
+    label: hidden
+    settings: {  }
+    third_party_settings: {  }
+    weight: 2
+    region: content
+  field_testimonial_header:
+    type: basic_string
+    label: hidden
+    settings: {  }
+    third_party_settings: {  }
+    weight: 1
+    region: content
+  field_testimonial_location:
+    type: basic_string
+    label: hidden
+    settings: {  }
+    third_party_settings: {  }
+    weight: 6
+    region: content
+  field_testimonial_name:
+    type: basic_string
+    label: hidden
+    settings: {  }
+    third_party_settings: {  }
+    weight: 5
+    region: content
+  field_testimonial_picture:
+    type: image
+    label: hidden
+    settings:
+      image_link: ''
+      image_style: ''
+      image_loading:
+        attribute: lazy
+    third_party_settings: {  }
+    weight: 4
+    region: content
+hidden: {  }

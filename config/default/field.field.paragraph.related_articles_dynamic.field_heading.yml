@@ -1,0 +1,19 @@
+uuid: 23a5604d-3472-496e-92aa-22bf2c7b4110
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_heading
+    - paragraphs.paragraphs_type.related_articles_dynamic
+id: paragraph.related_articles_dynamic.field_heading
+field_name: field_heading
+entity_type: paragraph
+bundle: related_articles_dynamic
+label: Heading
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

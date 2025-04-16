@@ -1,0 +1,18 @@
+uuid: e8dab678-ee19-4ba5-99c8-1eb376a5a3bf
+langcode: zh-hant
+status: true
+dependencies:
+  config:
+    - system.menu.catalog-sidebar-master-s-progams
+  module:
+    - content_translation
+third_party_settings:
+  content_translation:
+    enabled: true
+    bundle_settings:
+      untranslatable_fields_hide: '1'
+id: menu_link_content.catalog-sidebar-master-s-progams
+target_entity_type_id: menu_link_content
+target_bundle: catalog-sidebar-master-s-progams
+default_langcode: site_default
+language_alterable: true

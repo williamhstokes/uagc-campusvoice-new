@@ -1,0 +1,20 @@
+uuid: d09d14fd-4377-47f6-8e99-c20dca0485ff
+langcode: en
+status: true
+dependencies:
+  module:
+    - node
+    - taxonomy
+id: node.field_article_category_secondary
+field_name: field_article_category_secondary
+entity_type: node
+type: entity_reference
+settings:
+  target_type: taxonomy_term
+module: core
+locked: false
+cardinality: 5
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

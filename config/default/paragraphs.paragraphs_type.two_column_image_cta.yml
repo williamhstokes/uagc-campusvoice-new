@@ -1,0 +1,10 @@
+uuid: 6e20bf2e-b98b-4f84-9e5e-b2bfe9938466
+langcode: en
+status: true
+dependencies: {  }
+id: two_column_image_cta
+label: 'ZES Two Column Image CTA'
+icon_uuid: null
+icon_default: null
+description: ''
+behavior_plugins: {  }

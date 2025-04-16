@@ -1,0 +1,56 @@
+uuid: 23d49385-4f72-41b4-a38f-61f8810e656d
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.tuition_and_fees_table_row.field_blue_text
+    - field.field.paragraph.tuition_and_fees_table_row.field_divider_row
+    - field.field.paragraph.tuition_and_fees_table_row.field_header
+    - field.field.paragraph.tuition_and_fees_table_row.field_value
+    - paragraphs.paragraphs_type.tuition_and_fees_table_row
+  module:
+    - text
+id: paragraph.tuition_and_fees_table_row.default
+targetEntityType: paragraph
+bundle: tuition_and_fees_table_row
+mode: default
+content:
+  field_blue_text:
+    type: boolean_checkbox
+    weight: 1
+    region: content
+    settings:
+      display_label: true
+    third_party_settings: {  }
+  field_divider_row:
+    type: boolean_checkbox
+    weight: 0
+    region: content
+    settings:
+      display_label: true
+    third_party_settings: {  }
+  field_header:
+    type: text_textfield
+    weight: 2
+    region: content
+    settings:
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+  field_value:
+    type: text_textfield
+    weight: 3
+    region: content
+    settings:
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+  status:
+    type: boolean_checkbox
+    weight: 4
+    region: content
+    settings:
+      display_label: true
+    third_party_settings: {  }
+hidden:
+  created: true

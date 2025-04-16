@@ -1,0 +1,22 @@
+uuid: f8b65ade-c4d7-43f4-8900-98ce35d78d13
+langcode: en
+status: true
+dependencies:
+  config:
+    - block_content.type.tracking_footer
+id: block_content.tracking_footer.status
+field_name: status
+entity_type: block_content
+bundle: tracking_footer
+label: Published
+description: ''
+required: false
+translatable: false
+default_value:
+  -
+    value: 1
+default_value_callback: ''
+settings:
+  on_label: 'On'
+  off_label: 'Off'
+field_type: boolean

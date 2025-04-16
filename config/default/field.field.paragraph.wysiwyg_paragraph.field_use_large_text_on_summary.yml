@@ -1,0 +1,23 @@
+uuid: d6cddf80-bf59-487b-8ec1-400b338f35d9
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_use_large_text_on_summary
+    - paragraphs.paragraphs_type.wysiwyg_paragraph
+id: paragraph.wysiwyg_paragraph.field_use_large_text_on_summary
+field_name: field_use_large_text_on_summary
+entity_type: paragraph
+bundle: wysiwyg_paragraph
+label: 'Use Large Text on Summary'
+description: ''
+required: false
+translatable: true
+default_value:
+  -
+    value: 0
+default_value_callback: ''
+settings:
+  on_label: 'On'
+  off_label: 'Off'
+field_type: boolean

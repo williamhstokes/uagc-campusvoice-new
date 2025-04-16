@@ -1,0 +1,23 @@
+uuid: 8351b547-2a6a-48d4-b486-c9949f1c876b
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_disable_hztl_metatag
+    - node.type.catalog
+id: node.catalog.field_disable_hztl_metatag
+field_name: field_disable_hztl_metatag
+entity_type: node
+bundle: catalog
+label: 'Disable HZTL Metatag'
+description: ''
+required: false
+translatable: false
+default_value:
+  -
+    value: 0
+default_value_callback: ''
+settings:
+  on_label: 'On'
+  off_label: 'Off'
+field_type: boolean

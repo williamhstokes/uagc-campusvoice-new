@@ -1,0 +1,39 @@
+uuid: f599f353-d19f-4b4d-8bdc-63165aa240a3
+langcode: en
+status: true
+dependencies:
+  config:
+    - webform.webform.accessibility_feedback
+  module:
+    - node
+    - system
+    - webform
+  theme:
+    - journalism
+id: journalism_accessibility_feedback
+theme: journalism
+region: content
+weight: 0
+provider: null
+plugin: webform_block
+settings:
+  id: webform_block
+  label: 'Accessibility Feedback'
+  label_display: visible
+  provider: webform
+  webform_id: accessibility_feedback
+  default_data: ''
+  redirect: false
+  lazy: false
+visibility:
+  request_path:
+    id: request_path
+    negate: false
+    pages: /accessibility-statement
+  'entity_bundle:node':
+    id: 'entity_bundle:node'
+    negate: false
+    context_mapping:
+      node: '@node.node_route_context:node'
+    bundles:
+      page: page

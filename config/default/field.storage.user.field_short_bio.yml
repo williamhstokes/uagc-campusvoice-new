@@ -1,0 +1,19 @@
+uuid: e6002ef6-5119-4829-a795-3effe53427d3
+langcode: en
+status: true
+dependencies:
+  module:
+    - user
+id: user.field_short_bio
+field_name: field_short_bio
+entity_type: user
+type: string_long
+settings:
+  case_sensitive: false
+module: core
+locked: false
+cardinality: 1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

@@ -1,0 +1,51 @@
+uuid: 472d71a5-dd57-4091-a086-d90171f67031
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.profile_background.field_heading
+    - field.field.paragraph.profile_background.field_icon_selection
+    - field.field.paragraph.profile_background.field_list_items
+    - paragraphs.paragraphs_type.profile_background
+  module:
+    - paragraphs
+id: paragraph.profile_background.default
+targetEntityType: paragraph
+bundle: profile_background
+mode: default
+content:
+  field_heading:
+    type: string_textfield
+    weight: 1
+    region: content
+    settings:
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+  field_icon_selection:
+    type: options_select
+    weight: 0
+    region: content
+    settings: {  }
+    third_party_settings: {  }
+  field_list_items:
+    type: entity_reference_paragraphs
+    weight: 2
+    region: content
+    settings:
+      title: Paragraph
+      title_plural: Paragraphs
+      edit_mode: open
+      add_mode: dropdown
+      form_display_mode: default
+      default_paragraph_type: ''
+    third_party_settings: {  }
+  status:
+    type: boolean_checkbox
+    weight: 3
+    region: content
+    settings:
+      display_label: true
+    third_party_settings: {  }
+hidden:
+  created: true

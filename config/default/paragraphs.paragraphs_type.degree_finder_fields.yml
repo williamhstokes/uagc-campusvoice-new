@@ -1,0 +1,10 @@
+uuid: 0f04e508-5cfb-4328-a7bb-f3222c84948b
+langcode: en
+status: true
+dependencies: {  }
+id: degree_finder_fields
+label: 'Degree Finder Fields'
+icon_uuid: null
+icon_default: null
+description: 'Extra fields for the degree finder tool'
+behavior_plugins: {  }

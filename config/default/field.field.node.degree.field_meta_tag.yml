@@ -1,0 +1,23 @@
+uuid: e7482acf-cf83-4832-b2de-e2abf836e7e7
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_meta_tag
+    - node.type.degree
+  module:
+    - metatag
+id: node.degree.field_meta_tag
+field_name: field_meta_tag
+entity_type: node
+bundle: degree
+label: 'Meta Tag'
+description: ''
+required: false
+translatable: false
+default_value:
+  -
+    value: 'a:0:{}'
+default_value_callback: ''
+settings: {  }
+field_type: metatag

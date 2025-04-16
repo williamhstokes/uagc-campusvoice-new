@@ -1,0 +1,21 @@
+uuid: 0f86e2c2-7aab-4383-afc8-81aa1b6d158b
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.red_heading.field_heading
+    - paragraphs.paragraphs_type.red_heading
+id: paragraph.red_heading.default
+targetEntityType: paragraph
+bundle: red_heading
+mode: default
+content:
+  field_heading:
+    type: string
+    label: hidden
+    settings:
+      link_to_entity: false
+    third_party_settings: {  }
+    weight: 0
+    region: content
+hidden: {  }

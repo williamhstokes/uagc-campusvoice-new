@@ -1,0 +1,18 @@
+uuid: dc6c7b7c-9187-447d-92e4-e153554f01e1
+langcode: zh-hant
+status: true
+dependencies:
+  config:
+    - paragraphs.paragraphs_type.icon_text_block
+  module:
+    - content_translation
+third_party_settings:
+  content_translation:
+    enabled: true
+    bundle_settings:
+      untranslatable_fields_hide: '1'
+id: paragraph.icon_text_block
+target_entity_type_id: paragraph
+target_bundle: icon_text_block
+default_langcode: site_default
+language_alterable: true

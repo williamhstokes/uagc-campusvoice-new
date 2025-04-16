@@ -1,0 +1,9 @@
+uuid: 61b29489-3595-416e-b594-dd93efede426
+langcode: en
+status: true
+dependencies: {  }
+name: 'Commencement Icons'
+vid: commencement_icons
+description: null
+weight: 0
+new_revision: false

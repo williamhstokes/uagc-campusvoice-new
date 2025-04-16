@@ -1,0 +1,60 @@
+uuid: 2bfb3c0a-3949-4b32-ae24-ff9d919d95e6
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.link_items.field_link
+    - field.field.paragraph.link_items.field_open_in_new_tab
+    - field.field.paragraph.link_items.field_svg
+    - field.field.paragraph.link_items.field_title
+    - paragraphs.paragraphs_type.link_items
+  module:
+    - link
+id: paragraph.link_items.default
+targetEntityType: paragraph
+bundle: link_items
+mode: default
+content:
+  field_link:
+    type: link
+    label: hidden
+    settings:
+      trim_length: 80
+      url_only: false
+      url_plain: false
+      rel: ''
+      target: ''
+    third_party_settings: {  }
+    weight: 3
+    region: content
+  field_open_in_new_tab:
+    type: boolean
+    label: hidden
+    settings:
+      format: default
+      format_custom_false: ''
+      format_custom_true: ''
+    third_party_settings: {  }
+    weight: 4
+    region: content
+  field_svg:
+    type: entity_reference_entity_view
+    label: hidden
+    settings:
+      view_mode: default
+      link: false
+    third_party_settings: {  }
+    weight: 5
+    region: content
+  field_title:
+    type: string
+    label: hidden
+    settings:
+      link_to_entity: false
+    third_party_settings: {  }
+    weight: 0
+    region: content
+hidden:
+  field_bg_class: true
+  field_jumplink_label: true
+  field_remove_padding: true

@@ -1,0 +1,18 @@
+uuid: 91c4d442-ca75-45d3-abb8-5fe83cfa9d00
+langcode: en
+status: true
+dependencies:
+  config:
+    - taxonomy.vocabulary.college
+id: taxonomy_term.college.name
+field_name: name
+entity_type: taxonomy_term
+bundle: college
+label: Name
+description: ''
+required: true
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

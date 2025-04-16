@@ -1,0 +1,19 @@
+uuid: 82b7f5e7-eec3-4aaf-82b9-90b042210640
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_heading
+    - paragraphs.paragraphs_type.featured_posts
+id: paragraph.featured_posts.field_heading
+field_name: field_heading
+entity_type: paragraph
+bundle: featured_posts
+label: 'Featured Posts Heading'
+description: 'If used, this field will override the selection from the field above'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

@@ -1,0 +1,15 @@
+uuid: 762bafb8-7416-4b7f-b093-18eb9673b274
+langcode: en
+status: false
+dependencies: {  }
+id: media__video
+label: 'Media: Video'
+tags:
+  schema_video_object_content_url: '[media:field_media_oembed_video]'
+  schema_video_object_description: '[current-page:metatag]'
+  schema_video_object_embed_url: '[media:field_media_oembed_video]'
+  schema_video_object_id: '[media:mid]'
+  schema_video_object_name: '[media:name]'
+  schema_video_object_thumbnail_url: '[media:thumbnail]'
+  schema_video_object_type: VideoObject
+  schema_video_object_upload_date: '[media:created]'

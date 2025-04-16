@@ -1,0 +1,19 @@
+uuid: 57693c51-5d30-47d7-97db-93b711ea5a84
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_clientdocumentid
+    - node.type.page
+id: node.page.field_clientdocumentid
+field_name: field_clientdocumentid
+entity_type: node
+bundle: page
+label: 'Client Document ID'
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

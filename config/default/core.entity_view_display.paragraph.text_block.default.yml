@@ -1,0 +1,56 @@
+uuid: afe09e85-d751-4c78-a109-44e79c147216
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.text_block.field_cta
+    - field.field.paragraph.text_block.field_heading
+    - field.field.paragraph.text_block.field_rfi_in_modal
+    - field.field.paragraph.text_block.field_text
+    - field.field.paragraph.text_block.field_text_block_icon
+    - paragraphs.paragraphs_type.text_block
+  module:
+    - link
+id: paragraph.text_block.default
+targetEntityType: paragraph
+bundle: text_block
+mode: default
+content:
+  field_cta:
+    type: link
+    label: hidden
+    settings:
+      trim_length: 80
+      url_only: false
+      url_plain: false
+      rel: ''
+      target: ''
+    third_party_settings: {  }
+    weight: 1
+    region: content
+  field_heading:
+    type: string
+    label: hidden
+    settings:
+      link_to_entity: false
+    third_party_settings: {  }
+    weight: 2
+    region: content
+  field_text:
+    type: basic_string
+    label: hidden
+    settings: {  }
+    third_party_settings: {  }
+    weight: 0
+    region: content
+  field_text_block_icon:
+    type: entity_reference_entity_view
+    label: hidden
+    settings:
+      view_mode: default
+      link: false
+    third_party_settings: {  }
+    weight: 3
+    region: content
+hidden:
+  field_rfi_in_modal: true

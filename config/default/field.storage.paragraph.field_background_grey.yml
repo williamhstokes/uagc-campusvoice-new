@@ -1,0 +1,18 @@
+uuid: c928af80-c50f-4b70-ab0a-01d4e10223bb
+langcode: en
+status: true
+dependencies:
+  module:
+    - paragraphs
+id: paragraph.field_background_grey
+field_name: field_background_grey
+entity_type: paragraph
+type: boolean
+settings: {  }
+module: core
+locked: false
+cardinality: 1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

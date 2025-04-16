@@ -1,0 +1,23 @@
+uuid: cffd940f-ebf2-4bdd-a7b3-49a25cc4a809
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_hide_modal_form
+    - node.type.commencement_page
+id: node.commencement_page.field_hide_modal_form
+field_name: field_hide_modal_form
+entity_type: node
+bundle: commencement_page
+label: 'Hide Modal Form'
+description: ''
+required: false
+translatable: false
+default_value:
+  -
+    value: 0
+default_value_callback: ''
+settings:
+  on_label: 'On'
+  off_label: 'Off'
+field_type: boolean

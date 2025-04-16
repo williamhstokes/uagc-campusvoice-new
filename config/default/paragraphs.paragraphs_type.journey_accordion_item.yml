@@ -1,0 +1,10 @@
+uuid: 8725a7c7-bc31-4f6e-bc25-ca15116ef30f
+langcode: en
+status: true
+dependencies: {  }
+id: journey_accordion_item
+label: 'Accordion Item Override'
+icon_uuid: null
+icon_default: null
+description: ''
+behavior_plugins: {  }

@@ -1,0 +1,10 @@
+uuid: 6af80846-8bf1-4b4a-af22-57fe7444623a
+langcode: en
+status: true
+dependencies: {  }
+id: events_by_tags
+label: 'Events By Tags'
+icon_uuid: null
+icon_default: null
+description: ''
+behavior_plugins: {  }

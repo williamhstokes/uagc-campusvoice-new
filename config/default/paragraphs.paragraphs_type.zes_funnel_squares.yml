@@ -1,0 +1,10 @@
+uuid: 027af149-4624-4111-aee1-d25e08838c5c
+langcode: en
+status: true
+dependencies: {  }
+id: zes_funnel_squares
+label: 'ZES Funnel Squares'
+icon_uuid: null
+icon_default: null
+description: ''
+behavior_plugins: {  }

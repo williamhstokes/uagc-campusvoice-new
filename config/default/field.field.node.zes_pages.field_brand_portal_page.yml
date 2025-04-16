@@ -1,0 +1,23 @@
+uuid: 4921222b-e9a5-406c-9a15-105753159930
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_brand_portal_page
+    - node.type.zes_pages
+id: node.zes_pages.field_brand_portal_page
+field_name: field_brand_portal_page
+entity_type: node
+bundle: zes_pages
+label: 'Brand Portal Page'
+description: ''
+required: false
+translatable: false
+default_value:
+  -
+    value: 0
+default_value_callback: ''
+settings:
+  on_label: 'On'
+  off_label: 'Off'
+field_type: boolean

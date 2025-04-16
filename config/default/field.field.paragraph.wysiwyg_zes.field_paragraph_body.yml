@@ -1,0 +1,21 @@
+uuid: 763117ab-e329-4cca-99c5-b22b5da9c1dd
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_paragraph_body
+    - paragraphs.paragraphs_type.wysiwyg_zes
+  module:
+    - text
+id: paragraph.wysiwyg_zes.field_paragraph_body
+field_name: field_paragraph_body
+entity_type: paragraph
+bundle: wysiwyg_zes
+label: Body
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: text_long

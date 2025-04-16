@@ -1,0 +1,23 @@
+uuid: 03f82ea3-96ba-49a0-a809-5ea224686964
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_display_grey_background
+    - paragraphs.paragraphs_type.zes_basic_content
+id: paragraph.zes_basic_content.field_display_grey_background
+field_name: field_display_grey_background
+entity_type: paragraph
+bundle: zes_basic_content
+label: 'Display Grey Background'
+description: ''
+required: false
+translatable: true
+default_value:
+  -
+    value: 0
+default_value_callback: ''
+settings:
+  on_label: 'On'
+  off_label: 'Off'
+field_type: boolean

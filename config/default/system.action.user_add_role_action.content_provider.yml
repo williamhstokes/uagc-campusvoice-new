@@ -1,0 +1,14 @@
+uuid: 86b82504-4a5a-4b43-9c4d-83964ced36c2
+langcode: en
+status: true
+dependencies:
+  config:
+    - user.role.content_provider
+  module:
+    - user
+id: user_add_role_action.content_provider
+label: 'Add the Content Provider role to the selected user(s)'
+type: user
+plugin: user_add_role_action
+configuration:
+  rid: content_provider

@@ -1,0 +1,21 @@
+uuid: 2c9398c9-e6ab-463e-86bb-fbafe8bd358f
+langcode: en
+status: false
+dependencies:
+  theme:
+    - uagc
+id: degreesbyinterest
+theme: uagc
+region: content
+weight: -4
+provider: null
+plugin: 'block_content:e098eae2-edc4-4762-8bcc-31817d602347'
+settings:
+  id: 'block_content:e098eae2-edc4-4762-8bcc-31817d602347'
+  label: DegreesByInterest
+  label_display: '0'
+  provider: block_content
+  status: true
+  info: ''
+  view_mode: full
+visibility: {  }

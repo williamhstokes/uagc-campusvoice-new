@@ -1,0 +1,18 @@
+uuid: 3188cddf-5193-4f05-ba9f-4e844891ebe5
+langcode: en
+status: true
+dependencies:
+  config:
+    - node.type.commencement_page
+id: node.commencement_page.metatag
+field_name: metatag
+entity_type: node
+bundle: commencement_page
+label: 'Metatags (Hidden field for JSON support)'
+description: 'The meta tags for the entity.'
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: map

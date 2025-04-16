@@ -1,0 +1,10 @@
+uuid: cb11f313-e7d5-4328-b2de-685fee01c510
+langcode: en
+status: true
+dependencies: {  }
+id: press_releases
+label: 'Press Releases'
+icon_uuid: null
+icon_default: null
+description: ''
+behavior_plugins: {  }

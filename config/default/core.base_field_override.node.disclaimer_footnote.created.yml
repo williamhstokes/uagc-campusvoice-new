@@ -1,0 +1,18 @@
+uuid: 9554fd45-2865-424e-96a6-9fb065720a31
+langcode: en
+status: true
+dependencies:
+  config:
+    - node.type.disclaimer_footnote
+id: node.disclaimer_footnote.created
+field_name: created
+entity_type: node
+bundle: disclaimer_footnote
+label: 'Authored on'
+description: 'The time that the node was created.'
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: created

@@ -1,0 +1,61 @@
+uuid: 6ce7ac74-815d-4f2a-ab6b-e921b8729817
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.events_by_tags.field_cta
+    - field.field.paragraph.events_by_tags.field_initial_items
+    - field.field.paragraph.events_by_tags.field_navy_red_heading
+    - field.field.paragraph.events_by_tags.field_tags
+    - paragraphs.paragraphs_type.events_by_tags
+  module:
+    - link
+    - paragraphs
+id: paragraph.events_by_tags.default
+targetEntityType: paragraph
+bundle: events_by_tags
+mode: default
+content:
+  field_cta:
+    type: link_default
+    weight: 1
+    region: content
+    settings:
+      placeholder_url: ''
+      placeholder_title: ''
+    third_party_settings: {  }
+  field_initial_items:
+    type: number
+    weight: 3
+    region: content
+    settings:
+      placeholder: ''
+    third_party_settings: {  }
+  field_navy_red_heading:
+    type: entity_reference_paragraphs
+    weight: 0
+    region: content
+    settings:
+      title: Paragraph
+      title_plural: Paragraphs
+      edit_mode: open
+      add_mode: dropdown
+      form_display_mode: default
+      default_paragraph_type: navy_blue_heading
+    third_party_settings: {  }
+  field_tags:
+    type: entity_reference_autocomplete
+    weight: 2
+    region: content
+    settings:
+      match_operator: CONTAINS
+      match_limit: 10
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+hidden:
+  created: true
+  field_bg_class: true
+  field_jumplink_label: true
+  field_remove_padding: true
+  status: true

@@ -1,0 +1,23 @@
+uuid: 6f078450-e3ff-469e-9cde-24378f7cfd9b
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.menu_link_content.field_display_as_arrow_button
+    - system.menu.thought-leader-summit-nav
+id: menu_link_content.thought-leader-summit-nav.field_display_as_arrow_button
+field_name: field_display_as_arrow_button
+entity_type: menu_link_content
+bundle: thought-leader-summit-nav
+label: 'Display as Arrow Button'
+description: ''
+required: false
+translatable: true
+default_value:
+  -
+    value: 0
+default_value_callback: ''
+settings:
+  on_label: 'On'
+  off_label: 'Off'
+field_type: boolean

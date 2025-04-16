@@ -1,0 +1,90 @@
+uuid: 001899de-d8a2-4b59-b66b-242afd047223
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.node.catalog.field_disable_hztl_metatag
+    - field.field.node.catalog.field_header_paragraphs
+    - field.field.node.catalog.field_hztl_metadata_content
+    - field.field.node.catalog.field_meta_tag
+    - field.field.node.catalog.field_paragraphs
+    - field.field.node.catalog.field_schemajson
+    - field.field.node.catalog.field_summary
+    - node.type.catalog
+  module:
+    - entity_reference_revisions
+    - metatag
+    - user
+id: node.catalog.default
+targetEntityType: node
+bundle: catalog
+mode: default
+content:
+  content_moderation_control:
+    settings: {  }
+    third_party_settings: {  }
+    weight: -20
+    region: content
+  field_disable_hztl_metatag:
+    type: boolean
+    label: above
+    settings:
+      format: default
+      format_custom_false: ''
+      format_custom_true: ''
+    third_party_settings: {  }
+    weight: 5
+    region: content
+  field_header_paragraphs:
+    type: entity_reference_revisions_entity_view
+    label: hidden
+    settings:
+      view_mode: default
+      link: ''
+    third_party_settings: {  }
+    weight: 1
+    region: content
+  field_hztl_metadata_content:
+    type: string
+    label: above
+    settings:
+      link_to_entity: false
+    third_party_settings: {  }
+    weight: 6
+    region: content
+  field_meta_tag:
+    type: metatag_empty_formatter
+    label: hidden
+    settings: {  }
+    third_party_settings: {  }
+    weight: 3
+    region: content
+  field_paragraphs:
+    type: entity_reference_revisions_entity_view
+    label: hidden
+    settings:
+      view_mode: default
+      link: ''
+    third_party_settings: {  }
+    weight: 2
+    region: content
+  field_schemajson:
+    type: basic_string
+    label: hidden
+    settings: {  }
+    third_party_settings: {  }
+    weight: 7
+    region: content
+  field_summary:
+    type: basic_string
+    label: hidden
+    settings: {  }
+    third_party_settings: {  }
+    weight: 4
+    region: content
+  links:
+    settings: {  }
+    third_party_settings: {  }
+    weight: 0
+    region: content
+hidden: {  }

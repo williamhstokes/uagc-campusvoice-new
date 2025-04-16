@@ -1,0 +1,41 @@
+uuid: e695f91a-c808-4027-a19e-da4d27cc3af9
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.taxonomy_term.emphasis.field_graduate_courses
+    - field.field.taxonomy_term.emphasis.field_old_id
+    - field.field.taxonomy_term.emphasis.field_undergraduate_courses
+    - taxonomy.vocabulary.emphasis
+  module:
+    - text
+id: taxonomy_term.emphasis.default
+targetEntityType: taxonomy_term
+bundle: emphasis
+mode: default
+content:
+  description:
+    type: text_default
+    label: hidden
+    settings: {  }
+    third_party_settings: {  }
+    weight: 0
+    region: content
+  field_graduate_courses:
+    type: entity_reference_label
+    label: above
+    settings:
+      link: true
+    third_party_settings: {  }
+    weight: 1
+    region: content
+  field_undergraduate_courses:
+    type: entity_reference_label
+    label: above
+    settings:
+      link: true
+    third_party_settings: {  }
+    weight: 2
+    region: content
+hidden:
+  field_old_id: true

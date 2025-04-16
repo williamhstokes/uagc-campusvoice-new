@@ -1,0 +1,13 @@
+uuid: 8cb78fd5-4b54-423e-9b7c-03cf921e12c2
+langcode: en
+status: true
+dependencies:
+  config:
+    - node.type.article
+id: node.article
+targetEntityType: node
+bundle: article
+action: display_page
+no_bypass: false
+bypass_message: false
+configuration: {  }

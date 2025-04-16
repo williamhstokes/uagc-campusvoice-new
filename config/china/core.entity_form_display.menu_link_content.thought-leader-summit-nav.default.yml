@@ -1,0 +1,73 @@
+uuid: 49bd63de-a458-43f4-8590-4d98976f80f1
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.menu_link_content.thought-leader-summit-nav.field_display_as_arrow_button
+    - field.field.menu_link_content.thought-leader-summit-nav.field_header_non_link
+    - field.field.menu_link_content.thought-leader-summit-nav.field_hide_on_mobile
+    - field.field.menu_link_content.thought-leader-summit-nav.field_remove_dropdown_mobile
+    - system.menu.thought-leader-summit-nav
+  module:
+    - link
+    - menu_item_extras
+id: menu_link_content.thought-leader-summit-nav.default
+targetEntityType: menu_link_content
+bundle: thought-leader-summit-nav
+mode: default
+content:
+  field_display_as_arrow_button:
+    type: boolean_checkbox
+    weight: 22
+    region: content
+    settings:
+      display_label: true
+    third_party_settings: {  }
+  field_header_non_link:
+    type: boolean_checkbox
+    weight: 21
+    region: content
+    settings:
+      display_label: true
+    third_party_settings: {  }
+  field_hide_on_mobile:
+    type: boolean_checkbox
+    weight: 23
+    region: content
+    settings:
+      display_label: true
+    third_party_settings: {  }
+  field_remove_dropdown_mobile:
+    type: boolean_checkbox
+    weight: 24
+    region: content
+    settings:
+      display_label: true
+    third_party_settings: {  }
+  langcode:
+    type: language_select
+    weight: 2
+    region: content
+    settings:
+      include_locked: true
+    third_party_settings: {  }
+  title:
+    type: string_textfield
+    weight: -5
+    region: content
+    settings:
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+  translation:
+    weight: 10
+    region: content
+    settings: {  }
+    third_party_settings: {  }
+  view_mode:
+    type: menu_item_extras_view_mode_selector_select
+    weight: 0
+    region: content
+    settings: {  }
+    third_party_settings: {  }
+hidden: {  }

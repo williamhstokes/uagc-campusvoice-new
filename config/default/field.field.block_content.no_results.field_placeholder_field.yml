@@ -1,0 +1,19 @@
+uuid: 0a07ba84-9c47-4733-82b9-fe84ad5c049f
+langcode: en
+status: true
+dependencies:
+  config:
+    - block_content.type.no_results
+    - field.storage.block_content.field_placeholder_field
+id: block_content.no_results.field_placeholder_field
+field_name: field_placeholder_field
+entity_type: block_content
+bundle: no_results
+label: Placeholder
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

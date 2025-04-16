@@ -1,0 +1,10 @@
+uuid: 17820a46-8114-4063-bd88-8d8ba58bdf8c
+langcode: en
+status: true
+dependencies: {  }
+id: tools_card
+label: 'Tools Card'
+icon_uuid: null
+icon_default: null
+description: ''
+behavior_plugins: {  }

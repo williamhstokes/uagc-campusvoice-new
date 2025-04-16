@@ -1,0 +1,19 @@
+uuid: 5e493360-5861-4911-a8d6-8e4ceba0188e
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_degree_type
+    - node.type.degree
+id: node.degree.field_degree_type
+field_name: field_degree_type
+entity_type: node
+bundle: degree
+label: 'Degree Type'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string_long

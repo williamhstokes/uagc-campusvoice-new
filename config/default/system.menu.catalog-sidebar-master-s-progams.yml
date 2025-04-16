@@ -1,0 +1,8 @@
+uuid: 33267a57-cd42-48cd-af5c-c1b71a911f85
+langcode: en
+status: true
+dependencies: {  }
+id: catalog-sidebar-master-s-progams
+label: 'Catalog Sidebar Master’s Progams'
+description: ''
+locked: false

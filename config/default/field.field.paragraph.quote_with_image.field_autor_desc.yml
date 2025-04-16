@@ -1,0 +1,19 @@
+uuid: f2488408-3e6c-4277-8ea2-79ea515185a1
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_autor_desc
+    - paragraphs.paragraphs_type.quote_with_image
+id: paragraph.quote_with_image.field_autor_desc
+field_name: field_autor_desc
+entity_type: paragraph
+bundle: quote_with_image
+label: 'Autor Desc'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

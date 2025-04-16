@@ -1,0 +1,18 @@
+uuid: 75722c65-43cb-4c0e-89f6-d136d51b3b58
+langcode: en
+status: true
+dependencies:
+  config:
+    - node.type.faculty_profile_page
+id: node.faculty_profile_page.title
+field_name: title
+entity_type: node
+bundle: faculty_profile_page
+label: Title
+description: ''
+required: true
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

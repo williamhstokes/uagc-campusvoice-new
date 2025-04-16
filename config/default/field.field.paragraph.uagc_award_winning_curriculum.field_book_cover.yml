@@ -1,0 +1,29 @@
+uuid: 3b0264e6-f869-42df-afc4-cd23982aefd9
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_book_cover
+    - media.type.image
+    - paragraphs.paragraphs_type.uagc_award_winning_curriculum
+id: paragraph.uagc_award_winning_curriculum.field_book_cover
+field_name: field_book_cover
+entity_type: paragraph
+bundle: uagc_award_winning_curriculum
+label: 'Book Cover'
+description: ''
+required: true
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:media'
+  handler_settings:
+    target_bundles:
+      image: image
+    sort:
+      field: _none
+      direction: ASC
+    auto_create: false
+    auto_create_bundle: ''
+field_type: entity_reference

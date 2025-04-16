@@ -1,0 +1,23 @@
+uuid: 0e7fed8e-34fa-40ad-97c8-227e2b9de162
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_links_style
+    - paragraphs.paragraphs_type.text_with_links_items
+  module:
+    - options
+id: paragraph.text_with_links_items.field_links_style
+field_name: field_links_style
+entity_type: paragraph
+bundle: text_with_links_items
+label: 'Links Style'
+description: ''
+required: true
+translatable: false
+default_value:
+  -
+    value: primary
+default_value_callback: ''
+settings: {  }
+field_type: list_string

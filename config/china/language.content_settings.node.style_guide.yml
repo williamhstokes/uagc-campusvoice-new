@@ -1,0 +1,18 @@
+uuid: df671017-e8cb-4e64-abdb-3ee7cf895a0c
+langcode: zh-hant
+status: true
+dependencies:
+  config:
+    - node.type.style_guide
+  module:
+    - content_translation
+third_party_settings:
+  content_translation:
+    enabled: true
+    bundle_settings:
+      untranslatable_fields_hide: '1'
+id: node.style_guide
+target_entity_type_id: node
+target_bundle: style_guide
+default_langcode: site_default
+language_alterable: true

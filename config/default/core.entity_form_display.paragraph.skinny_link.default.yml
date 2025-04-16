@@ -1,0 +1,31 @@
+uuid: a05a779e-544a-432f-9ecb-1111264edc88
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.skinny_link.field_skinny_link_item
+    - paragraphs.paragraphs_type.skinny_link
+  module:
+    - link
+id: paragraph.skinny_link.default
+targetEntityType: paragraph
+bundle: skinny_link
+mode: default
+content:
+  field_skinny_link_item:
+    type: link_default
+    weight: 0
+    region: content
+    settings:
+      placeholder_url: ''
+      placeholder_title: ''
+    third_party_settings: {  }
+  status:
+    type: boolean_checkbox
+    weight: 1
+    region: content
+    settings:
+      display_label: true
+    third_party_settings: {  }
+hidden:
+  created: true

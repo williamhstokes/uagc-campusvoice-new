@@ -1,0 +1,31 @@
+uuid: b2aaaa53-877c-404a-aa9e-7f46344e5347
+langcode: en
+status: false
+dependencies:
+  config:
+    - webform.webform.modal_request_information
+  module:
+    - system
+    - webform
+  theme:
+    - uagc
+id: modal_rfi
+theme: uagc
+region: content
+weight: -3
+provider: null
+plugin: webform_block
+settings:
+  id: webform_block
+  label: 'Modal RFI'
+  label_display: visible
+  provider: webform
+  webform_id: modal_request_information
+  default_data: ''
+  redirect: false
+  lazy: false
+visibility:
+  request_path:
+    id: request_path
+    negate: true
+    pages: /request-information

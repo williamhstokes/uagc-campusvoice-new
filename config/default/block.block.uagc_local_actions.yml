@@ -1,0 +1,20 @@
+uuid: e4c3c238-5173-41b1-83d1-0436a4a0f97a
+langcode: en
+status: true
+dependencies:
+  theme:
+    - uagc
+_core:
+  default_config_hash: 13GQpeITIJsp1kyPniXtWZfyFH87vb1xxJCHifL4UeE
+id: uagc_local_actions
+theme: uagc
+region: content
+weight: -13
+provider: null
+plugin: local_actions_block
+settings:
+  id: local_actions_block
+  label: 'Primary admin actions'
+  label_display: '0'
+  provider: core
+visibility: {  }

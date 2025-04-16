@@ -1,0 +1,22 @@
+uuid: 220dbb08-04a2-42bc-a4ba-3e3f05dfb8cc
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.ccpa_webform.field_preform_content
+    - paragraphs.paragraphs_type.ccpa_webform
+  module:
+    - text
+id: paragraph.ccpa_webform.default
+targetEntityType: paragraph
+bundle: ccpa_webform
+mode: default
+content:
+  field_preform_content:
+    type: text_default
+    label: hidden
+    settings: {  }
+    third_party_settings: {  }
+    weight: 0
+    region: content
+hidden: {  }

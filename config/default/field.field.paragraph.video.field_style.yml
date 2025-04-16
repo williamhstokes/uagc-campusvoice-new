@@ -1,0 +1,21 @@
+uuid: a54afa08-bb41-4d7e-97c7-627af50aca80
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_style
+    - paragraphs.paragraphs_type.video
+  module:
+    - options
+id: paragraph.video.field_style
+field_name: field_style
+entity_type: paragraph
+bundle: video
+label: Style
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: list_string

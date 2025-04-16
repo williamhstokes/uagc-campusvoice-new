@@ -1,0 +1,124 @@
+uuid: 956d6c46-9714-44a8-b809-2c7d8861cde1
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_faculty_profile_background
+    - paragraphs.paragraphs_type.faculty_profile_background
+    - paragraphs.paragraphs_type.profile_background
+  module:
+    - entity_reference_revisions
+id: paragraph.faculty_profile_background.field_faculty_profile_background
+field_name: field_faculty_profile_background
+entity_type: paragraph
+bundle: faculty_profile_background
+label: 'Faculty Profile Background'
+description: ''
+required: true
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:paragraph'
+  handler_settings:
+    target_bundles:
+      profile_background: profile_background
+    negate: 0
+    target_bundles_drag_drop:
+      blog_listing:
+        weight: 34
+        enabled: false
+      blog_tools:
+        weight: 35
+        enabled: false
+      cta_with_side_content:
+        weight: 36
+        enabled: false
+      events_two_column_cards:
+        weight: 37
+        enabled: false
+      faculty_grid:
+        weight: 38
+        enabled: false
+      faculty_profile_background:
+        weight: 39
+        enabled: false
+      featured_posts:
+        weight: 40
+        enabled: false
+      floating_image_text:
+        weight: 41
+        enabled: false
+      links:
+        weight: 42
+        enabled: false
+      list_items:
+        weight: 43
+        enabled: false
+      navy_blue_heading:
+        weight: 44
+        enabled: false
+      paid_card:
+        weight: 45
+        enabled: false
+      paid_cards:
+        weight: 46
+        enabled: false
+      paid_headline_text:
+        weight: 47
+        enabled: false
+      paid_text_banner:
+        weight: 48
+        enabled: false
+      paid_two_column:
+        weight: 49
+        enabled: false
+      profile_background:
+        weight: 33
+        enabled: true
+      reasons:
+        weight: 50
+        enabled: false
+      reasons_to_choose_uagc:
+        weight: 51
+        enabled: false
+      red_heading:
+        weight: 52
+        enabled: false
+      sidebar_background:
+        weight: 53
+        enabled: false
+      stats_banner:
+        weight: 54
+        enabled: false
+      stats_data:
+        weight: 55
+        enabled: false
+      success_stories_grid:
+        weight: 56
+        enabled: false
+      success_stories_profile_header:
+        weight: 57
+        enabled: false
+      success_stories_profile_header_d:
+        weight: 58
+        enabled: false
+      success_stories_sidebar_quote:
+        weight: 59
+        enabled: false
+      success_stories_video_section:
+        weight: 60
+        enabled: false
+      success_story_profile_video:
+        weight: 61
+        enabled: false
+      tools_card:
+        weight: 62
+        enabled: false
+      wysiwyg_paragraph:
+        weight: 63
+        enabled: false
+      zes_partner_divider:
+        weight: 64
+        enabled: false
+field_type: entity_reference_revisions

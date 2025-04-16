@@ -1,0 +1,19 @@
+uuid: d45e6575-4750-4ae5-be95-c4bca64bdb88
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_jumplink_label_selected
+    - paragraphs.paragraphs_type.jump_link
+id: paragraph.jump_link.field_jumplink_label_selected
+field_name: field_jumplink_label_selected
+entity_type: paragraph
+bundle: jump_link
+label: 'Jumplink Label'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

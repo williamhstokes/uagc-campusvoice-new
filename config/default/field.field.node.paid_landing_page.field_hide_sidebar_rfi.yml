@@ -1,0 +1,23 @@
+uuid: 91a8d2fa-1cb9-49bf-b76b-a24ab02c27b4
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_hide_sidebar_rfi
+    - node.type.paid_landing_page
+id: node.paid_landing_page.field_hide_sidebar_rfi
+field_name: field_hide_sidebar_rfi
+entity_type: node
+bundle: paid_landing_page
+label: 'Hide Sidebar RFI'
+description: ''
+required: false
+translatable: true
+default_value:
+  -
+    value: 0
+default_value_callback: ''
+settings:
+  on_label: 'On'
+  off_label: 'Off'
+field_type: boolean

@@ -1,0 +1,27 @@
+uuid: 9c833702-644b-4d27-a88b-535c8ced3b1e
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.taxonomy_term.field_svg_file
+    - taxonomy.vocabulary.commencement_icons
+  module:
+    - file
+id: taxonomy_term.commencement_icons.field_svg_file
+field_name: field_svg_file
+entity_type: taxonomy_term
+bundle: commencement_icons
+label: 'SVG File'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:file'
+  handler_settings: {  }
+  file_directory: '[date:custom:Y]-[date:custom:m]'
+  file_extensions: 'svg png'
+  max_filesize: ''
+  description_field: false
+field_type: file

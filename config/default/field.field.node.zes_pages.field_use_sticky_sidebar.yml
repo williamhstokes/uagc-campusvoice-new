@@ -1,0 +1,23 @@
+uuid: 90b3bd36-8043-4af0-8611-d7542403e39a
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_use_sticky_sidebar
+    - node.type.zes_pages
+id: node.zes_pages.field_use_sticky_sidebar
+field_name: field_use_sticky_sidebar
+entity_type: node
+bundle: zes_pages
+label: 'Use Sticky Sidebar'
+description: ''
+required: false
+translatable: false
+default_value:
+  -
+    value: 0
+default_value_callback: ''
+settings:
+  on_label: 'On'
+  off_label: 'Off'
+field_type: boolean

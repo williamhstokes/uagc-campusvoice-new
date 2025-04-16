@@ -1,0 +1,21 @@
+uuid: 0cb9cffd-1d30-46c6-86a8-507a28161660
+langcode: en
+status: true
+dependencies:
+  config:
+    - block_content.type.dual_colored_bottom_blocks
+    - field.storage.block_content.field_tools_card_color
+  module:
+    - options
+id: block_content.dual_colored_bottom_blocks.field_tools_card_color
+field_name: field_tools_card_color
+entity_type: block_content
+bundle: dual_colored_bottom_blocks
+label: 'Block Card Color'
+description: ''
+required: true
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: list_string

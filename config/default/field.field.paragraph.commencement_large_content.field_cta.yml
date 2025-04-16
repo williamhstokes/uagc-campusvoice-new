@@ -1,0 +1,23 @@
+uuid: 923ae529-ebe1-492b-a952-5221acbce31b
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_cta
+    - paragraphs.paragraphs_type.commencement_large_content
+  module:
+    - link
+id: paragraph.commencement_large_content.field_cta
+field_name: field_cta
+entity_type: paragraph
+bundle: commencement_large_content
+label: 'CTA Link'
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  title: 1
+  link_type: 17
+field_type: link

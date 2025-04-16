@@ -1,0 +1,59 @@
+uuid: 8a92d087-a28b-43b1-bbf3-083f2c4b259e
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.tools_card.field_content
+    - field.field.paragraph.tools_card.field_heading
+    - field.field.paragraph.tools_card.field_link
+    - field.field.paragraph.tools_card.field_subheader_text
+    - field.field.paragraph.tools_card.field_tools_card_color
+    - field.field.paragraph.tools_card.field_tools_card_icon
+    - paragraphs.paragraphs_type.tools_card
+  module:
+    - options
+    - text
+id: paragraph.tools_card.default
+targetEntityType: paragraph
+bundle: tools_card
+mode: default
+content:
+  field_content:
+    type: text_default
+    label: hidden
+    settings: {  }
+    third_party_settings: {  }
+    weight: 1
+    region: content
+  field_heading:
+    type: string
+    label: hidden
+    settings:
+      link_to_entity: false
+    third_party_settings: {  }
+    weight: 0
+    region: content
+  field_subheader_text:
+    type: string
+    label: hidden
+    settings:
+      link_to_entity: false
+    third_party_settings: {  }
+    weight: 3
+    region: content
+  field_tools_card_color:
+    type: list_default
+    label: hidden
+    settings: {  }
+    third_party_settings: {  }
+    weight: 4
+    region: content
+  field_tools_card_icon:
+    type: list_default
+    label: hidden
+    settings: {  }
+    third_party_settings: {  }
+    weight: 2
+    region: content
+hidden:
+  field_link: true

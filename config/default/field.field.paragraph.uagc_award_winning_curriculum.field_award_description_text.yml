@@ -1,0 +1,19 @@
+uuid: e0c53ce5-68b6-4544-86b0-0b2330c54305
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_award_description_text
+    - paragraphs.paragraphs_type.uagc_award_winning_curriculum
+id: paragraph.uagc_award_winning_curriculum.field_award_description_text
+field_name: field_award_description_text
+entity_type: paragraph
+bundle: uagc_award_winning_curriculum
+label: 'Description Text'
+description: ''
+required: true
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string_long

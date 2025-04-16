@@ -1,0 +1,19 @@
+uuid: c5855fe9-3cd1-4785-8936-5ba36d8f49f3
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_learning_outcomes
+    - paragraphs.paragraphs_type.degree_finder_fields
+id: paragraph.degree_finder_fields.field_learning_outcomes
+field_name: field_learning_outcomes
+entity_type: paragraph
+bundle: degree_finder_fields
+label: 'Learning Outcomes'
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

@@ -1,0 +1,50 @@
+uuid: 08fc8cc3-b14a-4ed6-9e16-dcfd1c8969b3
+langcode: en
+status: false
+dependencies: {  }
+id: journalism
+label: Journalism
+description: ''
+weight: 0
+stackable: false
+no_patching: false
+storage: folder
+folder: ../config/journalism
+module: {  }
+theme: {  }
+complete_list: {  }
+partial_list:
+  - system.performance
+  - system.site
+  - system.theme
+  - system.theme.global
+  - core.extension
+  - system.menu.footer-pages-links
+  - block.block.journalism_2coloredblockswithlinks
+  - block.block.journalism_accessibility_feedback
+  - block.block.journalism_advisorform
+  - block.block.journalism_authorbio
+  - block.block.journalism_breadcrumbs
+  - block.block.journalism_catalogautocompletesearchform
+  - block.block.journalism_chatbuttonblock
+  - block.block.journalism_content
+  - block.block.journalism_degreesbyinterest
+  - block.block.journalism_event_form
+  - block.block.journalism_help
+  - block.block.journalism_local_actions
+  - block.block.journalism_local_tasks
+  - block.block.journalism_mobilestickyfooter
+  - block.block.journalism_modal_rfi
+  - block.block.journalism_page_title
+  - block.block.journalism_request_information_one_step
+  - block.block.journalism_request_information
+  - block.block.journalism_searchform_catalog
+  - block.block.journalism_searchform
+  - block.block.journalism_success_stories_sidebar
+  - block.block.journalism_successstoriessidebar2
+  - block.block.journalism_trackingfooterblock
+  - block.block.journalism_tuitionandfeestable
+  - block.block.journalism_views_block__related_articles_block_1
+  - block.block.journalism_views_block__success_grid_block_1
+  - image.style.featured_article_1053x592_
+  - field.field.node.page.field_body_paragraphs

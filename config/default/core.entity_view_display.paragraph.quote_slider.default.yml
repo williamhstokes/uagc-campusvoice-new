@@ -1,0 +1,30 @@
+uuid: 9a116f41-fed3-48e8-a674-2171bf2c0b0f
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.quote_slider.field_header_text
+    - field.field.paragraph.quote_slider.field_quote_slider
+    - paragraphs.paragraphs_type.quote_slider
+id: paragraph.quote_slider.default
+targetEntityType: paragraph
+bundle: quote_slider
+mode: default
+content:
+  field_header_text:
+    type: string
+    label: hidden
+    settings:
+      link_to_entity: false
+    third_party_settings: {  }
+    weight: 0
+    region: content
+  field_quote_slider:
+    type: entity_reference_label
+    label: hidden
+    settings:
+      link: true
+    third_party_settings: {  }
+    weight: 1
+    region: content
+hidden: {  }

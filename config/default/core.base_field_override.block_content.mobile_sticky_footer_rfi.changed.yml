@@ -1,0 +1,18 @@
+uuid: 1b063b12-7e8d-443a-9659-1c03ce3aee57
+langcode: en
+status: true
+dependencies:
+  config:
+    - block_content.type.mobile_sticky_footer_rfi
+id: block_content.mobile_sticky_footer_rfi.changed
+field_name: changed
+entity_type: block_content
+bundle: mobile_sticky_footer_rfi
+label: Changed
+description: 'The time that the custom block was last edited.'
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: changed

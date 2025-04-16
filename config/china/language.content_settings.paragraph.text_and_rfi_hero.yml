@@ -1,0 +1,18 @@
+uuid: 38c4350d-e073-4955-ac1d-7d0f0bfe51cc
+langcode: zh-hant
+status: true
+dependencies:
+  config:
+    - paragraphs.paragraphs_type.text_and_rfi_hero
+  module:
+    - content_translation
+third_party_settings:
+  content_translation:
+    enabled: true
+    bundle_settings:
+      untranslatable_fields_hide: '1'
+id: paragraph.text_and_rfi_hero
+target_entity_type_id: paragraph
+target_bundle: text_and_rfi_hero
+default_langcode: site_default
+language_alterable: true

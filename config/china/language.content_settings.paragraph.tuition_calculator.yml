@@ -1,0 +1,18 @@
+uuid: 5c2bb2af-52b8-4db7-b8a4-c3a9ed10b38c
+langcode: zh-hant
+status: true
+dependencies:
+  config:
+    - paragraphs.paragraphs_type.tuition_calculator
+  module:
+    - content_translation
+third_party_settings:
+  content_translation:
+    enabled: true
+    bundle_settings:
+      untranslatable_fields_hide: '1'
+id: paragraph.tuition_calculator
+target_entity_type_id: paragraph
+target_bundle: tuition_calculator
+default_langcode: site_default
+language_alterable: true

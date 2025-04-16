@@ -1,0 +1,20 @@
+uuid: 90cf376d-023c-4cfa-8628-a874fcd80a71
+langcode: en
+status: true
+dependencies:
+  module:
+    - uagc_module
+  theme:
+    - journalism
+id: journalism_chatbuttonblock
+theme: journalism
+region: footer
+weight: 0
+provider: null
+plugin: uagc_module_chat_button_block
+settings:
+  id: uagc_module_chat_button_block
+  label: 'Chat Button Block'
+  label_display: '0'
+  provider: uagc_module
+visibility: {  }

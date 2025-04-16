@@ -1,0 +1,18 @@
+uuid: 3a2a06ae-30be-4af3-b959-d377a8a00d21
+langcode: en
+status: true
+dependencies:
+  config:
+    - taxonomy.vocabulary.disclosure_category
+id: taxonomy_term.disclosure_category.metatag
+field_name: metatag
+entity_type: taxonomy_term
+bundle: disclosure_category
+label: 'Metatags (Hidden field for JSON support)'
+description: 'The meta tags for the entity.'
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: map

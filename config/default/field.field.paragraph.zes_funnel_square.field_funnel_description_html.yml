@@ -1,0 +1,19 @@
+uuid: 25cf4179-fac2-43da-ba49-5d19bd947aff
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_funnel_description_html
+    - paragraphs.paragraphs_type.zes_funnel_square
+id: paragraph.zes_funnel_square.field_funnel_description_html
+field_name: field_funnel_description_html
+entity_type: paragraph
+bundle: zes_funnel_square
+label: 'Funnel Description HTML'
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string_long

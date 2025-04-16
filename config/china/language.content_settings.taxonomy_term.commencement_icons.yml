@@ -1,0 +1,18 @@
+uuid: 9a183db1-81d9-44b8-8eb3-4ee128686e3f
+langcode: zh-hant
+status: true
+dependencies:
+  config:
+    - taxonomy.vocabulary.commencement_icons
+  module:
+    - content_translation
+third_party_settings:
+  content_translation:
+    enabled: false
+    bundle_settings:
+      untranslatable_fields_hide: '0'
+id: taxonomy_term.commencement_icons
+target_entity_type_id: taxonomy_term
+target_bundle: commencement_icons
+default_langcode: site_default
+language_alterable: false

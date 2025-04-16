@@ -1,0 +1,23 @@
+uuid: e019cc8f-a4e6-4330-b804-b7fafac7272f
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_background_grey
+    - paragraphs.paragraphs_type.zes_two_column_tabs
+id: paragraph.zes_two_column_tabs.field_background_grey
+field_name: field_background_grey
+entity_type: paragraph
+bundle: zes_two_column_tabs
+label: 'Background Grey'
+description: ''
+required: false
+translatable: true
+default_value:
+  -
+    value: 0
+default_value_callback: ''
+settings:
+  on_label: 'On'
+  off_label: 'Off'
+field_type: boolean

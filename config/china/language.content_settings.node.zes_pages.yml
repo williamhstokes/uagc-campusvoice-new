@@ -1,0 +1,18 @@
+uuid: 793e946d-b10d-451f-821e-bd5e39c32c70
+langcode: zh-hant
+status: true
+dependencies:
+  config:
+    - node.type.zes_pages
+  module:
+    - content_translation
+third_party_settings:
+  content_translation:
+    enabled: true
+    bundle_settings:
+      untranslatable_fields_hide: '1'
+id: node.zes_pages
+target_entity_type_id: node
+target_bundle: zes_pages
+default_langcode: site_default
+language_alterable: true

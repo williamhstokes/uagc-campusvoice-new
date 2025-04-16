@@ -1,0 +1,18 @@
+uuid: f8a825dc-6636-4b4b-8788-911a04563652
+langcode: zh-hant
+status: true
+dependencies:
+  config:
+    - system.menu.catalog-utility
+  module:
+    - content_translation
+third_party_settings:
+  content_translation:
+    enabled: true
+    bundle_settings:
+      untranslatable_fields_hide: '1'
+id: menu_link_content.catalog-utility
+target_entity_type_id: menu_link_content
+target_bundle: catalog-utility
+default_langcode: site_default
+language_alterable: true

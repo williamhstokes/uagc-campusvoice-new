@@ -1,0 +1,19 @@
+uuid: ff8b1ba5-7da7-42fd-9145-ef4aab4f40d5
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_schemajson
+    - node.type.enrollment_tour
+id: node.enrollment_tour.field_schemajson
+field_name: field_schemajson
+entity_type: node
+bundle: enrollment_tour
+label: 'Schema JSON'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string_long

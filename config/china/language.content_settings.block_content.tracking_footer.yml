@@ -1,0 +1,18 @@
+uuid: cdfc74be-e43e-4938-8ebc-0387e3d6ad86
+langcode: zh-hant
+status: true
+dependencies:
+  config:
+    - block_content.type.tracking_footer
+  module:
+    - content_translation
+third_party_settings:
+  content_translation:
+    enabled: false
+    bundle_settings:
+      untranslatable_fields_hide: '0'
+id: block_content.tracking_footer
+target_entity_type_id: block_content
+target_bundle: tracking_footer
+default_langcode: site_default
+language_alterable: false

@@ -1,0 +1,18 @@
+uuid: 330038cc-31c3-4219-87f1-3962b3b9c46f
+langcode: zh-hant
+status: true
+dependencies:
+  config:
+    - paragraphs.paragraphs_type.advisor_form_cta_two_step
+  module:
+    - content_translation
+third_party_settings:
+  content_translation:
+    enabled: true
+    bundle_settings:
+      untranslatable_fields_hide: '1'
+id: paragraph.advisor_form_cta_two_step
+target_entity_type_id: paragraph
+target_bundle: advisor_form_cta_two_step
+default_langcode: site_default
+language_alterable: true

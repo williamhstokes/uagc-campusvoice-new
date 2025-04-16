@@ -1,0 +1,19 @@
+uuid: aa1ee4ce-15fc-4be0-b648-18ee1ecfd680
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_read_length
+    - node.type.success_story_profile_page
+id: node.success_story_profile_page.field_read_length
+field_name: field_read_length
+entity_type: node
+bundle: success_story_profile_page
+label: 'Read Length'
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

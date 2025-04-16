@@ -1,0 +1,67 @@
+uuid: bd2a19ca-14fa-44a6-b0d8-d6a5fe1f5698
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.success_stories_video_section.field_cta
+    - field.field.paragraph.success_stories_video_section.field_description_text
+    - field.field.paragraph.success_stories_video_section.field_header_text
+    - field.field.paragraph.success_stories_video_section.field_rfi_in_modal
+    - field.field.paragraph.success_stories_video_section.field_subheader_text
+    - field.field.paragraph.success_stories_video_section.field_success_story_video
+    - paragraphs.paragraphs_type.success_stories_video_section
+  module:
+    - entity_reference_revisions
+    - link
+id: paragraph.success_stories_video_section.default
+targetEntityType: paragraph
+bundle: success_stories_video_section
+mode: default
+content:
+  field_cta:
+    type: link
+    label: hidden
+    settings:
+      trim_length: 80
+      url_only: false
+      url_plain: false
+      rel: ''
+      target: ''
+    third_party_settings: {  }
+    weight: 4
+    region: content
+  field_description_text:
+    type: string
+    label: hidden
+    settings:
+      link_to_entity: false
+    third_party_settings: {  }
+    weight: 2
+    region: content
+  field_header_text:
+    type: string
+    label: hidden
+    settings:
+      link_to_entity: false
+    third_party_settings: {  }
+    weight: 0
+    region: content
+  field_subheader_text:
+    type: string
+    label: hidden
+    settings:
+      link_to_entity: false
+    third_party_settings: {  }
+    weight: 1
+    region: content
+  field_success_story_video:
+    type: entity_reference_revisions_entity_view
+    label: hidden
+    settings:
+      view_mode: default
+      link: ''
+    third_party_settings: {  }
+    weight: 3
+    region: content
+hidden:
+  field_rfi_in_modal: true

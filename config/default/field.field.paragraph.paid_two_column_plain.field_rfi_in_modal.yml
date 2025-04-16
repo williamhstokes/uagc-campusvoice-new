@@ -1,0 +1,23 @@
+uuid: 6d4df524-e90a-4df0-b328-91f1f1aba47e
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_rfi_in_modal
+    - paragraphs.paragraphs_type.paid_two_column_plain
+id: paragraph.paid_two_column_plain.field_rfi_in_modal
+field_name: field_rfi_in_modal
+entity_type: paragraph
+bundle: paid_two_column_plain
+label: 'RFI In Modal'
+description: ''
+required: false
+translatable: true
+default_value:
+  -
+    value: 0
+default_value_callback: ''
+settings:
+  on_label: 'On'
+  off_label: 'Off'
+field_type: boolean

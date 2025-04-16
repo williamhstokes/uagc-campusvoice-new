@@ -1,0 +1,55 @@
+uuid: bd56d8be-c65d-4718-9f65-4bf3220aea30
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.text_with_links_items.field_body_content
+    - field.field.paragraph.text_with_links_items.field_link_items
+    - field.field.paragraph.text_with_links_items.field_links_style
+    - field.field.paragraph.text_with_links_items.field_navy_red_heading
+    - paragraphs.paragraphs_type.text_with_links_items
+  module:
+    - entity_reference_revisions
+    - options
+    - text
+id: paragraph.text_with_links_items.default
+targetEntityType: paragraph
+bundle: text_with_links_items
+mode: default
+content:
+  field_body_content:
+    type: text_default
+    label: hidden
+    settings: {  }
+    third_party_settings: {  }
+    weight: 9
+    region: content
+  field_link_items:
+    type: entity_reference_revisions_entity_view
+    label: above
+    settings:
+      view_mode: default
+      link: ''
+    third_party_settings: {  }
+    weight: 11
+    region: content
+  field_links_style:
+    type: list_default
+    label: above
+    settings: {  }
+    third_party_settings: {  }
+    weight: 10
+    region: content
+  field_navy_red_heading:
+    type: entity_reference_revisions_entity_view
+    label: hidden
+    settings:
+      view_mode: default
+      link: ''
+    third_party_settings: {  }
+    weight: 0
+    region: content
+hidden:
+  field_bg_class: true
+  field_jumplink_label: true
+  field_remove_padding: true

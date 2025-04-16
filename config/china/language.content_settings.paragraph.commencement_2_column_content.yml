@@ -1,0 +1,18 @@
+uuid: 0a67deac-047a-4b0e-9610-4c3d29114a46
+langcode: zh-hant
+status: true
+dependencies:
+  config:
+    - paragraphs.paragraphs_type.commencement_2_column_content
+  module:
+    - content_translation
+third_party_settings:
+  content_translation:
+    enabled: true
+    bundle_settings:
+      untranslatable_fields_hide: '1'
+id: paragraph.commencement_2_column_content
+target_entity_type_id: paragraph
+target_bundle: commencement_2_column_content
+default_langcode: site_default
+language_alterable: true

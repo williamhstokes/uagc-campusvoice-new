@@ -1,0 +1,76 @@
+uuid: a8317b7f-b2a7-46d4-80c9-6ea19c4fcc1a
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.faculty_members_layout.field_content
+    - field.field.paragraph.faculty_members_layout.field_cta
+    - field.field.paragraph.faculty_members_layout.field_display_grey_background
+    - field.field.paragraph.faculty_members_layout.field_faculty_member
+    - field.field.paragraph.faculty_members_layout.field_hide_images
+    - field.field.paragraph.faculty_members_layout.field_make_image_center
+    - field.field.paragraph.faculty_members_layout.field_navy_red_heading
+    - field.field.paragraph.faculty_members_layout.field_rfi_in_modal
+    - paragraphs.paragraphs_type.faculty_members_layout
+  module:
+    - entity_reference_revisions
+    - link
+    - text
+id: paragraph.faculty_members_layout.default
+targetEntityType: paragraph
+bundle: faculty_members_layout
+mode: default
+content:
+  field_content:
+    type: text_default
+    label: hidden
+    settings: {  }
+    third_party_settings: {  }
+    weight: 2
+    region: content
+  field_cta:
+    type: link
+    label: hidden
+    settings:
+      trim_length: 80
+      url_only: false
+      url_plain: false
+      rel: ''
+      target: ''
+    third_party_settings: {  }
+    weight: 3
+    region: content
+  field_faculty_member:
+    type: entity_reference_label
+    label: hidden
+    settings:
+      link: true
+    third_party_settings: {  }
+    weight: 0
+    region: content
+  field_make_image_center:
+    type: boolean
+    label: above
+    settings:
+      format: default
+      format_custom_false: ''
+      format_custom_true: ''
+    third_party_settings: {  }
+    weight: 4
+    region: content
+  field_navy_red_heading:
+    type: entity_reference_revisions_entity_view
+    label: hidden
+    settings:
+      view_mode: default
+      link: ''
+    third_party_settings: {  }
+    weight: 1
+    region: content
+hidden:
+  field_bg_class: true
+  field_display_grey_background: true
+  field_hide_images: true
+  field_jumplink_label: true
+  field_remove_padding: true
+  field_rfi_in_modal: true

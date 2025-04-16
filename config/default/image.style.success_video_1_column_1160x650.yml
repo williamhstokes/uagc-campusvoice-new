@@ -1,0 +1,21 @@
+uuid: a1a22d24-faaf-4c7f-bbed-27193e822b7c
+langcode: en
+status: true
+dependencies: {  }
+name: success_video_1_column_1160x650
+label: 'Success Video 1 Column (1160x650)'
+effects:
+  dd7dc516-b289-4664-8930-475e3c224c95:
+    uuid: dd7dc516-b289-4664-8930-475e3c224c95
+    id: image_scale_and_crop
+    weight: 2
+    data:
+      width: 1160
+      height: 650
+      anchor: center-center
+  94a78303-05e6-46ac-ac31-ad649e100b76:
+    uuid: 94a78303-05e6-46ac-ac31-ad649e100b76
+    id: image_convert
+    weight: 2
+    data:
+      extension: webp

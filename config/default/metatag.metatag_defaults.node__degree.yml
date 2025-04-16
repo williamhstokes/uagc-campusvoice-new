@@ -1,0 +1,15 @@
+uuid: 0d8ee63c-d4f6-4686-9d87-4e8d2cf71faf
+langcode: en
+status: true
+dependencies: {  }
+id: node__degree
+label: 'Content: Degree'
+tags:
+  canonical_url: '[current-page:url]'
+  description: '[current-page:metatag]'
+  title: '[current-page:title] | [site:name]'
+  schema_course_course_prerequisites: '[node:field_course_prerequisite_text]'
+  schema_course_description: '[node:field_course_prerequisite_text]'
+  schema_course_name: '[node:field_course_disciplines]'
+  schema_course_provider: 'a:5:{s:5:"@type";s:19:"CollegeOrUniversity";s:3:"@id";s:18:"[current-page:url]";s:4:"name";s:11:"[site:name]";s:3:"url";s:18:"[current-page:url]";s:6:"sameAs";s:255:"https://www.facebook.com/UniversityOfArizonaGlobalCampus/, https://twitter.com/UAZGlobalCampus, https://www.youtube.com/channel/UC5ut6byjibUP11LFI9EHY0Q, https://www.instagram.com/uazglobalcampus/, https://www.linkedin.com/school/university-of-arizona-glo";}'
+  schema_course_type: Course

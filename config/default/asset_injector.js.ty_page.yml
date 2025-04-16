@@ -1,0 +1,43 @@
+uuid: 679d3ba7-feb2-418e-81bb-101f8204ac8c
+langcode: en
+status: true
+dependencies:
+  module:
+    - system
+id: ty_page
+label: TY_Page
+code: |
+  const storedFormData = JSON.parse(sessionStorage.getItem('rfiFormData'));
+  if (storedFormData) {
+      const { clientdegreeid, are_you_a_member_of_the_military_: militaryStatus } = storedFormData;
+      console.log(clientdegreeid.text); 
+      // General Transfer Policy based on degree
+      const bachelorDegrees = ['BA', 'BS'];
+      const graduateDegrees = ['MA', 'MS', 'Master', 'PhD'];
+
+      console.log(
+          bachelorDegrees.some(degree => clientdegreeid.text.includes(degree)) ? "Bachelor's degree" :
+          graduateDegrees.some(degree => clientdegreeid.text.includes(degree)) ? "Graduate degree" :
+          `Degree selected is: ${clientdegreeid.text}`
+      );
+      // Military status
+      if (militaryStatus && militaryStatus.text === 'Yes') {
+          console.log('User military status is Yes');
+      } else {
+          console.log('User military status is No or no military status block.');
+      }
+      // Add additional logic content based on session storage data
+
+  }
+noscript: ''
+noscriptRegion: {  }
+jquery: false
+header: false
+preprocess: true
+conditions:
+  request_path:
+    id: request_path
+    negate: false
+    pages: /request-information/thank-you
+contexts: {  }
+conditions_require_all: true

@@ -1,0 +1,75 @@
+uuid: bec58eea-1b04-432c-a596-1f81a198a7ae
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.custom_js_and_css.field_custom_css
+    - field.field.paragraph.custom_js_and_css.field_custom_js
+    - field.field.paragraph.custom_js_and_css.field_external_css
+    - field.field.paragraph.custom_js_and_css.field_external_js
+    - paragraphs.paragraphs_type.custom_js_and_css
+  module:
+    - paragraphs
+id: paragraph.custom_js_and_css.default
+targetEntityType: paragraph
+bundle: custom_js_and_css
+mode: default
+content:
+  field_custom_css:
+    type: string_textarea
+    weight: 3
+    region: content
+    settings:
+      rows: 5
+      placeholder: ''
+    third_party_settings: {  }
+  field_custom_js:
+    type: string_textarea
+    weight: 1
+    region: content
+    settings:
+      rows: 5
+      placeholder: ''
+    third_party_settings: {  }
+  field_external_css:
+    type: paragraphs
+    weight: 2
+    region: content
+    settings:
+      title: Paragraph
+      title_plural: Paragraphs
+      edit_mode: open
+      closed_mode: summary
+      autocollapse: none
+      closed_mode_threshold: 0
+      add_mode: dropdown
+      form_display_mode: default
+      default_paragraph_type: external_url
+      features:
+        add_above: '0'
+        collapse_edit_all: '0'
+        duplicate: '0'
+    third_party_settings: {  }
+  field_external_js:
+    type: paragraphs
+    weight: 0
+    region: content
+    settings:
+      title: Paragraph
+      title_plural: Paragraphs
+      edit_mode: open
+      closed_mode: summary
+      autocollapse: none
+      closed_mode_threshold: 0
+      add_mode: dropdown
+      form_display_mode: default
+      default_paragraph_type: external_url
+      features:
+        add_above: '0'
+        collapse_edit_all: '0'
+        duplicate: '0'
+    third_party_settings: {  }
+hidden:
+  created: true
+  field_ext_custom_css: true
+  status: true

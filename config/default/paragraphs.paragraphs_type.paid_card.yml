@@ -1,0 +1,10 @@
+uuid: ba9f131d-b186-41aa-9f78-984da7f5e186
+langcode: en
+status: true
+dependencies: {  }
+id: paid_card
+label: 'Paid Card'
+icon_uuid: null
+icon_default: null
+description: ''
+behavior_plugins: {  }

@@ -1,0 +1,19 @@
+uuid: 9b83ad82-b2ca-4f75-bde8-9fd533b39a7b
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_custom_js
+    - paragraphs.paragraphs_type.custom_js_and_css
+id: paragraph.custom_js_and_css.field_custom_js
+field_name: field_custom_js
+entity_type: paragraph
+bundle: custom_js_and_css
+label: 'Custom JS'
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string_long

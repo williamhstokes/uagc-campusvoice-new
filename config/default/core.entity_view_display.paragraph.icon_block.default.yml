@@ -1,0 +1,43 @@
+uuid: 502b9542-3f76-464d-af66-8f7384d688cd
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.icon_block.field_content
+    - field.field.paragraph.icon_block.field_description_text
+    - field.field.paragraph.icon_block.field_text_block_icon
+    - paragraphs.paragraphs_type.icon_block
+  module:
+    - text
+id: paragraph.icon_block.default
+targetEntityType: paragraph
+bundle: icon_block
+mode: default
+content:
+  field_content:
+    type: text_default
+    label: above
+    settings: {  }
+    third_party_settings: {  }
+    weight: 2
+    region: content
+  field_description_text:
+    type: string
+    label: hidden
+    settings:
+      link_to_entity: false
+    third_party_settings: {  }
+    weight: 0
+    region: content
+  field_text_block_icon:
+    type: entity_reference_label
+    label: hidden
+    settings:
+      link: true
+    third_party_settings: {  }
+    weight: 1
+    region: content
+hidden:
+  field_bg_class: true
+  field_jumplink_label: true
+  field_remove_padding: true

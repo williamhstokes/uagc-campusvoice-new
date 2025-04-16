@@ -1,0 +1,21 @@
+uuid: 32005336-e372-4a8e-982c-67113c86692a
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_content_override
+    - paragraphs.paragraphs_type.testimonial_with_picture
+  module:
+    - text
+id: paragraph.testimonial_with_picture.field_content_override
+field_name: field_content_override
+entity_type: paragraph
+bundle: testimonial_with_picture
+label: 'Content Override'
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: text_long

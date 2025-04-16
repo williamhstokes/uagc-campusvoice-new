@@ -1,0 +1,85 @@
+uuid: b1f2a2a1-ff49-4c92-8270-300734ab2b78
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_tools_card
+    - paragraphs.paragraphs_type.blog_tools
+    - paragraphs.paragraphs_type.tools_card
+  module:
+    - entity_reference_revisions
+id: paragraph.blog_tools.field_tools_card
+field_name: field_tools_card
+entity_type: paragraph
+bundle: blog_tools
+label: 'Tools Card'
+description: ''
+required: true
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:paragraph'
+  handler_settings:
+    target_bundles:
+      tools_card: tools_card
+    negate: 0
+    target_bundles_drag_drop:
+      blog_tools:
+        weight: 21
+        enabled: false
+      featured_posts:
+        weight: 22
+        enabled: false
+      floating_image_text:
+        weight: 23
+        enabled: false
+      navy_blue_heading:
+        weight: 24
+        enabled: false
+      paid_card:
+        weight: 25
+        enabled: false
+      paid_cards:
+        weight: 26
+        enabled: false
+      paid_headline_text:
+        weight: 27
+        enabled: false
+      paid_text_banner:
+        weight: 28
+        enabled: false
+      paid_two_column:
+        weight: 29
+        enabled: false
+      reasons:
+        weight: 30
+        enabled: false
+      reasons_to_choose_uagc:
+        weight: 31
+        enabled: false
+      red_heading:
+        weight: 32
+        enabled: false
+      success_stories_profile_header:
+        weight: 33
+        enabled: false
+      success_stories_profile_header_d:
+        weight: 34
+        enabled: false
+      success_stories_sidebar_quote:
+        weight: 35
+        enabled: false
+      success_stories_video_section:
+        weight: 36
+        enabled: false
+      success_story_profile_video:
+        weight: 37
+        enabled: false
+      tools_card:
+        weight: 20
+        enabled: true
+      wysiwyg_paragraph:
+        weight: 38
+        enabled: false
+field_type: entity_reference_revisions

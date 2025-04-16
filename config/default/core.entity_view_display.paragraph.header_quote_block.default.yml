@@ -1,0 +1,46 @@
+uuid: ae94a363-acf7-44c9-9cd4-d3e5e01382fb
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.header_quote_block.field_cta_link
+    - field.field.paragraph.header_quote_block.field_quote
+    - field.field.paragraph.header_quote_block.field_quote_source
+    - field.field.paragraph.header_quote_block.field_rfi_in_modal
+    - paragraphs.paragraphs_type.header_quote_block
+  module:
+    - link
+    - text
+id: paragraph.header_quote_block.default
+targetEntityType: paragraph
+bundle: header_quote_block
+mode: default
+content:
+  field_cta_link:
+    type: link
+    label: above
+    settings:
+      trim_length: 80
+      url_only: false
+      url_plain: false
+      rel: ''
+      target: ''
+    third_party_settings: {  }
+    weight: 0
+    region: content
+  field_quote:
+    type: text_default
+    label: above
+    settings: {  }
+    third_party_settings: {  }
+    weight: 1
+    region: content
+  field_quote_source:
+    type: basic_string
+    label: above
+    settings: {  }
+    third_party_settings: {  }
+    weight: 2
+    region: content
+hidden:
+  field_rfi_in_modal: true

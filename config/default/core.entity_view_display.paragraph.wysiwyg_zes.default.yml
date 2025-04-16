@@ -1,0 +1,26 @@
+uuid: 912d29bd-c2a1-41d6-9785-febe851337a8
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.wysiwyg_zes.field_display_grey_background
+    - field.field.paragraph.wysiwyg_zes.field_paragraph_body
+    - field.field.paragraph.wysiwyg_zes.field_vertically_spaced_body_cop
+    - paragraphs.paragraphs_type.wysiwyg_zes
+  module:
+    - text
+id: paragraph.wysiwyg_zes.default
+targetEntityType: paragraph
+bundle: wysiwyg_zes
+mode: default
+content:
+  field_paragraph_body:
+    type: text_default
+    label: hidden
+    settings: {  }
+    third_party_settings: {  }
+    weight: 0
+    region: content
+hidden:
+  field_display_grey_background: true
+  field_vertically_spaced_body_cop: true

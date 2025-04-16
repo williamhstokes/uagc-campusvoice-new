@@ -1,0 +1,19 @@
+uuid: dcd95989-3003-4e3f-994e-8d9f46a3a6bf
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_tab_text
+    - paragraphs.paragraphs_type.journey_accordion_item
+id: paragraph.journey_accordion_item.field_tab_text
+field_name: field_tab_text
+entity_type: paragraph
+bundle: journey_accordion_item
+label: 'Tab Text'
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

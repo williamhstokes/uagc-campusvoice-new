@@ -1,0 +1,67 @@
+uuid: acef6962-79c3-47b9-bcab-684517dad42a
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.zes_two_column_tab.field_credit_breakdown
+    - field.field.paragraph.zes_two_column_tab.field_cta
+    - field.field.paragraph.zes_two_column_tab.field_header_text
+    - field.field.paragraph.zes_two_column_tab.field_heading
+    - field.field.paragraph.zes_two_column_tab.field_rfi_in_modal
+    - field.field.paragraph.zes_two_column_tab.field_wysiwyg
+    - paragraphs.paragraphs_type.zes_two_column_tab
+  module:
+    - entity_reference_revisions
+    - link
+    - text
+id: paragraph.zes_two_column_tab.default
+targetEntityType: paragraph
+bundle: zes_two_column_tab
+mode: default
+content:
+  field_credit_breakdown:
+    type: entity_reference_revisions_entity_view
+    label: above
+    settings:
+      view_mode: default
+      link: ''
+    third_party_settings: {  }
+    weight: 4
+    region: content
+  field_cta:
+    type: link
+    label: hidden
+    settings:
+      trim_length: 80
+      url_only: false
+      url_plain: false
+      rel: ''
+      target: ''
+    third_party_settings: {  }
+    weight: 2
+    region: content
+  field_header_text:
+    type: string
+    label: hidden
+    settings:
+      link_to_entity: false
+    third_party_settings: {  }
+    weight: 0
+    region: content
+  field_heading:
+    type: string
+    label: hidden
+    settings:
+      link_to_entity: false
+    third_party_settings: {  }
+    weight: 1
+    region: content
+  field_wysiwyg:
+    type: text_default
+    label: hidden
+    settings: {  }
+    third_party_settings: {  }
+    weight: 3
+    region: content
+hidden:
+  field_rfi_in_modal: true

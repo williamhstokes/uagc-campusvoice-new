@@ -1,0 +1,8 @@
+uuid: 209afa2c-015e-4ecf-a5d9-30a3e6a1e1bf
+langcode: en
+status: true
+dependencies: {  }
+id: catalog-navigation
+label: 'Catalog Navigation'
+description: ''
+locked: false

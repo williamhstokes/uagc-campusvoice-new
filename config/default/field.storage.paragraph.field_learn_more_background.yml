@@ -1,0 +1,20 @@
+uuid: 634253df-620a-4d2a-97ab-99626e5bb91a
+langcode: en
+status: true
+dependencies:
+  module:
+    - paragraphs
+    - taxonomy
+id: paragraph.field_learn_more_background
+field_name: field_learn_more_background
+entity_type: paragraph
+type: entity_reference
+settings:
+  target_type: taxonomy_term
+module: core
+locked: false
+cardinality: 1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

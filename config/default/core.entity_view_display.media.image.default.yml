@@ -1,0 +1,49 @@
+uuid: fb4d5e59-b498-4a3b-b62d-64944984361a
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.media.image.field_cta
+    - field.field.media.image.field_media_image
+    - field.field.media.image.field_old_id
+    - image.style.large
+    - media.type.image
+  module:
+    - image
+    - link
+_core:
+  default_config_hash: B1a2aBHmUulUZN6HrxITEH1tSResuVjXMBEv1lUBtOo
+id: media.image.default
+targetEntityType: media
+bundle: image
+mode: default
+content:
+  field_cta:
+    type: link
+    label: hidden
+    settings:
+      trim_length: 80
+      url_only: false
+      url_plain: false
+      rel: ''
+      target: ''
+    third_party_settings: {  }
+    weight: 1
+    region: content
+  field_media_image:
+    type: image
+    label: visually_hidden
+    settings:
+      image_link: ''
+      image_style: large
+      image_loading:
+        attribute: lazy
+    third_party_settings: {  }
+    weight: 0
+    region: content
+hidden:
+  created: true
+  field_old_id: true
+  name: true
+  thumbnail: true
+  uid: true

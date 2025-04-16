@@ -1,0 +1,78 @@
+uuid: a3f3240a-ab70-4438-bac7-510eb2a40f6b
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.commencement_2_column_content.field_large_image
+    - field.field.paragraph.commencement_2_column_content.field_large_image_content
+    - field.field.paragraph.commencement_2_column_content.field_large_image_header
+    - field.field.paragraph.commencement_2_column_content.field_large_image_link_url
+    - field.field.paragraph.commencement_2_column_content.field_large_image_on_left
+    - field.field.paragraph.commencement_2_column_content.field_large_image_youtube_url
+    - paragraphs.paragraphs_type.commencement_2_column_content
+  module:
+    - image
+    - link
+    - text
+id: paragraph.commencement_2_column_content.default
+targetEntityType: paragraph
+bundle: commencement_2_column_content
+mode: default
+content:
+  field_large_image:
+    type: image
+    label: hidden
+    settings:
+      image_link: ''
+      image_style: ''
+      image_loading:
+        attribute: lazy
+    third_party_settings: {  }
+    weight: 0
+    region: content
+  field_large_image_content:
+    type: text_default
+    label: hidden
+    settings: {  }
+    third_party_settings: {  }
+    weight: 1
+    region: content
+  field_large_image_header:
+    type: string
+    label: hidden
+    settings:
+      link_to_entity: false
+    third_party_settings: {  }
+    weight: 2
+    region: content
+  field_large_image_link_url:
+    type: link
+    label: hidden
+    settings:
+      trim_length: 80
+      url_only: false
+      url_plain: false
+      rel: ''
+      target: ''
+    third_party_settings: {  }
+    weight: 3
+    region: content
+  field_large_image_on_left:
+    type: boolean
+    label: hidden
+    settings:
+      format: default
+      format_custom_false: ''
+      format_custom_true: ''
+    third_party_settings: {  }
+    weight: 4
+    region: content
+  field_large_image_youtube_url:
+    type: string
+    label: hidden
+    settings:
+      link_to_entity: false
+    third_party_settings: {  }
+    weight: 5
+    region: content
+hidden: {  }

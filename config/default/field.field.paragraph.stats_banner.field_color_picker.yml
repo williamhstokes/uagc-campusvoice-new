@@ -1,0 +1,23 @@
+uuid: efcd90df-aaf4-4fb8-ab7d-8410c3eca2d1
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_color_picker
+    - paragraphs.paragraphs_type.stats_banner
+  module:
+    - options
+id: paragraph.stats_banner.field_color_picker
+field_name: field_color_picker
+entity_type: paragraph
+bundle: stats_banner
+label: Color
+description: ''
+required: false
+translatable: true
+default_value:
+  -
+    value: 0
+default_value_callback: ''
+settings: {  }
+field_type: list_integer

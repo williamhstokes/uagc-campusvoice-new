@@ -1,0 +1,18 @@
+uuid: 793be149-0c21-4eba-bcd7-687680a4b973
+langcode: zh-hant
+status: true
+dependencies:
+  config:
+    - node.type.blog_landing_page
+  module:
+    - content_translation
+third_party_settings:
+  content_translation:
+    enabled: true
+    bundle_settings:
+      untranslatable_fields_hide: '1'
+id: node.blog_landing_page
+target_entity_type_id: node
+target_bundle: blog_landing_page
+default_langcode: site_default
+language_alterable: true

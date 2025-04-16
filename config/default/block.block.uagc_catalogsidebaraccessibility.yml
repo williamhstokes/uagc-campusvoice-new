@@ -1,0 +1,25 @@
+uuid: a8010d04-6187-4c47-b60d-bbf338bd256c
+langcode: en
+status: true
+dependencies:
+  config:
+    - system.menu.catalog-sidebar-accessibility
+  module:
+    - system
+  theme:
+    - uagc
+id: uagc_catalogsidebaraccessibility
+theme: uagc
+region: sidebar_right
+weight: -8
+provider: null
+plugin: 'system_menu_block:catalog-sidebar-accessibility'
+settings:
+  id: 'system_menu_block:catalog-sidebar-accessibility'
+  label: 'Catalog Sidebar Accessibility'
+  label_display: visible
+  provider: system
+  level: 1
+  depth: 0
+  expand_all_items: false
+visibility: {  }

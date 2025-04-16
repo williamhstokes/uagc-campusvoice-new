@@ -1,0 +1,19 @@
+uuid: 19d75f1c-7a2c-4a96-96dd-72901fa661f6
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_heading
+    - paragraphs.paragraphs_type.countdown_banner
+id: paragraph.countdown_banner.field_heading
+field_name: field_heading
+entity_type: paragraph
+bundle: countdown_banner
+label: Heading
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

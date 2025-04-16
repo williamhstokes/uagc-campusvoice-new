@@ -1,0 +1,18 @@
+uuid: 87162a0c-cc5f-4e5e-986e-a8a0f7be02fb
+langcode: zh-hant
+status: true
+dependencies:
+  config:
+    - media.type.video
+  module:
+    - content_translation
+third_party_settings:
+  content_translation:
+    enabled: false
+    bundle_settings:
+      untranslatable_fields_hide: '0'
+id: media.video
+target_entity_type_id: media
+target_bundle: video
+default_langcode: site_default
+language_alterable: false

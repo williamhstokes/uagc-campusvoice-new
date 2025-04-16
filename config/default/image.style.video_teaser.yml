@@ -1,0 +1,17 @@
+uuid: 877aa0dc-894a-464e-ab43-39575e9e4435
+langcode: en
+status: true
+dependencies:
+  module:
+    - focal_point
+name: video_teaser
+label: 'Video Teaser'
+effects:
+  37835d37-01de-4496-b4eb-6d5e346f3d8e:
+    uuid: 37835d37-01de-4496-b4eb-6d5e346f3d8e
+    id: focal_point_scale_and_crop
+    weight: 1
+    data:
+      width: 628
+      height: 409
+      crop_type: focal_point

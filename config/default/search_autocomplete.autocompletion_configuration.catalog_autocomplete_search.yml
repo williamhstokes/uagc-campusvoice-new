@@ -1,0 +1,21 @@
+uuid: da56998a-8e15-427a-a7a5-6253ee4fc8b2
+langcode: en
+status: true
+dependencies: {  }
+id: catalog_autocomplete_search
+label: 'Catalog Autocomplete Search'
+selector: 'input#edit-keys.js-catalog'
+minChar: 3
+autoSubmit: true
+autoRedirect: true
+maxSuggestions: 5
+noResultLabel: 'No results found'
+noResultValue: '[search-phrase]'
+noResultLink: ''
+moreResultsLabel: 'View All Results'
+moreResultsValue: '[search-phrase]'
+moreResultsLink: ''
+source: 'catalog_search::autocompletion_callback_1'
+theme: basic.css
+editable: true
+deletable: true

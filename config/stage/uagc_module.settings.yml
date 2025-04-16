@@ -1,0 +1,17 @@
+pages: '/partnerships/corporate/*'
+visit_cnt_threshold: 3
+enable_for_desk: 1
+enable_for_mob: 0
+negate: '1'
+chatbot_avatar_img_url: 'https://www.uagc.edu/sites/default/files/styles/thumbnail/public/A_Avatar.png'
+chatbot_company_logo_url: 'https://www.uagc.edu/sites/default/files/styles/thumbnail/public/A_Avatar.png'
+init_param_0: 'https://zovio--fulluat.sandbox.my.salesforce.com'
+init_param_1: 'https://zovio--fulluat.sandbox.my.site.com/faculty'
+init_param_3: 00D8G0000004eFc
+init_param_4: ClassBot
+opt_base_live_agent_content_url: 'https://c.la5-c1cs-ia5.salesforceliveagent.com/content'
+opt_deployment_id: 5724y000000XZBj
+opt_button_id: 5734y000000XZCY
+opt_base_live_agent_url: 'https://d.la5-c1cs-ia5.salesforceliveagent.com/chat'
+opt_esw_live_agent_dev_name: EmbeddedServiceLiveAgent_Parent04I4y000000TN2mEAG_17b85082ef4
+is_offline_support_enabled: 0

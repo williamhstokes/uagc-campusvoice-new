@@ -1,0 +1,40 @@
+uuid: f68425e0-b813-4d67-a6ca-cf0a88efa01b
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.disclaimer_footnote_single.field_content
+    - field.field.paragraph.disclaimer_footnote_single.field_disclaimer
+    - field.field.paragraph.disclaimer_footnote_single.field_disclaimer_symbol
+    - paragraphs.paragraphs_type.disclaimer_footnote_single
+  module:
+    - text
+id: paragraph.disclaimer_footnote_single.default
+targetEntityType: paragraph
+bundle: disclaimer_footnote_single
+mode: default
+content:
+  field_content:
+    type: text_default
+    label: hidden
+    settings: {  }
+    third_party_settings: {  }
+    weight: 2
+    region: content
+  field_disclaimer:
+    type: entity_reference_label
+    label: hidden
+    settings:
+      link: true
+    third_party_settings: {  }
+    weight: 0
+    region: content
+  field_disclaimer_symbol:
+    type: string
+    label: hidden
+    settings:
+      link_to_entity: false
+    third_party_settings: {  }
+    weight: 1
+    region: content
+hidden: {  }

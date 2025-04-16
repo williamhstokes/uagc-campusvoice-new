@@ -1,0 +1,19 @@
+uuid: fa4cac1c-1f49-43cf-950d-7eabff84f92b
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_heading
+    - paragraphs.paragraphs_type.find_your_path
+id: paragraph.find_your_path.field_heading
+field_name: field_heading
+entity_type: paragraph
+bundle: find_your_path
+label: Heading
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

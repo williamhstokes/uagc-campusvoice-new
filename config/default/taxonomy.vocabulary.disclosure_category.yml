@@ -1,0 +1,9 @@
+uuid: 7d407332-c018-4d96-958e-f1aea3945fac
+langcode: en
+status: true
+dependencies: {  }
+name: 'Disclosure Category'
+vid: disclosure_category
+description: null
+weight: 0
+new_revision: false

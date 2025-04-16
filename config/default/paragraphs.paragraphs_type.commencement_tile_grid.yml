@@ -1,0 +1,10 @@
+uuid: 35576f4a-2ee7-4f50-886c-498c6f3e34c4
+langcode: en
+status: true
+dependencies: {  }
+id: commencement_tile_grid
+label: 'Commencement Tile Grid'
+icon_uuid: null
+icon_default: null
+description: ''
+behavior_plugins: {  }

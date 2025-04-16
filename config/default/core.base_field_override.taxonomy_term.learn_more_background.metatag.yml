@@ -1,0 +1,18 @@
+uuid: c7ad0efd-4b68-4f37-a644-fac68164b39c
+langcode: en
+status: true
+dependencies:
+  config:
+    - taxonomy.vocabulary.learn_more_background
+id: taxonomy_term.learn_more_background.metatag
+field_name: metatag
+entity_type: taxonomy_term
+bundle: learn_more_background
+label: 'Metatags (Hidden field for JSON support)'
+description: 'The meta tags for the entity.'
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: map

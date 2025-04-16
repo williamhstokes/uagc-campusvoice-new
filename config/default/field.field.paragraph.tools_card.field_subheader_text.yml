@@ -1,0 +1,19 @@
+uuid: 75dd6da8-694e-4f22-93ba-dfbf19d4daed
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_subheader_text
+    - paragraphs.paragraphs_type.tools_card
+id: paragraph.tools_card.field_subheader_text
+field_name: field_subheader_text
+entity_type: paragraph
+bundle: tools_card
+label: 'Tools Card Subheading'
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

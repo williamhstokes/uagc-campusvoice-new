@@ -1,0 +1,21 @@
+uuid: 75cfef85-640f-4d24-814a-5ae0463e78c1
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.taxonomy_term.field_undergraduate_description
+    - taxonomy.vocabulary.specialization
+  module:
+    - text
+id: taxonomy_term.specialization.field_undergraduate_description
+field_name: field_undergraduate_description
+entity_type: taxonomy_term
+bundle: specialization
+label: 'Undergraduate Degrees Description'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: text_long

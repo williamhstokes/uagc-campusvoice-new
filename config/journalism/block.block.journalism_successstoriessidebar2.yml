@@ -1,0 +1,21 @@
+uuid: 55355519-efb5-4284-8315-7e74ca2bcd07
+langcode: en
+status: false
+dependencies:
+  theme:
+    - journalism
+id: journalism_successstoriessidebar2
+theme: journalism
+region: sidebar_right
+weight: 0
+provider: null
+plugin: 'block_content:a39c5054-518f-4510-b363-506b117dbdec'
+settings:
+  id: 'block_content:a39c5054-518f-4510-b363-506b117dbdec'
+  label: 'Success Stories Sidebar 2'
+  label_display: visible
+  provider: block_content
+  status: true
+  info: ''
+  view_mode: full
+visibility: {  }

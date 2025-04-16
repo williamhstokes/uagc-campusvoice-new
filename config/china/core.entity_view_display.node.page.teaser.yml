@@ -1,0 +1,64 @@
+uuid: 02c02891-6473-4643-bb7d-c47bdc58910a
+langcode: en
+status: true
+dependencies:
+  config:
+    - core.entity_view_mode.node.teaser
+    - field.field.node.page.field_add_to_partner_list
+    - field.field.node.page.field_body_paragraphs
+    - field.field.node.page.field_clientdocumentid
+    - field.field.node.page.field_custom_menu
+    - field.field.node.page.field_disable_hztl_metatag
+    - field.field.node.page.field_do_not_show_in_search
+    - field.field.node.page.field_dynamic_phone_numbers
+    - field.field.node.page.field_excerpt
+    - field.field.node.page.field_header_paragraphs
+    - field.field.node.page.field_hide_modal_form
+    - field.field.node.page.field_hztl_metadata_content
+    - field.field.node.page.field_jump_links
+    - field.field.node.page.field_meta_tag
+    - field.field.node.page.field_old_paid_nav_footer
+    - field.field.node.page.field_phone_number_override
+    - field.field.node.page.field_revisionid
+    - field.field.node.page.field_schemajson
+    - field.field.node.page.field_sourceid
+    - field.field.node.page.field_summary
+    - node.type.page
+  module:
+    - user
+_core:
+  default_config_hash: cSv5lDnbIgDug475Hdz3woED2XMqYv3awI-J9u1JLbY
+id: node.page.teaser
+targetEntityType: node
+bundle: page
+mode: teaser
+content:
+  content_moderation_control:
+    settings: {  }
+    third_party_settings: {  }
+    weight: -20
+    region: content
+  links:
+    weight: 101
+    region: content
+hidden:
+  field_add_to_partner_list: true
+  field_body_paragraphs: true
+  field_clientdocumentid: true
+  field_custom_menu: true
+  field_disable_hztl_metatag: true
+  field_do_not_show_in_search: true
+  field_dynamic_phone_numbers: true
+  field_excerpt: true
+  field_header_paragraphs: true
+  field_hide_modal_form: true
+  field_hztl_metadata_content: true
+  field_jump_links: true
+  field_meta_tag: true
+  field_old_paid_nav_footer: true
+  field_phone_number_override: true
+  field_revisionid: true
+  field_schemajson: true
+  field_sourceid: true
+  field_summary: true
+  langcode: true

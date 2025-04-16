@@ -1,0 +1,48 @@
+uuid: cbe10115-5440-49e7-9786-d75d1961db9a
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.advisor_form_cta_two_step.field_dark_blue_background
+    - field.field.paragraph.advisor_form_cta_two_step.field_heading
+    - field.field.paragraph.advisor_form_cta_two_step.field_interest
+    - paragraphs.paragraphs_type.advisor_form_cta_two_step
+id: paragraph.advisor_form_cta_two_step.default
+targetEntityType: paragraph
+bundle: advisor_form_cta_two_step
+mode: default
+content:
+  field_dark_blue_background:
+    type: boolean_checkbox
+    weight: 0
+    region: content
+    settings:
+      display_label: true
+    third_party_settings: {  }
+  field_heading:
+    type: string_textfield
+    weight: 1
+    region: content
+    settings:
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+  field_interest:
+    type: entity_reference_autocomplete
+    weight: 2
+    region: content
+    settings:
+      match_operator: CONTAINS
+      match_limit: 10
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+  status:
+    type: boolean_checkbox
+    weight: 3
+    region: content
+    settings:
+      display_label: true
+    third_party_settings: {  }
+hidden:
+  created: true

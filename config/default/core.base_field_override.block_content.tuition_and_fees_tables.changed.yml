@@ -1,0 +1,18 @@
+uuid: c1ac750e-8257-49af-9778-8189ac6d2d5f
+langcode: en
+status: true
+dependencies:
+  config:
+    - block_content.type.tuition_and_fees_tables
+id: block_content.tuition_and_fees_tables.changed
+field_name: changed
+entity_type: block_content
+bundle: tuition_and_fees_tables
+label: Changed
+description: 'The time that the custom block was last edited.'
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: changed

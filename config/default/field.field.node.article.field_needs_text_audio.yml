@@ -1,0 +1,23 @@
+uuid: c35a8085-aa8f-4409-a1f1-1a615248ef20
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_needs_text_audio
+    - node.type.article
+id: node.article.field_needs_text_audio
+field_name: field_needs_text_audio
+entity_type: node
+bundle: article
+label: 'Needs Text Audio'
+description: ''
+required: false
+translatable: true
+default_value:
+  -
+    value: 0
+default_value_callback: ''
+settings:
+  on_label: 'On'
+  off_label: 'Off'
+field_type: boolean

@@ -1,0 +1,14 @@
+uuid: 06b13035-74da-4876-b8cb-f331fb859222
+langcode: en
+status: true
+dependencies:
+  module:
+    - simple_sitemap
+id: cron.simple_sitemap
+crontab: '*/15 * * * *'
+plugin: cron
+type: simple_sitemap
+configuration: {  }
+provider: simple_sitemap
+single: false
+weight: 0

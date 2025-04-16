@@ -1,0 +1,13 @@
+uuid: 460db857-f6e0-45be-9cc6-a24b294c2a20
+langcode: en
+status: true
+dependencies:
+  config:
+    - node.type.success_story_profile_page
+id: node.success_story_profile_page
+targetEntityType: node
+bundle: success_story_profile_page
+action: display_page
+no_bypass: false
+bypass_message: false
+configuration: {  }

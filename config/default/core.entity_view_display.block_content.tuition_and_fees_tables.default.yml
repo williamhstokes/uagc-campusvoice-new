@@ -1,0 +1,24 @@
+uuid: 5bdbc4ad-83ef-48bc-9255-15747ccbc2ae
+langcode: en
+status: true
+dependencies:
+  config:
+    - block_content.type.tuition_and_fees_tables
+    - field.field.block_content.tuition_and_fees_tables.field_tuition_and_fees_table
+  module:
+    - entity_reference_revisions
+id: block_content.tuition_and_fees_tables.default
+targetEntityType: block_content
+bundle: tuition_and_fees_tables
+mode: default
+content:
+  field_tuition_and_fees_table:
+    type: entity_reference_revisions_entity_view
+    label: above
+    settings:
+      view_mode: default
+      link: ''
+    third_party_settings: {  }
+    weight: 0
+    region: content
+hidden: {  }

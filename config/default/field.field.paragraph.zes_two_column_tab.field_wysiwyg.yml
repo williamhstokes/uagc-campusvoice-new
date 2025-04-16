@@ -1,0 +1,21 @@
+uuid: c80c1d5a-0b9a-4dd3-85e1-03f47eabad31
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_wysiwyg
+    - paragraphs.paragraphs_type.zes_two_column_tab
+  module:
+    - text
+id: paragraph.zes_two_column_tab.field_wysiwyg
+field_name: field_wysiwyg
+entity_type: paragraph
+bundle: zes_two_column_tab
+label: WYSIWYG
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: text_long

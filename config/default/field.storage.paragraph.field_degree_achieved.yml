@@ -1,0 +1,20 @@
+uuid: 6979a217-7688-45fe-aee2-d9db6956c04d
+langcode: en
+status: true
+dependencies:
+  module:
+    - node
+    - paragraphs
+id: paragraph.field_degree_achieved
+field_name: field_degree_achieved
+entity_type: paragraph
+type: entity_reference
+settings:
+  target_type: node
+module: core
+locked: false
+cardinality: 1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

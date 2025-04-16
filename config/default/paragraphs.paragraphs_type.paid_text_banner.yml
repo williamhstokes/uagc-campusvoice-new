@@ -1,0 +1,10 @@
+uuid: bc365a04-37bc-4567-8f30-df1814ab7275
+langcode: en
+status: true
+dependencies: {  }
+id: paid_text_banner
+label: 'Two Column Plain'
+icon_uuid: null
+icon_default: null
+description: ''
+behavior_plugins: {  }

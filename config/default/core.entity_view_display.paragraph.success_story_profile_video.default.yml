@@ -1,0 +1,49 @@
+uuid: 59243bd5-d349-4e6a-851b-39873257c94c
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.success_story_profile_video.field_header_text
+    - field.field.paragraph.success_story_profile_video.field_image
+    - field.field.paragraph.success_story_profile_video.field_link_url
+    - field.field.paragraph.success_story_profile_video.field_subheader_text
+    - paragraphs.paragraphs_type.success_story_profile_video
+id: paragraph.success_story_profile_video.default
+targetEntityType: paragraph
+bundle: success_story_profile_video
+mode: default
+content:
+  field_header_text:
+    type: string
+    label: hidden
+    settings:
+      link_to_entity: false
+    third_party_settings: {  }
+    weight: 1
+    region: content
+  field_image:
+    type: entity_reference_entity_view
+    label: hidden
+    settings:
+      view_mode: default
+      link: false
+    third_party_settings: {  }
+    weight: 0
+    region: content
+  field_link_url:
+    type: string
+    label: hidden
+    settings:
+      link_to_entity: false
+    third_party_settings: {  }
+    weight: 3
+    region: content
+  field_subheader_text:
+    type: string
+    label: hidden
+    settings:
+      link_to_entity: false
+    third_party_settings: {  }
+    weight: 2
+    region: content
+hidden: {  }

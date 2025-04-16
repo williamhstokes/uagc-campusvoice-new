@@ -1,0 +1,19 @@
+uuid: 6909c246-1b54-4b61-990d-0d6db313d932
+langcode: en
+status: true
+dependencies:
+  module:
+    - paragraphs
+id: paragraph.field_jump_selector
+field_name: field_jump_selector
+entity_type: paragraph
+type: string_long
+settings:
+  case_sensitive: false
+module: core
+locked: false
+cardinality: 1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

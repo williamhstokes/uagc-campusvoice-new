@@ -1,0 +1,21 @@
+uuid: b07452db-7795-40c4-ad7f-507842d0c7f9
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.taxonomy_term.field_graduate_description
+    - taxonomy.vocabulary.specialization
+  module:
+    - text
+id: taxonomy_term.specialization.field_graduate_description
+field_name: field_graduate_description
+entity_type: taxonomy_term
+bundle: specialization
+label: 'Graduate Degrees Description'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: text_long

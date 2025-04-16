@@ -1,0 +1,21 @@
+uuid: 53ff6dc3-6b64-4472-ab21-e60b6f31988e
+langcode: en
+status: true
+dependencies: {  }
+name: success_video_3_column_387x650
+label: 'Success Video 3 Column (387x650)'
+effects:
+  b73814fa-6527-4331-ba55-92e1172bd233:
+    uuid: b73814fa-6527-4331-ba55-92e1172bd233
+    id: image_scale_and_crop
+    weight: 3
+    data:
+      width: 387
+      height: 650
+      anchor: center-center
+  f62e0174-2783-4c35-9931-78213dadb9f1:
+    uuid: f62e0174-2783-4c35-9931-78213dadb9f1
+    id: image_convert
+    weight: 2
+    data:
+      extension: webp

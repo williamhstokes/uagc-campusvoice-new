@@ -1,0 +1,19 @@
+uuid: 9ccbc916-f54d-4d00-8d0b-1934b4009fad
+langcode: en
+status: true
+dependencies:
+  module:
+    - paragraphs
+    - text
+id: paragraph.field_information
+field_name: field_information
+entity_type: paragraph
+type: text_long
+settings: {  }
+module: text
+locked: false
+cardinality: 1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

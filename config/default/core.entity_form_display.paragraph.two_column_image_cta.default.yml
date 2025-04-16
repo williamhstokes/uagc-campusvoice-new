@@ -1,0 +1,82 @@
+uuid: 7b1d2dc8-4b01-4205-9e08-928a01256425
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.two_column_image_cta.field_cta_image
+    - field.field.paragraph.two_column_image_cta.field_cta_image_2
+    - field.field.paragraph.two_column_image_cta.field_link
+    - field.field.paragraph.two_column_image_cta.field_link_2
+    - field.field.paragraph.two_column_image_cta.field_title
+    - field.field.paragraph.two_column_image_cta.field_title_2
+    - image.style.thumbnail
+    - paragraphs.paragraphs_type.two_column_image_cta
+  module:
+    - focal_point
+    - link
+id: paragraph.two_column_image_cta.default
+targetEntityType: paragraph
+bundle: two_column_image_cta
+mode: default
+content:
+  field_cta_image:
+    type: image_focal_point
+    weight: 2
+    region: content
+    settings:
+      progress_indicator: throbber
+      preview_image_style: thumbnail
+      preview_link: true
+      offsets: '50,50'
+    third_party_settings: {  }
+  field_cta_image_2:
+    type: image_focal_point
+    weight: 5
+    region: content
+    settings:
+      progress_indicator: throbber
+      preview_image_style: thumbnail
+      preview_link: true
+      offsets: '50,50'
+    third_party_settings: {  }
+  field_link:
+    type: link_default
+    weight: 1
+    region: content
+    settings:
+      placeholder_url: ''
+      placeholder_title: ''
+    third_party_settings: {  }
+  field_link_2:
+    type: link_default
+    weight: 4
+    region: content
+    settings:
+      placeholder_url: ''
+      placeholder_title: ''
+    third_party_settings: {  }
+  field_title:
+    type: string_textfield
+    weight: 0
+    region: content
+    settings:
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+  field_title_2:
+    type: string_textfield
+    weight: 3
+    region: content
+    settings:
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+  status:
+    type: boolean_checkbox
+    weight: 6
+    region: content
+    settings:
+      display_label: true
+    third_party_settings: {  }
+hidden:
+  created: true

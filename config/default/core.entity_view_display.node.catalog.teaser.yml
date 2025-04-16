@@ -1,0 +1,39 @@
+uuid: 650cdf4f-62b3-4834-ad3b-92556a43dd5d
+langcode: en
+status: true
+dependencies:
+  config:
+    - core.entity_view_mode.node.teaser
+    - field.field.node.catalog.field_disable_hztl_metatag
+    - field.field.node.catalog.field_header_paragraphs
+    - field.field.node.catalog.field_hztl_metadata_content
+    - field.field.node.catalog.field_meta_tag
+    - field.field.node.catalog.field_paragraphs
+    - field.field.node.catalog.field_schemajson
+    - field.field.node.catalog.field_summary
+    - node.type.catalog
+  module:
+    - user
+id: node.catalog.teaser
+targetEntityType: node
+bundle: catalog
+mode: teaser
+content:
+  content_moderation_control:
+    settings: {  }
+    third_party_settings: {  }
+    weight: -20
+    region: content
+  links:
+    settings: {  }
+    third_party_settings: {  }
+    weight: 100
+    region: content
+hidden:
+  field_disable_hztl_metatag: true
+  field_header_paragraphs: true
+  field_hztl_metadata_content: true
+  field_meta_tag: true
+  field_paragraphs: true
+  field_schemajson: true
+  field_summary: true

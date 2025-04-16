@@ -1,0 +1,9 @@
+uuid: b45dbd89-84bb-4a54-bf02-39ca21bc18c5
+langcode: en
+status: true
+dependencies: {  }
+name: Discipline
+vid: discipline
+description: 'Disciplines of Study'
+weight: 0
+new_revision: false

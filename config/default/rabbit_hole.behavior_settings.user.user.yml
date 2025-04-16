@@ -1,0 +1,13 @@
+uuid: 884ab860-ce4d-4fbe-a567-8a909054d953
+langcode: en
+status: true
+dependencies:
+  module:
+    - user
+id: user.user
+targetEntityType: user
+bundle: user
+action: access_denied
+no_bypass: false
+bypass_message: false
+configuration: {  }

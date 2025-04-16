@@ -1,0 +1,14 @@
+uuid: 398c5a37-cf17-4179-afa0-9e66b269b0cd
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.paid_accreditation.field_display_grey_background
+    - paragraphs.paragraphs_type.paid_accreditation
+id: paragraph.paid_accreditation.default
+targetEntityType: paragraph
+bundle: paid_accreditation
+mode: default
+content: {  }
+hidden:
+  field_display_grey_background: true

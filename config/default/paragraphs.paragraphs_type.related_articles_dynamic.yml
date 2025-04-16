@@ -1,0 +1,10 @@
+uuid: 5ba04f58-92c7-434e-add8-5b60bef4e61f
+langcode: en
+status: true
+dependencies: {  }
+id: related_articles_dynamic
+label: 'Related Articles Dynamic'
+icon_uuid: null
+icon_default: null
+description: ''
+behavior_plugins: {  }

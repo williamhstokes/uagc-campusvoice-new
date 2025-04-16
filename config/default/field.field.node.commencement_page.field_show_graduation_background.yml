@@ -1,0 +1,23 @@
+uuid: 802209cc-7a63-40fb-a2de-7edde98a20ca
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_show_graduation_background
+    - node.type.commencement_page
+id: node.commencement_page.field_show_graduation_background
+field_name: field_show_graduation_background
+entity_type: node
+bundle: commencement_page
+label: 'Show Graduation Background'
+description: ''
+required: false
+translatable: false
+default_value:
+  -
+    value: 0
+default_value_callback: ''
+settings:
+  on_label: 'On'
+  off_label: 'Off'
+field_type: boolean

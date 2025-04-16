@@ -1,0 +1,29 @@
+uuid: 18ef06ee-e108-4356-993b-9bd27aaa49ac
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.taxonomy_term.field_interest_page
+    - node.type.page
+    - taxonomy.vocabulary.interest
+id: taxonomy_term.interest.field_interest_page
+field_name: field_interest_page
+entity_type: taxonomy_term
+bundle: interest
+label: 'Interest Page'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:node'
+  handler_settings:
+    target_bundles:
+      page: page
+    sort:
+      field: _none
+      direction: ASC
+    auto_create: false
+    auto_create_bundle: ''
+field_type: entity_reference

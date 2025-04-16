@@ -1,0 +1,19 @@
+uuid: 881b11aa-eec6-4f79-9bf2-75884ef1e5a5
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_form_header
+    - node.type.paid_landing_page
+id: node.paid_landing_page.field_form_header
+field_name: field_form_header
+entity_type: node
+bundle: paid_landing_page
+label: 'Form Header'
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

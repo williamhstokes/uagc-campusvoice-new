@@ -1,0 +1,10 @@
+uuid: 4813aa66-9e7c-410a-9e53-c73aa84eb973
+langcode: en
+status: true
+dependencies: {  }
+id: zes_partner_divider
+label: 'Center Text Block with Logos'
+icon_uuid: null
+icon_default: null
+description: ''
+behavior_plugins: {  }

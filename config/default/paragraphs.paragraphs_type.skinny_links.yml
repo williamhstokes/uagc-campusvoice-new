@@ -1,0 +1,10 @@
+uuid: 5a51ba5d-a165-426c-b683-a88082a5f95d
+langcode: en
+status: true
+dependencies: {  }
+id: skinny_links
+label: 'ZES Skinny Links'
+icon_uuid: null
+icon_default: null
+description: ''
+behavior_plugins: {  }

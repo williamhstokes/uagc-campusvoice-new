@@ -1,0 +1,22 @@
+uuid: 4fcf3098-c558-4d8c-a282-7659374fb0d2
+langcode: en
+status: true
+dependencies:
+  config:
+    - node.type.faculty_profile_page
+id: node.faculty_profile_page.promote
+field_name: promote
+entity_type: node
+bundle: faculty_profile_page
+label: 'Promoted to front page'
+description: ''
+required: false
+translatable: false
+default_value:
+  -
+    value: 0
+default_value_callback: ''
+settings:
+  on_label: 'On'
+  off_label: 'Off'
+field_type: boolean

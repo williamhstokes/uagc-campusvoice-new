@@ -1,0 +1,23 @@
+uuid: 4e884756-76b0-4116-93e5-60279ced2db2
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_swap_order
+    - paragraphs.paragraphs_type.floating_image_text
+id: paragraph.floating_image_text.field_swap_order
+field_name: field_swap_order
+entity_type: paragraph
+bundle: floating_image_text
+label: 'Alternate Background Colors'
+description: 'If used, the background for the text will display as white and the background behind the image will be light gray'
+required: false
+translatable: true
+default_value:
+  -
+    value: 0
+default_value_callback: ''
+settings:
+  on_label: 'On'
+  off_label: 'Off'
+field_type: boolean

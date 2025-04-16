@@ -1,0 +1,27 @@
+uuid: 1e4fd4d1-a46f-40a3-bd15-bc7337e9af09
+langcode: en
+status: true
+dependencies:
+  config:
+    - block_content.type.mobile_sticky_footer_rfi
+id: block_content.mobile_sticky_footer_rfi.default
+targetEntityType: block_content
+bundle: mobile_sticky_footer_rfi
+mode: default
+content:
+  info:
+    type: string_textfield
+    weight: -5
+    region: content
+    settings:
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+  langcode:
+    type: language_select
+    weight: 2
+    region: content
+    settings:
+      include_locked: true
+    third_party_settings: {  }
+hidden: {  }

@@ -1,0 +1,23 @@
+uuid: bf7802fc-c0ec-4639-a3b4-e9ab3ba0496a
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_move_to_header_above_form
+    - paragraphs.paragraphs_type.skinny_links
+id: paragraph.skinny_links.field_move_to_header_above_form
+field_name: field_move_to_header_above_form
+entity_type: paragraph
+bundle: skinny_links
+label: 'Move to Header Above Form'
+description: ''
+required: false
+translatable: true
+default_value:
+  -
+    value: 0
+default_value_callback: ''
+settings:
+  on_label: 'On'
+  off_label: 'Off'
+field_type: boolean

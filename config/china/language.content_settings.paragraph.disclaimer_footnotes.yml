@@ -1,0 +1,18 @@
+uuid: 0e2c763f-676c-4a81-9be2-a20a1c0f9e3b
+langcode: zh-hant
+status: true
+dependencies:
+  config:
+    - paragraphs.paragraphs_type.disclaimer_footnotes
+  module:
+    - content_translation
+third_party_settings:
+  content_translation:
+    enabled: true
+    bundle_settings:
+      untranslatable_fields_hide: '1'
+id: paragraph.disclaimer_footnotes
+target_entity_type_id: paragraph
+target_bundle: disclaimer_footnotes
+default_langcode: site_default
+language_alterable: true

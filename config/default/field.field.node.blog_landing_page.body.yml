@@ -1,0 +1,28 @@
+uuid: 20d56ee2-01be-4d56-a46a-e00a4775da95
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.body
+    - node.type.blog_landing_page
+  module:
+    - linkchecker
+    - text
+third_party_settings:
+  linkchecker:
+    scan: true
+    extractor: html_link_extractor
+id: node.blog_landing_page.body
+field_name: body
+entity_type: node
+bundle: blog_landing_page
+label: Body
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  display_summary: true
+  required_summary: false
+field_type: text_with_summary

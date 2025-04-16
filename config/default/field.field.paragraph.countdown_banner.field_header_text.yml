@@ -1,0 +1,19 @@
+uuid: a150d0c0-9253-4864-8ba2-3388d1766464
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_header_text
+    - paragraphs.paragraphs_type.countdown_banner
+id: paragraph.countdown_banner.field_header_text
+field_name: field_header_text
+entity_type: paragraph
+bundle: countdown_banner
+label: 'Card Header'
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

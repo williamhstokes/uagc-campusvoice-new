@@ -1,0 +1,29 @@
+uuid: 6c77ceaa-b223-437b-9830-2d1e3e25b1ba
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.menu_link_content.field_mobile_icon
+    - media.type.svg_only_icons
+    - system.menu.top-utility-menu
+id: menu_link_content.top-utility-menu.field_mobile_icon
+field_name: field_mobile_icon
+entity_type: menu_link_content
+bundle: top-utility-menu
+label: 'Mobile Icon'
+description: 'Two icons are needed due to the mobile nav changing to a white background.'
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:media'
+  handler_settings:
+    target_bundles:
+      svg_only_icons: svg_only_icons
+    sort:
+      field: _none
+      direction: ASC
+    auto_create: false
+    auto_create_bundle: icon
+field_type: entity_reference

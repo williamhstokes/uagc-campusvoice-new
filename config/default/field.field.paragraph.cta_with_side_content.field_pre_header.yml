@@ -1,0 +1,21 @@
+uuid: 6d725516-97f7-4dc1-a5d5-84fa1cb962bd
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_pre_header
+    - paragraphs.paragraphs_type.cta_with_side_content
+  module:
+    - text
+id: paragraph.cta_with_side_content.field_pre_header
+field_name: field_pre_header
+entity_type: paragraph
+bundle: cta_with_side_content
+label: 'Pre Header'
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: text

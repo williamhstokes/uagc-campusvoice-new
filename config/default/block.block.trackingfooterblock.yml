@@ -1,0 +1,30 @@
+uuid: 47207a1d-0586-4efd-9b9d-7b0ca1910586
+langcode: en
+status: true
+dependencies:
+  content:
+    - 'block_content:tracking_footer:c42f74e7-2ffd-4115-af01-c8d51304e96e'
+  module:
+    - block_content
+    - system
+  theme:
+    - uagc
+id: trackingfooterblock
+theme: uagc
+region: alert_bar
+weight: -18
+provider: null
+plugin: 'block_content:c42f74e7-2ffd-4115-af01-c8d51304e96e'
+settings:
+  id: 'block_content:c42f74e7-2ffd-4115-af01-c8d51304e96e'
+  label: 'Tracking Footer Block'
+  label_display: visible
+  provider: block_content
+  status: true
+  info: ''
+  view_mode: full
+visibility:
+  request_path:
+    id: request_path
+    negate: false
+    pages: "<front>\r\n/privacy-policy\r\n/node/13256\r\n/node/6696"

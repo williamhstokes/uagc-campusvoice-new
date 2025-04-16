@@ -1,0 +1,72 @@
+uuid: 262af46c-9aee-414e-9fe0-a3a4afe9193e
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.paid_text_banner.field_center_content
+    - field.field.paragraph.paid_text_banner.field_content
+    - field.field.paragraph.paid_text_banner.field_display_grey_background
+    - field.field.paragraph.paid_text_banner.field_link
+    - field.field.paragraph.paid_text_banner.field_navy_red_heading
+    - field.field.paragraph.paid_text_banner.field_rfi_in_modal
+    - field.field.paragraph.paid_text_banner.field_two_column
+    - paragraphs.paragraphs_type.paid_text_banner
+  module:
+    - entity_reference_revisions
+    - link
+    - text
+id: paragraph.paid_text_banner.default
+targetEntityType: paragraph
+bundle: paid_text_banner
+mode: default
+content:
+  field_content:
+    type: text_default
+    label: hidden
+    settings: {  }
+    third_party_settings: {  }
+    weight: 1
+    region: content
+  field_link:
+    type: link
+    label: hidden
+    settings:
+      trim_length: 80
+      url_only: false
+      url_plain: false
+      rel: ''
+      target: ''
+    third_party_settings: {  }
+    weight: 3
+    region: content
+  field_navy_red_heading:
+    type: entity_reference_revisions_entity_view
+    label: hidden
+    settings:
+      view_mode: default
+      link: ''
+    third_party_settings: {  }
+    weight: 0
+    region: content
+  field_rfi_in_modal:
+    type: boolean
+    label: hidden
+    settings:
+      format: boolean
+      format_custom_false: ''
+      format_custom_true: ''
+    third_party_settings: {  }
+    weight: 4
+    region: content
+  field_two_column:
+    type: entity_reference_revisions_entity_view
+    label: hidden
+    settings:
+      view_mode: default
+      link: ''
+    third_party_settings: {  }
+    weight: 2
+    region: content
+hidden:
+  field_center_content: true
+  field_display_grey_background: true

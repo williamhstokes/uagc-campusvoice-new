@@ -1,0 +1,18 @@
+uuid: fb007806-af4f-4565-b772-92e77001681d
+langcode: zh-hant
+status: true
+dependencies:
+  config:
+    - paragraphs.paragraphs_type.sidebar_background
+  module:
+    - content_translation
+third_party_settings:
+  content_translation:
+    enabled: true
+    bundle_settings:
+      untranslatable_fields_hide: '1'
+id: paragraph.sidebar_background
+target_entity_type_id: paragraph
+target_bundle: sidebar_background
+default_langcode: site_default
+language_alterable: true

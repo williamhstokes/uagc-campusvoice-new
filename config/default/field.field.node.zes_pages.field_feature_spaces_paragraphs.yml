@@ -1,0 +1,335 @@
+uuid: bcf35397-1ec0-42b5-8a8b-37932e9e5f15
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_feature_spaces_paragraphs
+    - node.type.zes_pages
+    - paragraphs.paragraphs_type.feature_space_basic
+    - paragraphs.paragraphs_type.feature_space_with_image
+    - paragraphs.paragraphs_type.hero_no_image
+    - paragraphs.paragraphs_type.paid_hero_space
+    - paragraphs.paragraphs_type.sticky_form_header
+    - paragraphs.paragraphs_type.zes_medium_form_header
+  module:
+    - entity_reference_revisions
+id: node.zes_pages.field_feature_spaces_paragraphs
+field_name: field_feature_spaces_paragraphs
+entity_type: node
+bundle: zes_pages
+label: 'Feature Spaces'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:paragraph'
+  handler_settings:
+    target_bundles:
+      feature_space_with_image: feature_space_with_image
+      feature_space_basic: feature_space_basic
+      paid_hero_space: paid_hero_space
+      sticky_form_header: sticky_form_header
+      hero_no_image: hero_no_image
+      zes_medium_form_header: zes_medium_form_header
+    negate: 0
+    target_bundles_drag_drop:
+      accordion:
+        weight: 62
+        enabled: false
+      accordion_faq:
+        weight: 101
+        enabled: false
+      accordion_item:
+        weight: 102
+        enabled: false
+      accreditation_logos:
+        weight: 63
+        enabled: false
+      advisor_form_cta:
+        weight: 64
+        enabled: false
+      advisor_form_cta_two_step:
+        weight: 91
+        enabled: false
+      benefits_grid:
+        weight: 65
+        enabled: false
+      blog_listing:
+        weight: 66
+        enabled: false
+      blog_tools:
+        weight: 67
+        enabled: false
+      completion_journey_:
+        weight: 109
+        enabled: false
+      cta_with_side_content:
+        weight: 68
+        enabled: false
+      degree_comparison:
+        weight: 97
+        enabled: false
+      degree_finder:
+        weight: 98
+        enabled: false
+      degree_list_sidebar:
+        weight: 114
+        enabled: false
+      degrees_by_interest:
+        weight: 69
+        enabled: false
+      disclaimer_footnote_single:
+        weight: 100
+        enabled: false
+      disclaimer_footnotes:
+        weight: 99
+        enabled: false
+      events_two_column_cards:
+        weight: 70
+        enabled: false
+      faculty_biography:
+        weight: 71
+        enabled: false
+      faculty_grid:
+        weight: 72
+        enabled: false
+      faculty_members_layout:
+        weight: 120
+        enabled: false
+      faculty_profile_background:
+        weight: 73
+        enabled: false
+      feature_space_basic:
+        weight: 74
+        enabled: true
+      feature_space_with_image:
+        weight: 61
+        enabled: true
+      featured_posts:
+        weight: 75
+        enabled: false
+      find_your_path:
+        weight: 125
+        enabled: false
+      floating_image_text:
+        weight: 76
+        enabled: false
+      grid_item:
+        weight: 77
+        enabled: false
+      header_content_with_ctas:
+        weight: 78
+        enabled: false
+      header_cta:
+        weight: 79
+        enabled: false
+      header_quote_block:
+        weight: 80
+        enabled: false
+      header_text_block:
+        weight: 81
+        enabled: false
+      heading_cta_callout:
+        weight: 82
+        enabled: false
+      hero_no_image:
+        weight: 115
+        enabled: true
+      icon_block:
+        weight: 116
+        enabled: false
+      icon_grid:
+        weight: 83
+        enabled: false
+      icon_grid_item:
+        weight: 118
+        enabled: false
+      icon_text_block:
+        weight: 119
+        enabled: false
+      image_card:
+        weight: 120
+        enabled: false
+      image_card_layout:
+        weight: 121
+        enabled: false
+      image_link_blocks:
+        weight: 84
+        enabled: false
+      image_link_list:
+        weight: 123
+        enabled: false
+      image_list:
+        weight: 124
+        enabled: false
+      interest_card:
+        weight: 125
+        enabled: false
+      journey_steps:
+        weight: 144
+        enabled: false
+      links:
+        weight: 85
+        enabled: false
+      list_items:
+        weight: 86
+        enabled: false
+      media_bar:
+        weight: 87
+        enabled: false
+      navy_blue_heading:
+        weight: 88
+        enabled: false
+      offset_header_content_block:
+        weight: 89
+        enabled: false
+      paid_2_step:
+        weight: 90
+        enabled: false
+      paid_card:
+        weight: 91
+        enabled: false
+      paid_cards:
+        weight: 92
+        enabled: false
+      paid_headline_text:
+        weight: 93
+        enabled: false
+      paid_hero_space:
+        weight: 94
+        enabled: true
+      paid_text_banner:
+        weight: 95
+        enabled: false
+      paid_two_column:
+        weight: 96
+        enabled: false
+      partner_display:
+        weight: 138
+        enabled: false
+      path_section:
+        weight: 158
+        enabled: false
+      profile_background:
+        weight: 97
+        enabled: false
+      quote_slider:
+        weight: 140
+        enabled: false
+      reasons:
+        weight: 98
+        enabled: false
+      reasons_to_choose_uagc:
+        weight: 99
+        enabled: false
+      red_heading:
+        weight: 100
+        enabled: false
+      related_articles:
+        weight: 164
+        enabled: false
+      sidebar_background:
+        weight: 101
+        enabled: false
+      skinny_link:
+        weight: 145
+        enabled: false
+      skinny_links:
+        weight: 146
+        enabled: false
+      stats_banner:
+        weight: 102
+        enabled: false
+      stats_data:
+        weight: 103
+        enabled: false
+      sticky_form_header:
+        weight: 104
+        enabled: true
+      success_stories_grid:
+        weight: 105
+        enabled: false
+      success_stories_profile_header:
+        weight: 106
+        enabled: false
+      success_stories_profile_header_d:
+        weight: 107
+        enabled: false
+      success_stories_sidebar_quote:
+        weight: 108
+        enabled: false
+      success_stories_video_section:
+        weight: 109
+        enabled: false
+      success_story_profile_video:
+        weight: 110
+        enabled: false
+      testimonial_column:
+        weight: 111
+        enabled: false
+      testimonial_columns:
+        weight: 112
+        enabled: false
+      testimonial_with_picture:
+        weight: 113
+        enabled: false
+      text_block:
+        weight: 159
+        enabled: false
+      three_column_text_block:
+        weight: 160
+        enabled: false
+      tools_card:
+        weight: 114
+        enabled: false
+      tuition_and_fees:
+        weight: 183
+        enabled: false
+      tuition_and_fees_table:
+        weight: 184
+        enabled: false
+      tuition_and_fees_table_row:
+        weight: 185
+        enabled: false
+      tuition_calculator:
+        weight: 162
+        enabled: false
+      two_column_image_cta:
+        weight: 115
+        enabled: false
+      vertical_path:
+        weight: 164
+        enabled: false
+      wysiwyg_paragraph:
+        weight: 116
+        enabled: false
+      wysiwyg_zes:
+        weight: 117
+        enabled: false
+      zes_basic_content:
+        weight: 167
+        enabled: false
+      zes_funnel_square:
+        weight: 168
+        enabled: false
+      zes_funnel_squares:
+        weight: 169
+        enabled: false
+      zes_medium_form_header:
+        weight: 170
+        enabled: true
+      zes_partner_divider:
+        weight: 118
+        enabled: false
+      zes_tabbed_degree_listing:
+        weight: 172
+        enabled: false
+      zes_two_column_tab:
+        weight: 119
+        enabled: false
+      zes_two_column_tabs:
+        weight: 120
+        enabled: false
+field_type: entity_reference_revisions

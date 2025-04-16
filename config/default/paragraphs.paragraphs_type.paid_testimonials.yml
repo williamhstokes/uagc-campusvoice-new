@@ -1,0 +1,10 @@
+uuid: 85f0784a-acbe-4e42-96e8-ce1f28865124
+langcode: en
+status: true
+dependencies: {  }
+id: paid_testimonials
+label: 'Paid Testimonials'
+icon_uuid: null
+icon_default: null
+description: ''
+behavior_plugins: {  }

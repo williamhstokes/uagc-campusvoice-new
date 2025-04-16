@@ -1,0 +1,13 @@
+uuid: 6d2fbc33-0ff7-448c-90cf-ac1bef18478d
+langcode: en
+status: true
+dependencies:
+  config:
+    - node.type.blog_landing_page
+id: node.blog_landing_page
+targetEntityType: node
+bundle: blog_landing_page
+action: display_page
+no_bypass: false
+bypass_message: false
+configuration: {  }

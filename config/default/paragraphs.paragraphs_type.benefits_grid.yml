@@ -1,0 +1,10 @@
+uuid: 9452e42d-f8ab-4ad4-afd8-a24d9c920f4c
+langcode: en
+status: true
+dependencies: {  }
+id: benefits_grid
+label: 'ZES Benefits Grid'
+icon_uuid: null
+icon_default: null
+description: ''
+behavior_plugins: {  }

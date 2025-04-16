@@ -1,0 +1,111 @@
+uuid: 4d5a5bc5-48a5-49ef-9534-ca421697c4a3
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_navy_red_heading
+    - paragraphs.paragraphs_type.events_two_column_cards
+    - paragraphs.paragraphs_type.navy_blue_heading
+    - paragraphs.paragraphs_type.red_heading
+  module:
+    - entity_reference_revisions
+id: paragraph.events_two_column_cards.field_navy_red_heading
+field_name: field_navy_red_heading
+entity_type: paragraph
+bundle: events_two_column_cards
+label: 'Navy/Red Heading'
+description: ''
+required: true
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:paragraph'
+  handler_settings:
+    target_bundles:
+      red_heading: red_heading
+      navy_blue_heading: navy_blue_heading
+    negate: 0
+    target_bundles_drag_drop:
+      blog_listing:
+        weight: -54
+        enabled: false
+      blog_tools:
+        weight: -53
+        enabled: false
+      events_two_column_cards:
+        weight: -55
+        enabled: false
+      faculty_profile_background:
+        weight: -52
+        enabled: false
+      featured_posts:
+        weight: -51
+        enabled: false
+      floating_image_text:
+        weight: -50
+        enabled: false
+      links:
+        weight: -49
+        enabled: false
+      list_items:
+        weight: -48
+        enabled: false
+      navy_blue_heading:
+        weight: -46
+        enabled: true
+      paid_card:
+        weight: -45
+        enabled: false
+      paid_cards:
+        weight: -44
+        enabled: false
+      paid_headline_text:
+        weight: -43
+        enabled: false
+      paid_text_banner:
+        weight: -42
+        enabled: false
+      paid_two_column:
+        weight: -41
+        enabled: false
+      reasons:
+        weight: -40
+        enabled: false
+      reasons_to_choose_uagc:
+        weight: -39
+        enabled: false
+      red_heading:
+        weight: -47
+        enabled: true
+      sidebar_background:
+        weight: -38
+        enabled: false
+      success_stories_grid:
+        weight: -37
+        enabled: false
+      success_stories_profile_header:
+        weight: -36
+        enabled: false
+      success_stories_profile_header_d:
+        weight: -35
+        enabled: false
+      success_stories_sidebar_quote:
+        weight: -34
+        enabled: false
+      success_stories_video_section:
+        weight: -33
+        enabled: false
+      success_story_profile_video:
+        weight: -32
+        enabled: false
+      tools_card:
+        weight: -31
+        enabled: false
+      wysiwyg_paragraph:
+        weight: -30
+        enabled: false
+      zes_partner_divider:
+        weight: -29
+        enabled: false
+field_type: entity_reference_revisions

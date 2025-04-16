@@ -1,0 +1,33 @@
+uuid: 729542ed-1715-43c8-9657-c3d4d5fdfcad
+langcode: en
+status: true
+dependencies:
+  config:
+    - core.entity_view_mode.media.media_library
+    - field.field.media.svg_only_icons.field_media_file_1
+    - image.style.medium
+    - media.type.svg_only_icons
+  module:
+    - image
+id: media.svg_only_icons.media_library
+targetEntityType: media
+bundle: svg_only_icons
+mode: media_library
+content:
+  thumbnail:
+    type: image
+    label: hidden
+    settings:
+      image_link: ''
+      image_style: medium
+      image_loading:
+        attribute: lazy
+    third_party_settings: {  }
+    weight: 0
+    region: content
+hidden:
+  created: true
+  field_media_file_1: true
+  langcode: true
+  name: true
+  uid: true

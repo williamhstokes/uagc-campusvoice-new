@@ -1,0 +1,70 @@
+uuid: ab179e52-8188-46ec-9fa3-4abe12e360ca
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_two_column
+    - paragraphs.paragraphs_type.paid_text_banner
+    - paragraphs.paragraphs_type.paid_two_column
+  module:
+    - entity_reference_revisions
+id: paragraph.paid_text_banner.field_two_column
+field_name: field_two_column
+entity_type: paragraph
+bundle: paid_text_banner
+label: 'Two Column'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:paragraph'
+  handler_settings:
+    target_bundles:
+      paid_two_column: paid_two_column
+    negate: 0
+    target_bundles_drag_drop:
+      featured_posts:
+        weight: 16
+        enabled: false
+      floating_image_text:
+        weight: 17
+        enabled: false
+      navy_blue_heading:
+        weight: 18
+        enabled: false
+      paid_card:
+        weight: 19
+        enabled: false
+      paid_cards:
+        weight: 20
+        enabled: false
+      paid_text_banner:
+        weight: 15
+        enabled: false
+      paid_two_column:
+        weight: 21
+        enabled: true
+      red_heading:
+        weight: 22
+        enabled: false
+      success_stories_profile_header:
+        weight: 23
+        enabled: false
+      success_stories_profile_header_d:
+        weight: 24
+        enabled: false
+      success_stories_sidebar_quote:
+        weight: 25
+        enabled: false
+      success_stories_video_section:
+        weight: 26
+        enabled: false
+      success_story_profile_video:
+        weight: 27
+        enabled: false
+      wysiwyg_paragraph:
+        weight: 28
+        enabled: false
+field_type: entity_reference_revisions

@@ -1,0 +1,23 @@
+uuid: 375e5327-537e-438e-b671-002a247ea50d
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_non_faculty_member
+    - node.type.faculty_profile_page
+id: node.faculty_profile_page.field_non_faculty_member
+field_name: field_non_faculty_member
+entity_type: node
+bundle: faculty_profile_page
+label: 'Non Faculty Member'
+description: ''
+required: false
+translatable: false
+default_value:
+  -
+    value: 0
+default_value_callback: ''
+settings:
+  on_label: 'On'
+  off_label: 'Off'
+field_type: boolean

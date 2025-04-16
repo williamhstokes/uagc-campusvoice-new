@@ -1,0 +1,21 @@
+uuid: 582ead76-ee3c-47e2-9bdd-4fe2851b5e8c
+langcode: en
+status: true
+dependencies:
+  module:
+    - block_content
+id: block_content.field_block_bottom_text
+field_name: field_block_bottom_text
+entity_type: block_content
+type: string
+settings:
+  max_length: 255
+  case_sensitive: false
+  is_ascii: false
+module: core
+locked: false
+cardinality: 1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

@@ -1,0 +1,14 @@
+uuid: 18e7fb61-cda9-4dda-b0bb-dd1f85647bd7
+langcode: en
+status: true
+dependencies:
+  module:
+    - uagc_migrate_prnewswire
+id: cron.uagc_migrate_prnewswire
+crontab: '0 * * * *'
+plugin: cron
+type: uagc_migrate_prnewswire
+configuration: {  }
+provider: uagc_migrate_prnewswire
+single: false
+weight: 0

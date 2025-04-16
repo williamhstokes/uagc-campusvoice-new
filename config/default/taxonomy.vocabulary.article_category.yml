@@ -1,0 +1,9 @@
+uuid: 6145e3f3-e2e3-49d9-ad65-c7cf36ca1b33
+langcode: en
+status: true
+dependencies: {  }
+name: 'Article Category'
+vid: article_category
+description: null
+weight: 0
+new_revision: false

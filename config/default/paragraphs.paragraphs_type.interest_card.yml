@@ -1,0 +1,10 @@
+uuid: b786e040-c0e1-4333-a53f-16e20dd6201e
+langcode: en
+status: true
+dependencies: {  }
+id: interest_card
+label: 'Interest Card'
+icon_uuid: null
+icon_default: null
+description: ''
+behavior_plugins: {  }

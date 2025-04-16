@@ -1,0 +1,10 @@
+uuid: e1331508-1a39-469c-a853-85c3793c6a44
+langcode: en
+status: true
+dependencies: {  }
+id: icon_block
+label: 'Icon Block'
+icon_uuid: null
+icon_default: null
+description: ''
+behavior_plugins: {  }

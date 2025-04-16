@@ -1,0 +1,19 @@
+uuid: 857461fa-8cc4-4eb9-b124-bfcf16c17407
+langcode: en
+status: true
+dependencies:
+  module:
+    - paragraphs
+    - text
+id: paragraph.field_learn_more_text
+field_name: field_learn_more_text
+entity_type: paragraph
+type: text_long
+settings: {  }
+module: text
+locked: false
+cardinality: 1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

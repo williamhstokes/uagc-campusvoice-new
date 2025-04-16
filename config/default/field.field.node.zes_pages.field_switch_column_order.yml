@@ -1,0 +1,23 @@
+uuid: 8d7eb49e-5466-4a30-aeff-7ffc8b4c07ec
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_switch_column_order
+    - node.type.zes_pages
+id: node.zes_pages.field_switch_column_order
+field_name: field_switch_column_order
+entity_type: node
+bundle: zes_pages
+label: 'Switch Column Order'
+description: ''
+required: false
+translatable: false
+default_value:
+  -
+    value: 0
+default_value_callback: ''
+settings:
+  on_label: 'On'
+  off_label: 'Off'
+field_type: boolean

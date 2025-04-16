@@ -1,0 +1,21 @@
+uuid: b1d0dbee-9b86-43aa-8adb-e82713ce994b
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_content
+    - paragraphs.paragraphs_type.zes_partner_divider
+  module:
+    - text
+id: paragraph.zes_partner_divider.field_content
+field_name: field_content
+entity_type: paragraph
+bundle: zes_partner_divider
+label: 'Center Text Block Content'
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: text_long

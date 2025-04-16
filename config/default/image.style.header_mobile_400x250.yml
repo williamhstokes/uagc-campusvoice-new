@@ -1,0 +1,17 @@
+uuid: 407bab01-4cac-4e43-8319-4c6383de7ab9
+langcode: en
+status: true
+dependencies:
+  module:
+    - focal_point
+name: header_mobile_400x250
+label: header_mobile_400x250
+effects:
+  93667f8b-d365-4fb9-a694-867ed497838a:
+    uuid: 93667f8b-d365-4fb9-a694-867ed497838a
+    id: focal_point_scale_and_crop
+    weight: 1
+    data:
+      width: 400
+      height: 250
+      crop_type: focal_point

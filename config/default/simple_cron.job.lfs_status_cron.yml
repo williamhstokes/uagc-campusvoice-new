@@ -1,0 +1,14 @@
+uuid: 719c1d52-46dd-4bc7-8170-39a1dc739432
+langcode: en
+status: true
+dependencies:
+  module:
+    - uagc_module
+id: lfs_status_cron
+crontab: '*/30 * * * *'
+plugin: lfs_status_cron
+type: default
+configuration: {  }
+provider: uagc_module
+single: false
+weight: 0

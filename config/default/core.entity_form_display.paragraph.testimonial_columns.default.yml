@@ -1,0 +1,44 @@
+uuid: c63a696f-8cf7-4d72-bd32-55cef58fb311
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.testimonial_columns.field_headline
+    - field.field.paragraph.testimonial_columns.field_testimonials
+    - paragraphs.paragraphs_type.testimonial_columns
+  module:
+    - paragraphs
+id: paragraph.testimonial_columns.default
+targetEntityType: paragraph
+bundle: testimonial_columns
+mode: default
+content:
+  field_headline:
+    type: string_textfield
+    weight: 0
+    region: content
+    settings:
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+  field_testimonials:
+    type: entity_reference_paragraphs
+    weight: 1
+    region: content
+    settings:
+      title: Paragraph
+      title_plural: Paragraphs
+      edit_mode: open
+      add_mode: dropdown
+      form_display_mode: default
+      default_paragraph_type: ''
+    third_party_settings: {  }
+  status:
+    type: boolean_checkbox
+    weight: 2
+    region: content
+    settings:
+      display_label: true
+    third_party_settings: {  }
+hidden:
+  created: true

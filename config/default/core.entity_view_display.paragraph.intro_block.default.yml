@@ -1,0 +1,57 @@
+uuid: efac4ac2-1272-453f-aa62-ad6ed31c195f
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.intro_block.field_content
+    - field.field.paragraph.intro_block.field_link
+    - field.field.paragraph.intro_block.field_link_2
+    - field.field.paragraph.intro_block.field_text
+    - paragraphs.paragraphs_type.intro_block
+  module:
+    - link
+    - text
+id: paragraph.intro_block.default
+targetEntityType: paragraph
+bundle: intro_block
+mode: default
+content:
+  field_content:
+    type: text_default
+    label: visually_hidden
+    settings: {  }
+    third_party_settings: {  }
+    weight: 1
+    region: content
+  field_link:
+    type: link
+    label: visually_hidden
+    settings:
+      trim_length: 80
+      url_only: false
+      url_plain: false
+      rel: ''
+      target: ''
+    third_party_settings: {  }
+    weight: 2
+    region: content
+  field_link_2:
+    type: link
+    label: visually_hidden
+    settings:
+      trim_length: 80
+      url_only: false
+      url_plain: false
+      rel: ''
+      target: ''
+    third_party_settings: {  }
+    weight: 3
+    region: content
+  field_text:
+    type: basic_string
+    label: visually_hidden
+    settings: {  }
+    third_party_settings: {  }
+    weight: 0
+    region: content
+hidden: {  }

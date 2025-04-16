@@ -1,0 +1,39 @@
+uuid: 4226bcdf-31b2-4606-bef9-7750266b9d30
+langcode: en
+status: true
+dependencies:
+  config:
+    - webform.webform.accessibility_feedback
+  module:
+    - node
+    - system
+    - webform
+  theme:
+    - uagc
+id: accessibility_feedback
+theme: uagc
+region: content
+weight: -11
+provider: null
+plugin: webform_block
+settings:
+  id: webform_block
+  label: 'Accessibility Feedback'
+  label_display: visible
+  provider: webform
+  webform_id: accessibility_feedback
+  default_data: ''
+  redirect: false
+  lazy: false
+visibility:
+  request_path:
+    id: request_path
+    negate: false
+    pages: /accessibility-statement
+  'entity_bundle:node':
+    id: 'entity_bundle:node'
+    negate: false
+    context_mapping:
+      node: '@node.node_route_context:node'
+    bundles:
+      page: page

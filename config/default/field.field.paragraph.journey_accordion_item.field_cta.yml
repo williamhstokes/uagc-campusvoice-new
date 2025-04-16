@@ -1,0 +1,23 @@
+uuid: 30beefda-0240-4642-afe9-28bb9a59640e
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_cta
+    - paragraphs.paragraphs_type.journey_accordion_item
+  module:
+    - link
+id: paragraph.journey_accordion_item.field_cta
+field_name: field_cta
+entity_type: paragraph
+bundle: journey_accordion_item
+label: 'CTA Link'
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  title: 1
+  link_type: 17
+field_type: link

@@ -1,0 +1,21 @@
+uuid: 524306b5-920f-4bcd-8870-dac0fbbb1ec8
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_background_position
+    - paragraphs.paragraphs_type.zes_medium_form_header
+  module:
+    - options
+id: paragraph.zes_medium_form_header.field_background_position
+field_name: field_background_position
+entity_type: paragraph
+bundle: zes_medium_form_header
+label: 'Background Position'
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: list_string

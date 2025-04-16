@@ -1,0 +1,43 @@
+uuid: 2f40e943-a7af-42e7-8ec3-bb3623089631
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.grid_item.field_header_content
+    - field.field.paragraph.grid_item.field_headline
+    - field.field.paragraph.grid_item.field_img
+    - paragraphs.paragraphs_type.grid_item
+  module:
+    - image
+id: paragraph.grid_item.default
+targetEntityType: paragraph
+bundle: grid_item
+mode: default
+content:
+  field_header_content:
+    type: basic_string
+    label: hidden
+    settings: {  }
+    third_party_settings: {  }
+    weight: 1
+    region: content
+  field_headline:
+    type: string
+    label: hidden
+    settings:
+      link_to_entity: false
+    third_party_settings: {  }
+    weight: 0
+    region: content
+  field_img:
+    type: image
+    label: hidden
+    settings:
+      image_link: ''
+      image_style: ''
+      image_loading:
+        attribute: lazy
+    third_party_settings: {  }
+    weight: 2
+    region: content
+hidden: {  }

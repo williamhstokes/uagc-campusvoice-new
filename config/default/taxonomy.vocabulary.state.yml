@@ -1,0 +1,9 @@
+uuid: 5e519848-a866-45f5-af2e-54dc21663166
+langcode: en
+status: true
+dependencies: {  }
+name: State
+vid: state
+description: null
+weight: 0
+new_revision: false

@@ -1,0 +1,18 @@
+uuid: 12eac44b-ebca-4c1f-a182-20c0b5d3ee08
+langcode: en
+status: true
+dependencies:
+  module:
+    - paragraphs
+id: paragraph.field_use_youtube_embed_instead
+field_name: field_use_youtube_embed_instead
+entity_type: paragraph
+type: boolean
+settings: {  }
+module: core
+locked: false
+cardinality: 1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

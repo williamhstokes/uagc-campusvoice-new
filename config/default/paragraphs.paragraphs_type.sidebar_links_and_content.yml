@@ -1,0 +1,10 @@
+uuid: 3bb56a14-2b61-498f-a769-3b685c840149
+langcode: en
+status: true
+dependencies: {  }
+id: sidebar_links_and_content
+label: 'Sidebar Links and Content'
+icon_uuid: null
+icon_default: null
+description: ''
+behavior_plugins: {  }

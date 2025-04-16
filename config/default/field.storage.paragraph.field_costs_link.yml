@@ -1,0 +1,19 @@
+uuid: 2a2d32f1-d937-41e3-bc2d-9e2a0611fecf
+langcode: en
+status: true
+dependencies:
+  module:
+    - link
+    - paragraphs
+id: paragraph.field_costs_link
+field_name: field_costs_link
+entity_type: paragraph
+type: link
+settings: {  }
+module: link
+locked: false
+cardinality: 1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

@@ -1,0 +1,33 @@
+uuid: 6e711a3c-9101-4114-b05a-6a9478847b81
+langcode: en
+status: true
+dependencies:
+  module:
+    - options
+    - paragraphs
+id: paragraph.field_paid_card_icon
+field_name: field_paid_card_icon
+entity_type: paragraph
+type: list_string
+settings:
+  allowed_values:
+    -
+      value: right-arrow
+      label: 'Right Arrow'
+    -
+      value: credit-icon
+      label: Credit
+    -
+      value: happy-student
+      label: 'Happy Student'
+    -
+      value: funding
+      label: Funding
+  allowed_values_function: ''
+module: options
+locked: false
+cardinality: 1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

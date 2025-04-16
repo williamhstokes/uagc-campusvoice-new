@@ -1,0 +1,29 @@
+uuid: 81781ba9-ee0e-46da-a1ad-5c609f29226d
+langcode: en
+status: true
+dependencies:
+  config:
+    - block_content.type.no_results
+    - field.field.block_content.no_results.field_placeholder_field
+id: block_content.no_results.default
+targetEntityType: block_content
+bundle: no_results
+mode: default
+content:
+  field_placeholder_field:
+    type: string_textfield
+    weight: 26
+    region: content
+    settings:
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+  info:
+    type: string_textfield
+    weight: -5
+    region: content
+    settings:
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+hidden: {  }

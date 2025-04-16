@@ -1,0 +1,23 @@
+uuid: 3d1f7e31-2910-4702-9fe4-ee8cf2c12888
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_display_grey_background
+    - paragraphs.paragraphs_type.accreditation_logos
+id: paragraph.accreditation_logos.field_display_grey_background
+field_name: field_display_grey_background
+entity_type: paragraph
+bundle: accreditation_logos
+label: 'Display Grey Background'
+description: ''
+required: false
+translatable: true
+default_value:
+  -
+    value: 0
+default_value_callback: ''
+settings:
+  on_label: 'On'
+  off_label: 'Off'
+field_type: boolean

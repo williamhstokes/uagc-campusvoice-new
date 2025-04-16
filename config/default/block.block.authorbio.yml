@@ -1,0 +1,33 @@
+uuid: 6988c2fc-e60c-4bdd-b036-3651eab936e2
+langcode: en
+status: false
+dependencies:
+  content:
+    - 'block_content:basic:725978b7-3b3d-459f-9fe3-baee876ede0d'
+  module:
+    - block_content
+    - node
+  theme:
+    - uagc
+id: authorbio
+theme: uagc
+region: sidebar_right
+weight: -12
+provider: null
+plugin: 'block_content:725978b7-3b3d-459f-9fe3-baee876ede0d'
+settings:
+  id: 'block_content:725978b7-3b3d-459f-9fe3-baee876ede0d'
+  label: AuthorBio
+  label_display: '0'
+  provider: block_content
+  status: true
+  info: ''
+  view_mode: full
+visibility:
+  'entity_bundle:node':
+    id: 'entity_bundle:node'
+    negate: false
+    context_mapping:
+      node: '@node.node_route_context:node'
+    bundles:
+      article: article

@@ -1,0 +1,10 @@
+uuid: 8e9c081f-7222-49ef-b6ac-280b08ca1b25
+langcode: en
+status: true
+dependencies: {  }
+id: success_stories_sidebar_quote
+label: 'Success Stories Sidebar Quote'
+icon_uuid: null
+icon_default: null
+description: ''
+behavior_plugins: {  }

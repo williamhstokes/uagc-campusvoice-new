@@ -1,0 +1,29 @@
+uuid: ab62517d-f458-4eeb-a5af-f37c9c3a628a
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_course_disciplines
+    - node.type.course
+    - taxonomy.vocabulary.discipline
+id: node.course.field_course_disciplines
+field_name: field_course_disciplines
+entity_type: node
+bundle: course
+label: 'Course Disciplines'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:taxonomy_term'
+  handler_settings:
+    target_bundles:
+      discipline: discipline
+    sort:
+      field: name
+      direction: asc
+    auto_create: false
+    auto_create_bundle: article_category
+field_type: entity_reference

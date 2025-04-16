@@ -1,0 +1,10 @@
+uuid: 4ca91fd1-0c5e-4c07-8288-fdee623992c1
+langcode: en
+status: true
+dependencies: {  }
+id: commencement_live_feed
+label: 'Commencement Live Feed'
+icon_uuid: null
+icon_default: null
+description: ''
+behavior_plugins: {  }

@@ -1,0 +1,21 @@
+uuid: 8ed3fe23-229c-431b-9dc1-bc6a2ec2830e
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_information
+    - paragraphs.paragraphs_type.text_and_rfi_hero
+  module:
+    - text
+id: paragraph.text_and_rfi_hero.field_information
+field_name: field_information
+entity_type: paragraph
+bundle: text_and_rfi_hero
+label: Information
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: text_long

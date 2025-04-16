@@ -1,0 +1,12 @@
+uuid: cbe32667-d784-4b93-90bd-2f41881e88c5
+langcode: en
+status: true
+dependencies: {  }
+id: taxonomy_term__article_category
+label: 'Taxonomy term: Article Category'
+tags:
+  description: '[term:description]'
+  og_description: '[term:description]'
+  og_site_name: '[site:name]'
+  og_title: '[term:name]'
+  title: '[term:name] | [site:name]'

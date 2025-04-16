@@ -1,0 +1,10 @@
+uuid: 8aa2d820-3240-447f-849a-83a2fc585baa
+langcode: en
+status: true
+dependencies: {  }
+id: uagc_award_winning_curriculum_
+label: 'UAGC Award-Winning Curriculum'
+icon_uuid: null
+icon_default: null
+description: ''
+behavior_plugins: {  }

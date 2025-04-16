@@ -1,0 +1,20 @@
+uuid: f71492ac-7a30-41dc-ad22-7df77874776c
+langcode: en
+status: true
+dependencies:
+  config:
+    - node.type.degree
+id: node.degree.uid
+field_name: uid
+entity_type: node
+bundle: degree
+label: 'Authored by'
+description: 'The username of the content author.'
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: 'Drupal\node\Entity\Node::getDefaultEntityOwner'
+settings:
+  handler: default
+  handler_settings: {  }
+field_type: entity_reference

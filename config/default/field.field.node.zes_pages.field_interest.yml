@@ -1,0 +1,29 @@
+uuid: e83b93fb-9036-47c8-9adf-e6a0017a8624
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_interest
+    - node.type.zes_pages
+    - taxonomy.vocabulary.interest
+id: node.zes_pages.field_interest
+field_name: field_interest
+entity_type: node
+bundle: zes_pages
+label: Interests
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:taxonomy_term'
+  handler_settings:
+    target_bundles:
+      interest: interest
+    sort:
+      field: name
+      direction: asc
+    auto_create: false
+    auto_create_bundle: ''
+field_type: entity_reference

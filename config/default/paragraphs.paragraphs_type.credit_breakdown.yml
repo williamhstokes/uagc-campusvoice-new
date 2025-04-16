@@ -1,0 +1,10 @@
+uuid: b150e15c-0c09-4145-b21b-330cef856bc4
+langcode: en
+status: true
+dependencies: {  }
+id: credit_breakdown
+label: 'Credit Breakdown'
+icon_uuid: null
+icon_default: null
+description: ''
+behavior_plugins: {  }

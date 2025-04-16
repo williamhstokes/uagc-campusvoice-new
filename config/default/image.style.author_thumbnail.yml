@@ -1,0 +1,17 @@
+uuid: 9851a5b0-1866-47ed-a5af-d113d185ede1
+langcode: en
+status: true
+dependencies:
+  module:
+    - focal_point
+name: author_thumbnail
+label: 'Author Thumbnail'
+effects:
+  a7fcc8a9-8a68-449a-81ab-2b41f36b6c44:
+    uuid: a7fcc8a9-8a68-449a-81ab-2b41f36b6c44
+    id: focal_point_scale_and_crop
+    weight: 1
+    data:
+      width: 72
+      height: 72
+      crop_type: focal_point

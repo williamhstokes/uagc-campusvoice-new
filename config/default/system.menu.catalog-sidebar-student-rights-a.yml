@@ -1,0 +1,8 @@
+uuid: 8aae9644-d34f-41c1-8827-e24ec51b5046
+langcode: en
+status: true
+dependencies: {  }
+id: catalog-sidebar-student-rights-a
+label: 'Catalog Sidebar Student Rights and Responsibilities '
+description: ''
+locked: false

@@ -1,0 +1,128 @@
+uuid: 4624c931-b02f-4e3f-9478-821337d8f842
+langcode: en
+status: true
+dependencies:
+  config:
+    - filter.format.full_html
+    - node.type.article
+    - node.type.blog_landing_page
+    - node.type.catalog
+    - node.type.commencement_page
+    - node.type.course
+    - node.type.degree
+    - node.type.disclaimer_footnote
+    - node.type.event
+    - node.type.faculty_landing_page
+    - node.type.faculty_profile_page
+    - node.type.page
+    - node.type.paid_landing_page
+    - node.type.style_guide
+    - node.type.success_story_landing_page
+    - node.type.success_story_profile_page
+    - node.type.testimonial
+    - node.type.tools_page
+    - node.type.zes_overview
+    - node.type.zes_pages
+    - taxonomy.vocabulary.commencement_icons
+    - workflows.workflow.editorial
+  module:
+    - content_moderation
+    - file
+    - filter
+    - media
+    - metatag
+    - node
+    - quick_node_clone
+    - system
+    - taxonomy
+    - webform
+id: editor
+label: Editor
+weight: 3
+is_admin: null
+permissions:
+  - 'access content overview'
+  - 'access files overview'
+  - 'access media overview'
+  - 'access taxonomy overview'
+  - 'access webform overview'
+  - 'administer filters'
+  - 'administer meta tags'
+  - 'administer webform submission'
+  - 'clone commencement_page content'
+  - 'create article content'
+  - 'create blog_landing_page content'
+  - 'create catalog content'
+  - 'create commencement_page content'
+  - 'create course content'
+  - 'create degree content'
+  - 'create disclaimer_footnote content'
+  - 'create event content'
+  - 'create faculty_landing_page content'
+  - 'create faculty_profile_page content'
+  - 'create media'
+  - 'create page content'
+  - 'create paid_landing_page content'
+  - 'create style_guide content'
+  - 'create success_story_landing_page content'
+  - 'create success_story_profile_page content'
+  - 'create terms in commencement_icons'
+  - 'create testimonial content'
+  - 'create tools_page content'
+  - 'create zes_overview content'
+  - 'create zes_pages content'
+  - 'delete any commencement_page content'
+  - 'delete commencement_page revisions'
+  - 'delete media'
+  - 'delete own commencement_page content'
+  - 'delete own files'
+  - 'delete terms in commencement_icons'
+  - 'edit any article content'
+  - 'edit any blog_landing_page content'
+  - 'edit any catalog content'
+  - 'edit any commencement_page content'
+  - 'edit any course content'
+  - 'edit any degree content'
+  - 'edit any disclaimer_footnote content'
+  - 'edit any event content'
+  - 'edit any faculty_landing_page content'
+  - 'edit any faculty_profile_page content'
+  - 'edit any page content'
+  - 'edit any paid_landing_page content'
+  - 'edit any style_guide content'
+  - 'edit any success_story_landing_page content'
+  - 'edit any success_story_profile_page content'
+  - 'edit any testimonial content'
+  - 'edit any tools_page content'
+  - 'edit any zes_overview content'
+  - 'edit any zes_pages content'
+  - 'edit own commencement_page content'
+  - 'edit terms in commencement_icons'
+  - 'revert commencement_page revisions'
+  - 'update any media'
+  - 'update media'
+  - 'use editorial transition archived_draft'
+  - 'use editorial transition create_new_draft'
+  - 'use text format full_html'
+  - 'view any unpublished content'
+  - 'view article revisions'
+  - 'view blog_landing_page revisions'
+  - 'view catalog revisions'
+  - 'view commencement_page revisions'
+  - 'view course revisions'
+  - 'view degree revisions'
+  - 'view disclaimer_footnote revisions'
+  - 'view event revisions'
+  - 'view faculty_landing_page revisions'
+  - 'view faculty_profile_page revisions'
+  - 'view latest version'
+  - 'view page revisions'
+  - 'view paid_landing_page revisions'
+  - 'view style_guide revisions'
+  - 'view success_story_landing_page revisions'
+  - 'view success_story_profile_page revisions'
+  - 'view testimonial revisions'
+  - 'view the administration theme'
+  - 'view tools_page revisions'
+  - 'view zes_overview revisions'
+  - 'view zes_pages revisions'

@@ -1,0 +1,21 @@
+uuid: 416e9ee1-3e90-4e6e-bc4b-052f6ba0962c
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_text_content
+    - paragraphs.paragraphs_type.stats_data
+  module:
+    - text
+id: paragraph.stats_data.field_text_content
+field_name: field_text_content
+entity_type: paragraph
+bundle: stats_data
+label: 'Text Content'
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: text

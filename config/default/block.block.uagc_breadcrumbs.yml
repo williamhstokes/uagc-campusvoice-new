@@ -1,0 +1,44 @@
+uuid: 645019eb-2ec9-442e-8bfc-86bc9c1daf3e
+langcode: en
+status: true
+dependencies:
+  module:
+    - node
+    - system
+  theme:
+    - uagc
+_core:
+  default_config_hash: oXUb3JZR2WW5VOdw4HrhRicCsq51mCgLfRyvheG68ck
+id: uagc_breadcrumbs
+theme: uagc
+region: breadcrumb
+weight: -16
+provider: null
+plugin: system_breadcrumb_block
+settings:
+  id: system_breadcrumb_block
+  label: Breadcrumbs
+  label_display: '0'
+  provider: system
+visibility:
+  request_path:
+    id: request_path
+    negate: true
+    pages: "/search/catalogs\r\n/search/node\r\n"
+  'entity_bundle:node':
+    id: 'entity_bundle:node'
+    negate: false
+    context_mapping:
+      node: '@node.node_route_context:node'
+    bundles:
+      article: article
+      blog_landing_page: blog_landing_page
+      course: course
+      degree: degree
+      event: event
+      faculty_landing_page: faculty_landing_page
+      faculty_profile_page: faculty_profile_page
+      page: page
+      style_guide: style_guide
+      success_story_landing_page: success_story_landing_page
+      success_story_profile_page: success_story_profile_page

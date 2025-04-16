@@ -1,0 +1,23 @@
+uuid: 9ec10be3-5df7-44a5-bb6c-e70d1e21a9b7
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_in_page_anchor
+    - paragraphs.paragraphs_type.header_cta
+id: paragraph.header_cta.field_in_page_anchor
+field_name: field_in_page_anchor
+entity_type: paragraph
+bundle: header_cta
+label: 'In-Page Anchor'
+description: ''
+required: false
+translatable: true
+default_value:
+  -
+    value: 0
+default_value_callback: ''
+settings:
+  on_label: 'On'
+  off_label: 'Off'
+field_type: boolean

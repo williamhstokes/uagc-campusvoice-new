@@ -1,0 +1,18 @@
+uuid: 99ad240f-d160-4d7f-9642-f41053855a99
+langcode: zh-hant
+status: true
+dependencies:
+  config:
+    - paragraphs.paragraphs_type.paid_three_degree_cards
+  module:
+    - content_translation
+third_party_settings:
+  content_translation:
+    enabled: true
+    bundle_settings:
+      untranslatable_fields_hide: '1'
+id: paragraph.paid_three_degree_cards
+target_entity_type_id: paragraph
+target_bundle: paid_three_degree_cards
+default_langcode: site_default
+language_alterable: true

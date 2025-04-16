@@ -1,0 +1,13 @@
+uuid: d826231c-4252-4427-9c3a-da2f1e12a2ed
+langcode: en
+status: true
+dependencies:
+  config:
+    - node.type.degree
+id: node.degree
+targetEntityType: node
+bundle: degree
+action: display_page
+no_bypass: false
+bypass_message: false
+configuration: {  }

@@ -1,0 +1,18 @@
+uuid: ab124f95-1984-42ea-bc38-645b7ef5c4ae
+langcode: en
+status: true
+dependencies:
+  config:
+    - block_content.type.mobile_sticky_footer_rfi
+id: block_content.mobile_sticky_footer_rfi.info
+field_name: info
+entity_type: block_content
+bundle: mobile_sticky_footer_rfi
+label: 'Block description'
+description: 'A brief description of your block.'
+required: true
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

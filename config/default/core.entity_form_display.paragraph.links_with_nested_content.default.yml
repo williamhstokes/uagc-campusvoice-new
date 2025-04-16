@@ -1,0 +1,28 @@
+uuid: 65b80c86-cb5e-448e-873a-5cb6d4ed08b8
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.links_with_nested_content.field_links
+    - paragraphs.paragraphs_type.links_with_nested_content
+  module:
+    - link
+id: paragraph.links_with_nested_content.default
+targetEntityType: paragraph
+bundle: links_with_nested_content
+mode: default
+content:
+  field_links:
+    type: link_default
+    weight: 2
+    region: content
+    settings:
+      placeholder_url: ''
+      placeholder_title: ''
+    third_party_settings: {  }
+hidden:
+  created: true
+  field_bg_class: true
+  field_jumplink_label: true
+  field_remove_padding: true
+  status: true

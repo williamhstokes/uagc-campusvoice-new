@@ -1,0 +1,21 @@
+uuid: 4b2a80dd-7c56-4c60-b10e-5ef70fe69e38
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_alternative_styles
+    - paragraphs.paragraphs_type.zes_two_column_tabs
+id: paragraph.zes_two_column_tabs.field_alternative_styles
+field_name: field_alternative_styles
+entity_type: paragraph
+bundle: zes_two_column_tabs
+label: 'Alternative styles'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  on_label: 'On'
+  off_label: 'Off'
+field_type: boolean

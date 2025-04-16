@@ -1,0 +1,15 @@
+uuid: df44383f-6d79-4248-8688-f385dfe888b6
+langcode: en
+status: true
+dependencies: {  }
+id: title_and_featured_text_with_cta
+label: 'Title and Featured Text with CTA'
+description: 'A title and a featured text with CTA button side by side.'
+thumb: {  }
+code: '<div class="flex-banner"><div class="flex-item-a"><p class="mp-header">Description text</p></div><div class="flex-item-b"><p class="mp-amount">$20.000</p></div><div class="flex-item-c custom-button"><a href="">Apply Now</a></div></div>'
+formats:
+  full_html: full_html
+  basic_html: 0
+  webform_default: 0
+weight: 0
+thumb_alternative: /themes/uagc/src/images/ckeditor/template2.gif

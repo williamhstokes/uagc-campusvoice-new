@@ -1,0 +1,84 @@
+uuid: 3eba18fb-d68a-40af-8d36-0db265961c5b
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.paid_headline_text.field_centered_heading
+    - field.field.paragraph.paid_headline_text.field_content
+    - field.field.paragraph.paid_headline_text.field_cta
+    - field.field.paragraph.paid_headline_text.field_display_grey_background
+    - field.field.paragraph.paid_headline_text.field_link
+    - field.field.paragraph.paid_headline_text.field_navy_red_heading
+    - field.field.paragraph.paid_headline_text.field_rfi_in_modal
+    - field.field.paragraph.paid_headline_text.field_swap_order
+    - field.field.paragraph.paid_headline_text.field_text
+    - paragraphs.paragraphs_type.paid_headline_text
+  module:
+    - entity_reference_revisions
+    - link
+    - text
+id: paragraph.paid_headline_text.default
+targetEntityType: paragraph
+bundle: paid_headline_text
+mode: default
+content:
+  field_centered_heading:
+    type: entity_reference_revisions_entity_view
+    label: hidden
+    settings:
+      view_mode: default
+      link: ''
+    third_party_settings: {  }
+    weight: 3
+    region: content
+  field_content:
+    type: text_default
+    label: hidden
+    settings: {  }
+    third_party_settings: {  }
+    weight: 1
+    region: content
+  field_cta:
+    type: link
+    label: hidden
+    settings:
+      trim_length: 80
+      url_only: false
+      url_plain: false
+      rel: ''
+      target: ''
+    third_party_settings: {  }
+    weight: 2
+    region: content
+  field_link:
+    type: link
+    label: hidden
+    settings:
+      trim_length: 80
+      url_only: false
+      url_plain: false
+      rel: ''
+      target: ''
+    third_party_settings: {  }
+    weight: 5
+    region: content
+  field_navy_red_heading:
+    type: entity_reference_revisions_entity_view
+    label: hidden
+    settings:
+      view_mode: default
+      link: ''
+    third_party_settings: {  }
+    weight: 0
+    region: content
+  field_text:
+    type: basic_string
+    label: hidden
+    settings: {  }
+    third_party_settings: {  }
+    weight: 4
+    region: content
+hidden:
+  field_display_grey_background: true
+  field_rfi_in_modal: true
+  field_swap_order: true

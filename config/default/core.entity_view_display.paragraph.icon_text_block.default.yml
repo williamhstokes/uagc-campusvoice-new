@@ -1,0 +1,77 @@
+uuid: cba807d2-9327-49d7-a18a-64b54239ba5e
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.icon_text_block.field_content
+    - field.field.paragraph.icon_text_block.field_display_grey_background
+    - field.field.paragraph.icon_text_block.field_heading
+    - field.field.paragraph.icon_text_block.field_icon_block
+    - field.field.paragraph.icon_text_block.field_navy_red_heading
+    - field.field.paragraph.icon_text_block.field_show_uagc_forbes_logo
+    - paragraphs.paragraphs_type.icon_text_block
+  module:
+    - entity_reference_revisions
+    - text
+id: paragraph.icon_text_block.default
+targetEntityType: paragraph
+bundle: icon_text_block
+mode: default
+content:
+  field_content:
+    type: text_default
+    label: hidden
+    settings: {  }
+    third_party_settings: {  }
+    weight: 1
+    region: content
+  field_display_grey_background:
+    type: boolean
+    label: hidden
+    settings:
+      format: boolean
+      format_custom_false: ''
+      format_custom_true: ''
+    third_party_settings: {  }
+    weight: 3
+    region: content
+  field_heading:
+    type: string
+    label: hidden
+    settings:
+      link_to_entity: false
+    third_party_settings: {  }
+    weight: 0
+    region: content
+  field_icon_block:
+    type: entity_reference_revisions_entity_view
+    label: hidden
+    settings:
+      view_mode: default
+      link: ''
+    third_party_settings: {  }
+    weight: 2
+    region: content
+  field_navy_red_heading:
+    type: entity_reference_revisions_entity_view
+    label: hidden
+    settings:
+      view_mode: default
+      link: ''
+    third_party_settings: {  }
+    weight: 0
+    region: content
+  field_show_uagc_forbes_logo:
+    type: boolean
+    label: hidden
+    settings:
+      format: boolean
+      format_custom_false: ''
+      format_custom_true: ''
+    third_party_settings: {  }
+    weight: 4
+    region: content
+hidden:
+  field_bg_class: true
+  field_jumplink_label: true
+  field_remove_padding: true

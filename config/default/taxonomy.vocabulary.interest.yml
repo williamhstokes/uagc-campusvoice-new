@@ -1,0 +1,9 @@
+uuid: 5fce590d-6eff-4d89-a4e3-e7cea085aeb6
+langcode: en
+status: true
+dependencies: {  }
+name: Interest
+vid: interest
+description: 'Degree level interests'
+weight: 0
+new_revision: false

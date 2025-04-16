@@ -1,0 +1,14 @@
+uuid: 91ad9eed-1240-425a-81b1-b61634b239ec
+langcode: en
+status: true
+dependencies:
+  module:
+    - search
+id: cron.search
+crontab: '*/15 * * * *'
+plugin: cron
+type: search
+configuration: {  }
+provider: search
+single: false
+weight: 0

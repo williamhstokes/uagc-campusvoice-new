@@ -1,0 +1,4 @@
+variants:
+  blog:
+    label: Blog
+    weight: 2

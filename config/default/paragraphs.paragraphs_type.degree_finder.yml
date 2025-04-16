@@ -1,0 +1,10 @@
+uuid: 8c0b6e6e-76e4-4de1-aae4-7c789ff67282
+langcode: en
+status: true
+dependencies: {  }
+id: degree_finder
+label: 'Degree Finder'
+icon_uuid: null
+icon_default: null
+description: ''
+behavior_plugins: {  }

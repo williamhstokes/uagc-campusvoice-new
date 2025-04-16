@@ -1,0 +1,28 @@
+uuid: 01524fb6-f54c-4f82-8d5d-59cb31cf7685
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_degree_specializations
+    - node.type.degree
+    - taxonomy.vocabulary.specialization
+id: node.degree.field_degree_specializations
+field_name: field_degree_specializations
+entity_type: node
+bundle: degree
+label: Specializations
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:taxonomy_term'
+  handler_settings:
+    target_bundles:
+      specialization: specialization
+    sort:
+      field: _none
+    auto_create: false
+    auto_create_bundle: ''
+field_type: entity_reference

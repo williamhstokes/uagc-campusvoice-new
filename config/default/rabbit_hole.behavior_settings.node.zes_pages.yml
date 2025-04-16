@@ -1,0 +1,13 @@
+uuid: cfdc4d53-4995-4c0b-8cdb-515bb6f68116
+langcode: en
+status: true
+dependencies:
+  config:
+    - node.type.zes_pages
+id: node.zes_pages
+targetEntityType: node
+bundle: zes_pages
+action: display_page
+no_bypass: false
+bypass_message: false
+configuration: {  }

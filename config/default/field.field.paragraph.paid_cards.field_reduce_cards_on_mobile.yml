@@ -1,0 +1,23 @@
+uuid: f4888948-d40c-435f-b1ae-1676b1a1aabd
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_reduce_cards_on_mobile
+    - paragraphs.paragraphs_type.paid_cards
+id: paragraph.paid_cards.field_reduce_cards_on_mobile
+field_name: field_reduce_cards_on_mobile
+entity_type: paragraph
+bundle: paid_cards
+label: 'Reduce Cards on Mobile'
+description: 'If used, the heading of the card will be all that appears on mobile. Also, a max of six cards will appear and a "See More" button will be added'
+required: false
+translatable: true
+default_value:
+  -
+    value: 0
+default_value_callback: ''
+settings:
+  on_label: 'On'
+  off_label: 'Off'
+field_type: boolean

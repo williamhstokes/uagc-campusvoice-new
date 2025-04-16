@@ -1,0 +1,19 @@
+uuid: e00ccafd-fbda-4cff-9478-ac756bf2f69e
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_custom_css
+    - paragraphs.paragraphs_type.disclaimer_footnotes
+id: paragraph.disclaimer_footnotes.field_custom_css
+field_name: field_custom_css
+entity_type: paragraph
+bundle: disclaimer_footnotes
+label: 'Custom CSS'
+description: 'Cut and paste custom css into this text plain field. If this field has a value, a style tag and the css from this field will be added to the Disclaimer Footnotes template.'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string_long

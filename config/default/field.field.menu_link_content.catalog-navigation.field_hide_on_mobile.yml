@@ -1,0 +1,23 @@
+uuid: ad6440ee-7f5d-4822-b577-6a6832c375ac
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.menu_link_content.field_hide_on_mobile
+    - system.menu.catalog-navigation
+id: menu_link_content.catalog-navigation.field_hide_on_mobile
+field_name: field_hide_on_mobile
+entity_type: menu_link_content
+bundle: catalog-navigation
+label: 'Hide Header and Children on Mobile'
+description: ''
+required: false
+translatable: true
+default_value:
+  -
+    value: 0
+default_value_callback: ''
+settings:
+  on_label: 'On'
+  off_label: 'Off'
+field_type: boolean

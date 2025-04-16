@@ -1,0 +1,23 @@
+uuid: 01df4f7b-a680-4ad6-86d7-af3f1e52db14
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.body
+    - node.type.success_story_landing_page
+  module:
+    - text
+id: node.success_story_landing_page.body
+field_name: body
+entity_type: node
+bundle: success_story_landing_page
+label: Body
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  display_summary: true
+  required_summary: false
+field_type: text_with_summary

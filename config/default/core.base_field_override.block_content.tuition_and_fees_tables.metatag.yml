@@ -1,0 +1,18 @@
+uuid: c0e81c99-d829-459c-877c-2fa883f5bd65
+langcode: en
+status: true
+dependencies:
+  config:
+    - block_content.type.tuition_and_fees_tables
+id: block_content.tuition_and_fees_tables.metatag
+field_name: metatag
+entity_type: block_content
+bundle: tuition_and_fees_tables
+label: 'Metatags (Hidden field for JSON support)'
+description: 'The meta tags for the entity.'
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: map

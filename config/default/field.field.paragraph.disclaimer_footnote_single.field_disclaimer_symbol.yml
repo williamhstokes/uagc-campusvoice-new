@@ -1,0 +1,19 @@
+uuid: 04089ca1-d94f-49fd-8d2b-f21c5e1a8164
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_disclaimer_symbol
+    - paragraphs.paragraphs_type.disclaimer_footnote_single
+id: paragraph.disclaimer_footnote_single.field_disclaimer_symbol
+field_name: field_disclaimer_symbol
+entity_type: paragraph
+bundle: disclaimer_footnote_single
+label: 'Disclaimer Symbol'
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

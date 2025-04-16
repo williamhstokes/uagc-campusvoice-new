@@ -1,0 +1,31 @@
+uuid: da85e3f4-4bf2-4097-ade5-37d4b2aeed4c
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.feature_space_basic.field_feature_space_gradient
+    - field.field.paragraph.feature_space_basic.field_short_title
+    - paragraphs.paragraphs_type.feature_space_basic
+  module:
+    - options
+id: paragraph.feature_space_basic.default
+targetEntityType: paragraph
+bundle: feature_space_basic
+mode: default
+content:
+  field_feature_space_gradient:
+    type: list_default
+    label: hidden
+    settings: {  }
+    third_party_settings: {  }
+    weight: 0
+    region: content
+  field_short_title:
+    type: string
+    label: hidden
+    settings:
+      link_to_entity: false
+    third_party_settings: {  }
+    weight: 1
+    region: content
+hidden: {  }

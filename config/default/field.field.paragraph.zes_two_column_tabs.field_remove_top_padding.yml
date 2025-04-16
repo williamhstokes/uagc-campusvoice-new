@@ -1,0 +1,23 @@
+uuid: 70a6b74a-8697-472c-9887-ab699afb936f
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_remove_top_padding
+    - paragraphs.paragraphs_type.zes_two_column_tabs
+id: paragraph.zes_two_column_tabs.field_remove_top_padding
+field_name: field_remove_top_padding
+entity_type: paragraph
+bundle: zes_two_column_tabs
+label: 'Remove top padding'
+description: ''
+required: false
+translatable: true
+default_value:
+  -
+    value: 0
+default_value_callback: ''
+settings:
+  on_label: 'On'
+  off_label: 'Off'
+field_type: boolean

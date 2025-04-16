@@ -1,0 +1,10 @@
+uuid: 80abe6e2-dffa-4546-b16b-710a0e670f36
+langcode: en
+status: true
+dependencies: {  }
+id: uagc_award_winning_curriculum
+label: 'UAGC Award-Winning Slider'
+icon_uuid: null
+icon_default: null
+description: ''
+behavior_plugins: {  }

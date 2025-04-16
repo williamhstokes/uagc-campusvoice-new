@@ -1,0 +1,23 @@
+uuid: 03ef0144-0197-4bc6-9f03-aee2c16f053d
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_extend_width_of_text_area
+    - paragraphs.paragraphs_type.commencement_learn_more
+id: paragraph.commencement_learn_more.field_extend_width_of_text_area
+field_name: field_extend_width_of_text_area
+entity_type: paragraph
+bundle: commencement_learn_more
+label: 'Extend Width of Text Area'
+description: ''
+required: false
+translatable: true
+default_value:
+  -
+    value: 0
+default_value_callback: ''
+settings:
+  on_label: 'On'
+  off_label: 'Off'
+field_type: boolean

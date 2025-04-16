@@ -1,0 +1,18 @@
+uuid: aecba66e-a262-4b43-a52e-866b3bf429bc
+langcode: zh-hant
+status: true
+dependencies:
+  config:
+    - paragraphs.paragraphs_type.header_content_with_ctas
+  module:
+    - content_translation
+third_party_settings:
+  content_translation:
+    enabled: true
+    bundle_settings:
+      untranslatable_fields_hide: '1'
+id: paragraph.header_content_with_ctas
+target_entity_type_id: paragraph
+target_bundle: header_content_with_ctas
+default_langcode: site_default
+language_alterable: true

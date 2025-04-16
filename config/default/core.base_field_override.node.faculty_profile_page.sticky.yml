@@ -1,0 +1,22 @@
+uuid: 71a9a0ea-6b29-4d1c-8d9d-a6eeebaeac04
+langcode: en
+status: true
+dependencies:
+  config:
+    - node.type.faculty_profile_page
+id: node.faculty_profile_page.sticky
+field_name: sticky
+entity_type: node
+bundle: faculty_profile_page
+label: 'Sticky at top of lists'
+description: ''
+required: false
+translatable: false
+default_value:
+  -
+    value: 0
+default_value_callback: ''
+settings:
+  on_label: 'On'
+  off_label: 'Off'
+field_type: boolean

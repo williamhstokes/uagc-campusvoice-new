@@ -1,0 +1,94 @@
+uuid: f6218917-55b0-4af8-9a62-29728d639989
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.zes_partner_divider.field_content
+    - field.field.paragraph.zes_partner_divider.field_cta
+    - field.field.paragraph.zes_partner_divider.field_cta_link
+    - field.field.paragraph.zes_partner_divider.field_dark_blue_background
+    - field.field.paragraph.zes_partner_divider.field_display_grey_background
+    - field.field.paragraph.zes_partner_divider.field_heading_html
+    - field.field.paragraph.zes_partner_divider.field_logo_upload
+    - field.field.paragraph.zes_partner_divider.field_navy_red_heading
+    - field.field.paragraph.zes_partner_divider.field_red_button
+    - field.field.paragraph.zes_partner_divider.field_reduce_font_size
+    - field.field.paragraph.zes_partner_divider.field_rfi_in_modal
+    - paragraphs.paragraphs_type.zes_partner_divider
+  module:
+    - entity_reference_revisions
+    - link
+    - text
+id: paragraph.zes_partner_divider.default
+targetEntityType: paragraph
+bundle: zes_partner_divider
+mode: default
+content:
+  field_content:
+    type: text_default
+    label: hidden
+    settings: {  }
+    third_party_settings: {  }
+    weight: 1
+    region: content
+  field_cta:
+    type: link
+    label: hidden
+    settings:
+      trim_length: 80
+      url_only: false
+      url_plain: false
+      rel: ''
+      target: ''
+    third_party_settings: {  }
+    weight: 2
+    region: content
+  field_cta_link:
+    type: link
+    label: hidden
+    settings:
+      trim_length: 80
+      url_only: false
+      url_plain: false
+      rel: ''
+      target: ''
+    third_party_settings: {  }
+    weight: 4
+    region: content
+  field_logo_upload:
+    type: entity_reference_entity_view
+    label: hidden
+    settings:
+      view_mode: default
+      link: false
+    third_party_settings: {  }
+    weight: 0
+    region: content
+  field_navy_red_heading:
+    type: entity_reference_revisions_entity_view
+    label: hidden
+    settings:
+      view_mode: default
+      link: ''
+    third_party_settings: {  }
+    weight: 3
+    region: content
+  field_red_button:
+    type: boolean
+    label: above
+    settings:
+      format: default
+      format_custom_false: ''
+      format_custom_true: ''
+    third_party_settings: {  }
+    weight: 5
+    region: content
+hidden:
+  field_bg_class: true
+  field_dark_blue_background: true
+  field_display_grey_background: true
+  field_heading_html: true
+  field_jumplink_label: true
+  field_reduce_font_size: true
+  field_remove_padding: true
+  field_rfi_in_modal: true

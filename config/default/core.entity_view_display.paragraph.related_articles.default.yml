@@ -1,0 +1,47 @@
+uuid: a50ff366-33ff-4d09-9d95-2137e0372dbf
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.related_articles.field_cta
+    - field.field.paragraph.related_articles.field_heading
+    - field.field.paragraph.related_articles.field_related_articles
+    - field.field.paragraph.related_articles.field_rfi_in_modal
+    - paragraphs.paragraphs_type.related_articles
+  module:
+    - link
+id: paragraph.related_articles.default
+targetEntityType: paragraph
+bundle: related_articles
+mode: default
+content:
+  field_cta:
+    type: link
+    label: hidden
+    settings:
+      trim_length: 80
+      url_only: false
+      url_plain: false
+      rel: ''
+      target: ''
+    third_party_settings: {  }
+    weight: 1
+    region: content
+  field_heading:
+    type: string
+    label: hidden
+    settings:
+      link_to_entity: false
+    third_party_settings: {  }
+    weight: 0
+    region: content
+  field_related_articles:
+    type: entity_reference_label
+    label: hidden
+    settings:
+      link: true
+    third_party_settings: {  }
+    weight: 2
+    region: content
+hidden:
+  field_rfi_in_modal: true

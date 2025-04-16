@@ -1,0 +1,18 @@
+uuid: df37c9ca-4a5d-440f-8fa4-a49119f9c60b
+langcode: zh-hant
+status: true
+dependencies:
+  config:
+    - paragraphs.paragraphs_type.faculty_biography
+  module:
+    - content_translation
+third_party_settings:
+  content_translation:
+    enabled: true
+    bundle_settings:
+      untranslatable_fields_hide: '1'
+id: paragraph.faculty_biography
+target_entity_type_id: paragraph
+target_bundle: faculty_biography
+default_langcode: site_default
+language_alterable: true

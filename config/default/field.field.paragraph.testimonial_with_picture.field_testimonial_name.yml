@@ -1,0 +1,19 @@
+uuid: 0dafc528-289b-49c1-97d8-e1f92d83cbf2
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_testimonial_name
+    - paragraphs.paragraphs_type.testimonial_with_picture
+id: paragraph.testimonial_with_picture.field_testimonial_name
+field_name: field_testimonial_name
+entity_type: paragraph
+bundle: testimonial_with_picture
+label: 'Testimonial Name'
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string_long

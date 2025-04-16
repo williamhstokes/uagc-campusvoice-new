@@ -1,0 +1,22 @@
+uuid: 61a1b1a5-0a6e-4773-8110-17f7574842c0
+langcode: en
+status: true
+dependencies:
+  config:
+    - node.type.commencement_page
+id: node.commencement_page.status
+field_name: status
+entity_type: node
+bundle: commencement_page
+label: Published
+description: ''
+required: false
+translatable: false
+default_value:
+  -
+    value: 1
+default_value_callback: ''
+settings:
+  on_label: 'On'
+  off_label: 'Off'
+field_type: boolean

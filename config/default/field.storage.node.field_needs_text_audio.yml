@@ -1,0 +1,18 @@
+uuid: 4eb55b31-3e18-4735-a9e3-3727020a2148
+langcode: en
+status: true
+dependencies:
+  module:
+    - node
+id: node.field_needs_text_audio
+field_name: field_needs_text_audio
+entity_type: node
+type: boolean
+settings: {  }
+module: core
+locked: false
+cardinality: 1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

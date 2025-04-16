@@ -1,0 +1,52 @@
+uuid: 00730291-5f05-473c-96fd-e6aade2c6f91
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_success_stories_degrees
+    - node.type.success_story_profile_page
+    - paragraphs.paragraphs_type.success_stories_profile_header_d
+  module:
+    - entity_reference_revisions
+id: node.success_story_profile_page.field_success_stories_degrees
+field_name: field_success_stories_degrees
+entity_type: node
+bundle: success_story_profile_page
+label: 'Success Stories Degrees'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:paragraph'
+  handler_settings:
+    target_bundles:
+      success_stories_profile_header_d: success_stories_profile_header_d
+    negate: 0
+    target_bundles_drag_drop:
+      featured_posts:
+        weight: 9
+        enabled: false
+      success_stories_grid:
+        weight: 10
+        enabled: false
+      success_stories_profile_header:
+        weight: 11
+        enabled: false
+      success_stories_profile_header_d:
+        weight: 12
+        enabled: true
+      success_stories_sidebar_quote:
+        weight: 13
+        enabled: false
+      success_stories_video_section:
+        weight: 14
+        enabled: false
+      success_story_profile_video:
+        weight: 15
+        enabled: false
+      wysiwyg_paragraph:
+        weight: 16
+        enabled: false
+field_type: entity_reference_revisions

@@ -1,0 +1,22 @@
+uuid: c859988c-e1f7-47ce-aa47-1bb929cb69cb
+langcode: en
+status: true
+dependencies:
+  config:
+    - taxonomy.vocabulary.area_of_interest
+id: taxonomy_term.area_of_interest.status
+field_name: status
+entity_type: taxonomy_term
+bundle: area_of_interest
+label: Published
+description: ''
+required: false
+translatable: false
+default_value:
+  -
+    value: 1
+default_value_callback: ''
+settings:
+  on_label: 'On'
+  off_label: 'Off'
+field_type: boolean

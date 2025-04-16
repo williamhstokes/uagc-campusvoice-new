@@ -1,0 +1,18 @@
+uuid: c79c6091-f994-4f08-8697-ba221d16fe69
+langcode: en
+status: true
+dependencies:
+  config:
+    - taxonomy.vocabulary.area_of_interest
+id: taxonomy_term.area_of_interest.name
+field_name: name
+entity_type: taxonomy_term
+bundle: area_of_interest
+label: Name
+description: ''
+required: true
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

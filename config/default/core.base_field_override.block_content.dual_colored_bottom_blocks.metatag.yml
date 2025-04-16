@@ -1,0 +1,18 @@
+uuid: a291bb9c-f210-4581-a6ca-15b3a767e96b
+langcode: en
+status: true
+dependencies:
+  config:
+    - block_content.type.dual_colored_bottom_blocks
+id: block_content.dual_colored_bottom_blocks.metatag
+field_name: metatag
+entity_type: block_content
+bundle: dual_colored_bottom_blocks
+label: 'Metatags (Hidden field for JSON support)'
+description: 'The meta tags for the entity.'
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: map

@@ -1,0 +1,54 @@
+uuid: 062d9849-3a04-4388-91d2-ff2a46f606f1
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.commencement_live_feed.field_chat_src_url
+    - field.field.paragraph.commencement_live_feed.field_header_image
+    - field.field.paragraph.commencement_live_feed.field_use_youtube_embed_instead
+    - field.field.paragraph.commencement_live_feed.field_video_src_url
+    - field.field.paragraph.commencement_live_feed.field_youtube_source_url
+    - paragraphs.paragraphs_type.commencement_live_feed
+id: paragraph.commencement_live_feed.default
+targetEntityType: paragraph
+bundle: commencement_live_feed
+mode: default
+content:
+  field_chat_src_url:
+    type: string
+    label: hidden
+    settings:
+      link_to_entity: false
+    third_party_settings: {  }
+    weight: 1
+    region: content
+  field_header_image:
+    type: entity_reference_entity_view
+    label: above
+    settings:
+      view_mode: default
+      link: false
+    third_party_settings: {  }
+    weight: 3
+    region: content
+  field_video_src_url:
+    type: string
+    label: hidden
+    settings:
+      link_to_entity: false
+    third_party_settings: {  }
+    weight: 0
+    region: content
+  field_youtube_source_url:
+    type: string
+    label: hidden
+    settings:
+      link_to_entity: false
+    third_party_settings: {  }
+    weight: 2
+    region: content
+hidden:
+  field_bg_class: true
+  field_jumplink_label: true
+  field_remove_padding: true
+  field_use_youtube_embed_instead: true

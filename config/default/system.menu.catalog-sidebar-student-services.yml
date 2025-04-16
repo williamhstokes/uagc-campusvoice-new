@@ -1,0 +1,8 @@
+uuid: e8a55861-f997-41a3-9754-4d6b60013351
+langcode: en
+status: true
+dependencies: {  }
+id: catalog-sidebar-student-services
+label: 'Catalog Sidebar Student Services'
+description: ''
+locked: false

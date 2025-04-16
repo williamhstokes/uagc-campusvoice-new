@@ -1,0 +1,18 @@
+uuid: 12e1eed0-ce0e-4db2-ad49-988103ee8a64
+langcode: en
+status: true
+dependencies:
+  config:
+    - taxonomy.vocabulary.area_of_interest
+id: taxonomy_term.area_of_interest.metatag
+field_name: metatag
+entity_type: taxonomy_term
+bundle: area_of_interest
+label: 'Metatags (Hidden field for JSON support)'
+description: 'The meta tags for the entity.'
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: map

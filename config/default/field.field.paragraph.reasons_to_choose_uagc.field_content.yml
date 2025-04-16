@@ -1,0 +1,21 @@
+uuid: 275e88ef-6241-48e5-b28b-2742dcdafc24
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_content
+    - paragraphs.paragraphs_type.reasons_to_choose_uagc
+  module:
+    - text
+id: paragraph.reasons_to_choose_uagc.field_content
+field_name: field_content
+entity_type: paragraph
+bundle: reasons_to_choose_uagc
+label: 'Reasons to Choose Content'
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: text_long

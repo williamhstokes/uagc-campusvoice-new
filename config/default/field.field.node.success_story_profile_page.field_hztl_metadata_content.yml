@@ -1,0 +1,19 @@
+uuid: 270a0bdc-30d6-4163-8a51-d41bcd93cb8e
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_hztl_metadata_content
+    - node.type.success_story_profile_page
+id: node.success_story_profile_page.field_hztl_metadata_content
+field_name: field_hztl_metadata_content
+entity_type: node
+bundle: success_story_profile_page
+label: 'HZTL Metadata Content'
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

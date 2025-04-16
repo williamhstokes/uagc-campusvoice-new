@@ -1,0 +1,211 @@
+uuid: fde28287-1250-4a42-9b4b-85caa9605dc4
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_grid_items
+    - paragraphs.paragraphs_type.icon_grid
+    - paragraphs.paragraphs_type.icon_grid_item
+  module:
+    - entity_reference_revisions
+id: paragraph.icon_grid.field_grid_items
+field_name: field_grid_items
+entity_type: paragraph
+bundle: icon_grid
+label: 'Grid Items'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:paragraph'
+  handler_settings:
+    target_bundles:
+      icon_grid_item: icon_grid_item
+    negate: 0
+    target_bundles_drag_drop:
+      accordion:
+        weight: 62
+        enabled: false
+      accreditation_logos:
+        weight: 63
+        enabled: false
+      advisor_form_cta:
+        weight: 64
+        enabled: false
+      benefits_grid:
+        weight: 65
+        enabled: false
+      blog_listing:
+        weight: 50
+        enabled: false
+      blog_tools:
+        weight: 51
+        enabled: false
+      cta_with_side_content:
+        weight: 52
+        enabled: false
+      degrees_by_interest:
+        weight: 69
+        enabled: false
+      events_two_column_cards:
+        weight: 53
+        enabled: false
+      faculty_biography:
+        weight: 54
+        enabled: false
+      faculty_grid:
+        weight: 55
+        enabled: false
+      faculty_profile_background:
+        weight: 56
+        enabled: false
+      feature_space_basic:
+        weight: 75
+        enabled: false
+      feature_space_with_image:
+        weight: 76
+        enabled: false
+      featured_posts:
+        weight: 57
+        enabled: false
+      floating_image_text:
+        weight: 58
+        enabled: false
+      grid_item:
+        weight: 50
+        enabled: false
+      header_content_with_ctas:
+        weight: 59
+        enabled: false
+      header_cta:
+        weight: 60
+        enabled: false
+      header_quote_block:
+        weight: 61
+        enabled: false
+      header_text_block:
+        weight: 62
+        enabled: false
+      heading_cta_callout:
+        weight: 83
+        enabled: false
+      icon_grid:
+        weight: 49
+        enabled: false
+      icon_grid_item:
+        weight: 85
+        enabled: true
+      image_link_blocks:
+        weight: 86
+        enabled: false
+      links:
+        weight: 63
+        enabled: false
+      list_items:
+        weight: 64
+        enabled: false
+      media_bar:
+        weight: 65
+        enabled: false
+      navy_blue_heading:
+        weight: 66
+        enabled: false
+      offset_header_content_block:
+        weight: 67
+        enabled: false
+      paid_2_step:
+        weight: 68
+        enabled: false
+      paid_card:
+        weight: 69
+        enabled: false
+      paid_cards:
+        weight: 70
+        enabled: false
+      paid_headline_text:
+        weight: 71
+        enabled: false
+      paid_hero_space:
+        weight: 72
+        enabled: false
+      paid_text_banner:
+        weight: 73
+        enabled: false
+      paid_two_column:
+        weight: 74
+        enabled: false
+      profile_background:
+        weight: 75
+        enabled: false
+      reasons:
+        weight: 76
+        enabled: false
+      reasons_to_choose_uagc:
+        weight: 77
+        enabled: false
+      red_heading:
+        weight: 78
+        enabled: false
+      sidebar_background:
+        weight: 79
+        enabled: false
+      stats_banner:
+        weight: 80
+        enabled: false
+      stats_data:
+        weight: 81
+        enabled: false
+      sticky_form_header:
+        weight: 106
+        enabled: false
+      success_stories_grid:
+        weight: 82
+        enabled: false
+      success_stories_profile_header:
+        weight: 83
+        enabled: false
+      success_stories_profile_header_d:
+        weight: 84
+        enabled: false
+      success_stories_sidebar_quote:
+        weight: 85
+        enabled: false
+      success_stories_video_section:
+        weight: 86
+        enabled: false
+      success_story_profile_video:
+        weight: 87
+        enabled: false
+      testimonial_column:
+        weight: 88
+        enabled: false
+      testimonial_columns:
+        weight: 89
+        enabled: false
+      testimonial_with_picture:
+        weight: 90
+        enabled: false
+      tools_card:
+        weight: 91
+        enabled: false
+      two_column_image_cta:
+        weight: 117
+        enabled: false
+      wysiwyg_paragraph:
+        weight: 92
+        enabled: false
+      wysiwyg_zes:
+        weight: 93
+        enabled: false
+      zes_partner_divider:
+        weight: 94
+        enabled: false
+      zes_two_column_tab:
+        weight: 95
+        enabled: false
+      zes_two_column_tabs:
+        weight: 96
+        enabled: false
+field_type: entity_reference_revisions

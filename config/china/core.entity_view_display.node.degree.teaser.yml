@@ -1,0 +1,99 @@
+uuid: 3b2c50df-e7f8-4938-b40f-16aba7cdbca7
+langcode: en
+status: true
+dependencies:
+  config:
+    - core.entity_view_mode.node.teaser
+    - field.field.node.degree.body
+    - field.field.node.degree.field_college
+    - field.field.node.degree.field_degree_blocked_states
+    - field.field.node.degree.field_degree_emphases
+    - field.field.node.degree.field_degree_field
+    - field.field.node.degree.field_degree_finder_fields
+    - field.field.node.degree.field_degree_lead_id
+    - field.field.node.degree.field_degree_level
+    - field.field.node.degree.field_degree_required_courses
+    - field.field.node.degree.field_degree_similar
+    - field.field.node.degree.field_degree_specializations
+    - field.field.node.degree.field_degree_type
+    - field.field.node.degree.field_disable_hztl_metatag
+    - field.field.node.degree.field_disclosure_category
+    - field.field.node.degree.field_header_paragraphs
+    - field.field.node.degree.field_hztl_metadata_content
+    - field.field.node.degree.field_interest
+    - field.field.node.degree.field_jump_links
+    - field.field.node.degree.field_meta_tag
+    - field.field.node.degree.field_old_id
+    - field.field.node.degree.field_paragraphs
+    - field.field.node.degree.field_schemajson
+    - field.field.node.degree.field_sidebar_short_description
+    - field.field.node.degree.field_summary
+    - node.type.degree
+  module:
+    - user
+id: node.degree.teaser
+targetEntityType: node
+bundle: degree
+mode: teaser
+content:
+  content_moderation_control:
+    settings: {  }
+    third_party_settings: {  }
+    weight: -20
+    region: content
+  field_college:
+    type: entity_reference_label
+    label: hidden
+    settings:
+      link: false
+    third_party_settings: {  }
+    weight: 2
+    region: content
+  field_degree_field:
+    type: string
+    label: hidden
+    settings:
+      link_to_entity: false
+    third_party_settings: {  }
+    weight: 1
+    region: content
+  field_degree_level:
+    type: entity_reference_label
+    label: hidden
+    settings:
+      link: false
+    third_party_settings: {  }
+    weight: 0
+    region: content
+  field_degree_required_courses:
+    type: entity_reference_label
+    label: above
+    settings:
+      link: true
+    third_party_settings: {  }
+    weight: 3
+    region: content
+hidden:
+  body: true
+  field_college: true
+  field_degree_blocked_states: true
+  field_degree_emphases: true
+  field_degree_finder_fields: true
+  field_degree_lead_id: true
+  field_degree_similar: true
+  field_degree_specializations: true
+  field_degree_type: true
+  field_disable_hztl_metatag: true
+  field_disclosure_category: true
+  field_header_paragraphs: true
+  field_hztl_metadata_content: true
+  field_interest: true
+  field_jump_links: true
+  field_meta_tag: true
+  field_old_id: true
+  field_paragraphs: true
+  field_schemajson: true
+  field_sidebar_short_description: true
+  field_summary: true
+  langcode: true
+  links: true

@@ -1,0 +1,27 @@
+uuid: 6a63e5c8-7bbb-4cf6-a4c1-11b3af02f68f
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.calendar.field_calendar_view
+    - field.field.paragraph.calendar.field_tags
+    - paragraphs.paragraphs_type.calendar
+id: paragraph.calendar.default
+targetEntityType: paragraph
+bundle: calendar
+mode: default
+content:
+  field_tags:
+    type: entity_reference_autocomplete
+    weight: 0
+    region: content
+    settings:
+      match_operator: CONTAINS
+      match_limit: 10
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+hidden:
+  created: true
+  field_calendar_view: true
+  status: true

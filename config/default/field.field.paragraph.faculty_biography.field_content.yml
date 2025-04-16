@@ -1,0 +1,21 @@
+uuid: 07f8dd5c-42a7-4b33-8f78-41936cd85c3c
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_content
+    - paragraphs.paragraphs_type.faculty_biography
+  module:
+    - text
+id: paragraph.faculty_biography.field_content
+field_name: field_content
+entity_type: paragraph
+bundle: faculty_biography
+label: Biography
+description: ''
+required: true
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: text_long

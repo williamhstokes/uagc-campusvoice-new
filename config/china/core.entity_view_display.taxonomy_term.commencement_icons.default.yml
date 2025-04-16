@@ -1,0 +1,31 @@
+uuid: 2d67a532-775d-47f7-8404-47c3250e64be
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.taxonomy_term.commencement_icons.field_svg_file
+    - taxonomy.vocabulary.commencement_icons
+  module:
+    - file
+id: taxonomy_term.commencement_icons.default
+targetEntityType: taxonomy_term
+bundle: commencement_icons
+mode: default
+content:
+  description:
+    type: text_default
+    label: hidden
+    settings: {  }
+    third_party_settings: {  }
+    weight: 0
+    region: content
+  field_svg_file:
+    type: file_default
+    label: above
+    settings:
+      use_description_as_link_text: true
+    third_party_settings: {  }
+    weight: 1
+    region: content
+hidden:
+  langcode: true

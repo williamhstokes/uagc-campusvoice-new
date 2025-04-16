@@ -1,0 +1,10 @@
+uuid: 3a1d7d56-124f-485c-a1d3-cc9a8359063b
+langcode: en
+status: true
+dependencies: {  }
+id: header_quote_block
+label: 'Header Quote Block'
+icon_uuid: null
+icon_default: null
+description: ''
+behavior_plugins: {  }

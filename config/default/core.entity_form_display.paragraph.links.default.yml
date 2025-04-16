@@ -1,0 +1,39 @@
+uuid: 1717b418-3137-4571-9cf6-def4a2b962e4
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.links.field_cta
+    - field.field.paragraph.links.field_rfi_in_modal
+    - paragraphs.paragraphs_type.links
+  module:
+    - link
+id: paragraph.links.default
+targetEntityType: paragraph
+bundle: links
+mode: default
+content:
+  field_cta:
+    type: link_default
+    weight: 0
+    region: content
+    settings:
+      placeholder_url: ''
+      placeholder_title: ''
+    third_party_settings: {  }
+  field_rfi_in_modal:
+    type: boolean_checkbox
+    weight: 1
+    region: content
+    settings:
+      display_label: true
+    third_party_settings: {  }
+  status:
+    type: boolean_checkbox
+    weight: 2
+    region: content
+    settings:
+      display_label: true
+    third_party_settings: {  }
+hidden:
+  created: true

@@ -1,0 +1,19 @@
+uuid: f1ceb65f-e175-46bd-8870-a8481a87c283
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_description_text
+    - paragraphs.paragraphs_type.success_stories_video_section
+id: paragraph.success_stories_video_section.field_description_text
+field_name: field_description_text
+entity_type: paragraph
+bundle: success_stories_video_section
+label: 'Description Text'
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

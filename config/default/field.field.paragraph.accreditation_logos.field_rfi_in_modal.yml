@@ -1,0 +1,23 @@
+uuid: ac93ae5b-5ffe-490b-9e52-a9e71598d023
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_rfi_in_modal
+    - paragraphs.paragraphs_type.accreditation_logos
+id: paragraph.accreditation_logos.field_rfi_in_modal
+field_name: field_rfi_in_modal
+entity_type: paragraph
+bundle: accreditation_logos
+label: 'RFI In Modal'
+description: ''
+required: false
+translatable: false
+default_value:
+  -
+    value: 0
+default_value_callback: ''
+settings:
+  on_label: 'On'
+  off_label: 'Off'
+field_type: boolean

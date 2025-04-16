@@ -1,0 +1,21 @@
+uuid: 85ce8778-7e4a-4eb3-8eae-65a7b93ccf34
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_short_overview
+    - paragraphs.paragraphs_type.degree_finder_fields
+  module:
+    - text
+id: paragraph.degree_finder_fields.field_short_overview
+field_name: field_short_overview
+entity_type: paragraph
+bundle: degree_finder_fields
+label: 'Short overview'
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: text_long

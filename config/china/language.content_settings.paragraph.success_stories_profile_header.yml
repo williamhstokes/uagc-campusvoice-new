@@ -1,0 +1,18 @@
+uuid: 95a356fa-2f87-4f24-b59b-f255802c2f53
+langcode: zh-hant
+status: true
+dependencies:
+  config:
+    - paragraphs.paragraphs_type.success_stories_profile_header
+  module:
+    - content_translation
+third_party_settings:
+  content_translation:
+    enabled: true
+    bundle_settings:
+      untranslatable_fields_hide: '1'
+id: paragraph.success_stories_profile_header
+target_entity_type_id: paragraph
+target_bundle: success_stories_profile_header
+default_langcode: site_default
+language_alterable: true

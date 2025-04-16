@@ -1,0 +1,23 @@
+uuid: 084ed45a-a3c8-4fce-bc66-ec6e974bd23a
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_rfi_in_modal
+    - paragraphs.paragraphs_type.zes_basic_content
+id: paragraph.zes_basic_content.field_rfi_in_modal
+field_name: field_rfi_in_modal
+entity_type: paragraph
+bundle: zes_basic_content
+label: 'RFI In Modal'
+description: ''
+required: false
+translatable: true
+default_value:
+  -
+    value: 0
+default_value_callback: ''
+settings:
+  on_label: 'On'
+  off_label: 'Off'
+field_type: boolean

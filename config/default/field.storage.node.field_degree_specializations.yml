@@ -1,0 +1,20 @@
+uuid: e6bd2b99-8512-4679-824f-0c3155d0f2ef
+langcode: en
+status: true
+dependencies:
+  module:
+    - node
+    - taxonomy
+id: node.field_degree_specializations
+field_name: field_degree_specializations
+entity_type: node
+type: entity_reference
+settings:
+  target_type: taxonomy_term
+module: core
+locked: false
+cardinality: -1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

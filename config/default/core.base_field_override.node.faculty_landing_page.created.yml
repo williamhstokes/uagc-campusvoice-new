@@ -1,0 +1,18 @@
+uuid: a5ed1fa2-1a55-43e8-948e-4ee5476b5681
+langcode: en
+status: true
+dependencies:
+  config:
+    - node.type.faculty_landing_page
+id: node.faculty_landing_page.created
+field_name: created
+entity_type: node
+bundle: faculty_landing_page
+label: 'Authored on'
+description: 'The time that the node was created.'
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: created

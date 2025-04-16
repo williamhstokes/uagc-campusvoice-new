@@ -1,0 +1,25 @@
+uuid: 98908666-e643-486d-aab1-6f9f12e425f6
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_initial_items
+    - paragraphs.paragraphs_type.events_by_tags
+id: paragraph.events_by_tags.field_initial_items
+field_name: field_initial_items
+entity_type: paragraph
+bundle: events_by_tags
+label: 'Initial items'
+description: 'This indicates the number of items that the user will see before the "View more" button.'
+required: false
+translatable: false
+default_value:
+  -
+    value: 4
+default_value_callback: ''
+settings:
+  min: 2
+  max: 8
+  prefix: ''
+  suffix: ''
+field_type: integer

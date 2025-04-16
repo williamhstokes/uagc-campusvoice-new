@@ -1,0 +1,47 @@
+uuid: 356b24ad-ba2b-40e3-a8b1-c17d8b9ee1cf
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.node.story_rfi_page.field_disable_hztl_metatag
+    - field.field.node.story_rfi_page.field_hztl_metadata_content
+    - field.field.node.story_rfi_page.field_schemajson
+    - node.type.story_rfi_page
+  module:
+    - user
+id: node.story_rfi_page.default
+targetEntityType: node
+bundle: story_rfi_page
+mode: default
+content:
+  field_disable_hztl_metatag:
+    type: boolean
+    label: above
+    settings:
+      format: default
+      format_custom_false: ''
+      format_custom_true: ''
+    third_party_settings: {  }
+    weight: 101
+    region: content
+  field_hztl_metadata_content:
+    type: string
+    label: above
+    settings:
+      link_to_entity: false
+    third_party_settings: {  }
+    weight: 102
+    region: content
+  field_schemajson:
+    type: basic_string
+    label: hidden
+    settings: {  }
+    third_party_settings: {  }
+    weight: 103
+    region: content
+  links:
+    settings: {  }
+    third_party_settings: {  }
+    weight: 100
+    region: content
+hidden: {  }

@@ -1,0 +1,19 @@
+uuid: 41b3bbe8-8569-451d-8601-656788e5eceb
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_schemajson
+    - node.type.success_story_landing_page
+id: node.success_story_landing_page.field_schemajson
+field_name: field_schemajson
+entity_type: node
+bundle: success_story_landing_page
+label: 'Schema JSON'
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string_long

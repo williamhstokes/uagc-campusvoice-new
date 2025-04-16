@@ -1,0 +1,23 @@
+uuid: c740819a-fb4e-475b-bbd9-8401939f8807
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_display_blog_category
+    - paragraphs.paragraphs_type.blog_listing
+id: paragraph.blog_listing.field_display_blog_category
+field_name: field_display_blog_category
+entity_type: paragraph
+bundle: blog_listing
+label: 'Select Single Blog Category'
+description: 'Enable this to have this paragraph render with a particular category pre-selected on page load. Ensure that there is a "featured Posts" pattern present on the page as well with a selected category or this option will be ignored. '
+required: false
+translatable: true
+default_value:
+  -
+    value: 0
+default_value_callback: ''
+settings:
+  on_label: 'On'
+  off_label: 'Off'
+field_type: boolean

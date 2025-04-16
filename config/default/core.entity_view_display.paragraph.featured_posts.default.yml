@@ -1,0 +1,31 @@
+uuid: a16142b2-53d4-49a4-8597-0a086233020b
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.featured_posts.field_featured_posts_type
+    - field.field.paragraph.featured_posts.field_heading
+    - paragraphs.paragraphs_type.featured_posts
+  module:
+    - options
+id: paragraph.featured_posts.default
+targetEntityType: paragraph
+bundle: featured_posts
+mode: default
+content:
+  field_featured_posts_type:
+    type: list_default
+    label: hidden
+    settings: {  }
+    third_party_settings: {  }
+    weight: 2
+    region: content
+  field_heading:
+    type: string
+    label: hidden
+    settings:
+      link_to_entity: false
+    third_party_settings: {  }
+    weight: 1
+    region: content
+hidden: {  }

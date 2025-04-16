@@ -1,0 +1,10 @@
+uuid: 44d533b2-3e35-4d98-86bd-43c73e006d2d
+langcode: en
+status: true
+dependencies: {  }
+id: paid_2_step
+label: 'Paid 2 Step'
+icon_uuid: null
+icon_default: null
+description: ''
+behavior_plugins: {  }

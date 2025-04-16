@@ -1,0 +1,48 @@
+uuid: 5e962e66-f856-440c-bd85-ffa7148f8aa3
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.uagc_award_winning_curriculum.field_award_description_text
+    - field.field.paragraph.uagc_award_winning_curriculum.field_book_cover
+    - field.field.paragraph.uagc_award_winning_curriculum.field_learn_more
+    - paragraphs.paragraphs_type.uagc_award_winning_curriculum
+  module:
+    - link
+id: paragraph.uagc_award_winning_curriculum.default
+targetEntityType: paragraph
+bundle: uagc_award_winning_curriculum
+mode: default
+content:
+  field_award_description_text:
+    type: basic_string
+    label: above
+    settings: {  }
+    third_party_settings: {  }
+    weight: 2
+    region: content
+  field_book_cover:
+    type: entity_reference_entity_view
+    label: above
+    settings:
+      view_mode: default
+      link: false
+    third_party_settings: {  }
+    weight: 0
+    region: content
+  field_learn_more:
+    type: link
+    label: above
+    settings:
+      trim_length: 80
+      url_only: false
+      url_plain: false
+      rel: ''
+      target: ''
+    third_party_settings: {  }
+    weight: 3
+    region: content
+hidden:
+  field_bg_class: true
+  field_jumplink_label: true
+  field_remove_padding: true

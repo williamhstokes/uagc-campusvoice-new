@@ -1,0 +1,18 @@
+uuid: fdae28b9-a36c-4518-af0c-f1451e36e0b8
+langcode: zh-hant
+status: true
+dependencies:
+  config:
+    - system.menu.catalog-sidebar-certificates
+  module:
+    - content_translation
+third_party_settings:
+  content_translation:
+    enabled: true
+    bundle_settings:
+      untranslatable_fields_hide: '1'
+id: menu_link_content.catalog-sidebar-certificates
+target_entity_type_id: menu_link_content
+target_bundle: catalog-sidebar-certificates
+default_langcode: site_default
+language_alterable: true

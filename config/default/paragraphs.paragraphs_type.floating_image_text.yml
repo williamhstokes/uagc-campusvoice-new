@@ -1,0 +1,10 @@
+uuid: 090dac52-58ef-4b4a-abf9-70f642e2a2bc
+langcode: en
+status: true
+dependencies: {  }
+id: floating_image_text
+label: 'Floating Image Text'
+icon_uuid: null
+icon_default: null
+description: ''
+behavior_plugins: {  }

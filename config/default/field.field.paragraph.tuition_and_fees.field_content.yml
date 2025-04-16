@@ -1,0 +1,21 @@
+uuid: 69426baf-6db6-4bb0-9a4d-c714a2155322
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_content
+    - paragraphs.paragraphs_type.tuition_and_fees
+  module:
+    - text
+id: paragraph.tuition_and_fees.field_content
+field_name: field_content
+entity_type: paragraph
+bundle: tuition_and_fees
+label: Content
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: text_long

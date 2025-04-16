@@ -1,0 +1,24 @@
+uuid: 61787da2-be3f-40e4-a8c6-dde657e3721e
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.taxonomy_term.discipline.field_old_id
+    - taxonomy.vocabulary.discipline
+  module:
+    - text
+id: taxonomy_term.discipline.default
+targetEntityType: taxonomy_term
+bundle: discipline
+mode: default
+content:
+  description:
+    type: text_default
+    label: hidden
+    settings: {  }
+    third_party_settings: {  }
+    weight: 0
+    region: content
+hidden:
+  field_old_id: true
+  langcode: true

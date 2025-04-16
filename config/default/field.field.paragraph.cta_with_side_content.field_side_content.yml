@@ -1,0 +1,21 @@
+uuid: 366c9131-bb80-4115-a09b-bea746dde183
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_side_content
+    - paragraphs.paragraphs_type.cta_with_side_content
+  module:
+    - text
+id: paragraph.cta_with_side_content.field_side_content
+field_name: field_side_content
+entity_type: paragraph
+bundle: cta_with_side_content
+label: 'Side Content'
+description: 'This content will be hidden if an image is supplied.  Once the image is removed, it will be display.'
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: text_long

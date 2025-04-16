@@ -1,0 +1,9 @@
+uuid: 26a6fcac-c433-4556-b9e8-46e98536ad08
+langcode: en
+status: true
+dependencies: {  }
+id: taxonomy_term_degree_level
+label: 'Taxonomy Term Degree Level'
+category: ''
+likert: false
+options: ''

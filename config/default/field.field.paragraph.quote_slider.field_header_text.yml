@@ -1,0 +1,19 @@
+uuid: 9e18251d-391c-43b9-a002-4c453764530e
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_header_text
+    - paragraphs.paragraphs_type.quote_slider
+id: paragraph.quote_slider.field_header_text
+field_name: field_header_text
+entity_type: paragraph
+bundle: quote_slider
+label: 'Header Text'
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

@@ -1,0 +1,23 @@
+uuid: 103439da-b297-4b08-b546-80dd0d09408f
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_rfi_in_modal
+    - paragraphs.paragraphs_type.paid_card
+id: paragraph.paid_card.field_rfi_in_modal
+field_name: field_rfi_in_modal
+entity_type: paragraph
+bundle: paid_card
+label: 'RFI In Modal'
+description: ''
+required: false
+translatable: true
+default_value:
+  -
+    value: 0
+default_value_callback: ''
+settings:
+  on_label: 'On'
+  off_label: 'Off'
+field_type: boolean

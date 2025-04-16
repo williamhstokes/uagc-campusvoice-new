@@ -1,0 +1,9 @@
+uuid: 5e4a7d8d-7d4c-4887-9b40-03c44d016c6a
+langcode: en
+status: true
+dependencies: {  }
+name: 'Degree Level'
+vid: degree_level
+description: 'Whether degree is bachelors, masters, etc.'
+weight: 0
+new_revision: false

@@ -1,0 +1,22 @@
+uuid: 60db4859-7f89-47c6-b5b6-9cf9d5dcad55
+langcode: en
+status: true
+dependencies:
+  config:
+    - node.type.zes_pages
+id: node.zes_pages.promote
+field_name: promote
+entity_type: node
+bundle: zes_pages
+label: 'Promoted to front page'
+description: ''
+required: false
+translatable: true
+default_value:
+  -
+    value: 0
+default_value_callback: ''
+settings:
+  on_label: 'On'
+  off_label: 'Off'
+field_type: boolean

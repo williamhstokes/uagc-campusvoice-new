@@ -1,0 +1,33 @@
+uuid: d76ed031-6f2d-4e85-a7ed-58220a587093
+langcode: en
+status: true
+dependencies:
+  config:
+    - core.entity_view_mode.node.teaser
+    - field.field.node.tools_page.field_disable_hztl_metatag
+    - field.field.node.tools_page.field_hztl_metadata_content
+    - field.field.node.tools_page.field_meta_tag
+    - field.field.node.tools_page.field_schemajson
+    - field.field.node.tools_page.field_summary
+    - field.field.node.tools_page.field_tool_display
+    - node.type.tools_page
+  module:
+    - user
+id: node.tools_page.teaser
+targetEntityType: node
+bundle: tools_page
+mode: teaser
+content:
+  links:
+    settings: {  }
+    third_party_settings: {  }
+    weight: 100
+    region: content
+hidden:
+  field_disable_hztl_metatag: true
+  field_hztl_metadata_content: true
+  field_meta_tag: true
+  field_schemajson: true
+  field_summary: true
+  field_tool_display: true
+  langcode: true

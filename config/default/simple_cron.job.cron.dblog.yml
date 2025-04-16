@@ -1,0 +1,14 @@
+uuid: 6d35e724-a70a-4ec7-b8ec-3b4903d46d62
+langcode: en
+status: true
+dependencies:
+  module:
+    - dblog
+id: cron.dblog
+crontab: '*/15 * * * *'
+plugin: cron
+type: dblog
+configuration: {  }
+provider: dblog
+single: false
+weight: 0

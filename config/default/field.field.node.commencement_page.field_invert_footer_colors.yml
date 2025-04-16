@@ -1,0 +1,23 @@
+uuid: f5ce9d9f-a9c1-4531-becd-4f29bcd301f2
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_invert_footer_colors
+    - node.type.commencement_page
+id: node.commencement_page.field_invert_footer_colors
+field_name: field_invert_footer_colors
+entity_type: node
+bundle: commencement_page
+label: 'Invert Footer Colors'
+description: ''
+required: false
+translatable: false
+default_value:
+  -
+    value: 0
+default_value_callback: ''
+settings:
+  on_label: 'On'
+  off_label: 'Off'
+field_type: boolean

@@ -1,0 +1,73 @@
+uuid: 871f005d-4c92-4557-ac0e-70ca91d60111
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.tools_card.field_content
+    - field.field.paragraph.tools_card.field_heading
+    - field.field.paragraph.tools_card.field_link
+    - field.field.paragraph.tools_card.field_subheader_text
+    - field.field.paragraph.tools_card.field_tools_card_color
+    - field.field.paragraph.tools_card.field_tools_card_icon
+    - paragraphs.paragraphs_type.tools_card
+  module:
+    - link
+    - text
+id: paragraph.tools_card.default
+targetEntityType: paragraph
+bundle: tools_card
+mode: default
+content:
+  field_content:
+    type: text_textarea
+    weight: 2
+    region: content
+    settings:
+      rows: 5
+      placeholder: ''
+    third_party_settings: {  }
+  field_heading:
+    type: string_textfield
+    weight: 1
+    region: content
+    settings:
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+  field_link:
+    type: link_default
+    weight: 5
+    region: content
+    settings:
+      placeholder_url: ''
+      placeholder_title: ''
+    third_party_settings: {  }
+  field_subheader_text:
+    type: string_textfield
+    weight: 3
+    region: content
+    settings:
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+  field_tools_card_color:
+    type: options_select
+    weight: 0
+    region: content
+    settings: {  }
+    third_party_settings: {  }
+  field_tools_card_icon:
+    type: options_select
+    weight: 4
+    region: content
+    settings: {  }
+    third_party_settings: {  }
+  status:
+    type: boolean_checkbox
+    weight: 6
+    region: content
+    settings:
+      display_label: true
+    third_party_settings: {  }
+hidden:
+  created: true

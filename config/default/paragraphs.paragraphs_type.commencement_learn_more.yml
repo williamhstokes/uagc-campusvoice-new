@@ -1,0 +1,10 @@
+uuid: ed66f523-aab6-4917-b9a7-ba99abf05b8d
+langcode: en
+status: true
+dependencies: {  }
+id: commencement_learn_more
+label: 'Commencement Learn More'
+icon_uuid: null
+icon_default: null
+description: ''
+behavior_plugins: {  }

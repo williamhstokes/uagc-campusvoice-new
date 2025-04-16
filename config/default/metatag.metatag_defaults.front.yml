@@ -1,0 +1,19 @@
+uuid: 847d5b9e-520c-4dd8-86c4-0b0766f0ea60
+langcode: en
+status: true
+dependencies: {  }
+_core:
+  default_config_hash: 1noCXlegCr5HFehQRF1ViXy1jhU1jZ_sNN99a8Sj5jo
+id: front
+label: 'Front page'
+tags:
+  canonical_url: '[current-page:url:absolute]'
+  og_description: '[node:summary]'
+  og_image: '[node:field_image]'
+  og_site_name: '[site:name]'
+  og_title: '[current-page:metatag:title]'
+  og_type: '[node:content-type]'
+  og_url: '[node:url]'
+  og_video: '[media:field_media_oembed_video]'
+  schema_qa_page_type: FAQPage
+  shortlink: '[site:url]'

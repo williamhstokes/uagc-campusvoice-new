@@ -1,0 +1,19 @@
+uuid: 34131734-a860-4041-9faa-00698fe7d27f
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_form_id_class
+    - node.type.article
+id: node.article.field_form_id_class
+field_name: field_form_id_class
+entity_type: node
+bundle: article
+label: 'Form ID Class'
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

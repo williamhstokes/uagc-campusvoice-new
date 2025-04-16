@@ -1,0 +1,29 @@
+uuid: 4f444e4f-56e3-4959-bc26-87db34604773
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_interest
+    - paragraphs.paragraphs_type.advisor_form_cta
+    - taxonomy.vocabulary.interest
+id: paragraph.advisor_form_cta.field_interest
+field_name: field_interest
+entity_type: paragraph
+bundle: advisor_form_cta
+label: Interest
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:taxonomy_term'
+  handler_settings:
+    target_bundles:
+      interest: interest
+    sort:
+      field: name
+      direction: asc
+    auto_create: false
+    auto_create_bundle: ''
+field_type: entity_reference

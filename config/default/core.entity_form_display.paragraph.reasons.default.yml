@@ -1,0 +1,47 @@
+uuid: c3b0b61a-9f47-46e0-a048-280f1dede0c3
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.reasons.field_content
+    - field.field.paragraph.reasons.field_heading_html
+    - field.field.paragraph.reasons.field_reasons_icon
+    - paragraphs.paragraphs_type.reasons
+  module:
+    - text
+id: paragraph.reasons.default
+targetEntityType: paragraph
+bundle: reasons
+mode: default
+content:
+  field_content:
+    type: text_textarea
+    weight: 2
+    region: content
+    settings:
+      rows: 5
+      placeholder: ''
+    third_party_settings: {  }
+  field_heading_html:
+    type: text_textarea
+    weight: 1
+    region: content
+    settings:
+      rows: 5
+      placeholder: ''
+    third_party_settings: {  }
+  field_reasons_icon:
+    type: options_select
+    weight: 0
+    region: content
+    settings: {  }
+    third_party_settings: {  }
+  status:
+    type: boolean_checkbox
+    weight: 3
+    region: content
+    settings:
+      display_label: true
+    third_party_settings: {  }
+hidden:
+  created: true

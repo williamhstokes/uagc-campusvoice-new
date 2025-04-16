@@ -1,0 +1,23 @@
+uuid: dfef144a-f6ab-4c11-baa6-b4289630951e
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_meta_tag
+    - node.type.testimonial
+  module:
+    - metatag
+id: node.testimonial.field_meta_tag
+field_name: field_meta_tag
+entity_type: node
+bundle: testimonial
+label: 'Meta Tag'
+description: ''
+required: false
+translatable: true
+default_value:
+  -
+    value: 'a:4:{s:20:"schema_article_image";s:112:"a:3:{s:5:"@type";s:11:"ImageObject";s:20:"representativeOfPage";s:4:"True";s:3:"url";s:18:"[node:field_image]";}";s:21:"schema_article_author";s:74:"a:2:{s:5:"@type";s:6:"Person";s:4:"name";s:24:"[node:field_blog_byline]";}";s:24:"schema_article_speakable";s:171:"a:3:{s:5:"@type";s:22:"SpeakableSpecification";s:5:"xpath";s:63:"/html/body/div[5]/div/main/div/div/article/div[3]/div[1]/div[1]";s:11:"cssSelector";s:13:"#main-content";}";s:24:"schema_article_publisher";s:444:"a:5:{s:5:"@type";s:23:"EducationalOrganization";s:4:"name";s:32:"The University of Global Campus ";s:3:"url";s:11:"[site:name]";s:6:"sameAs";s:198:"https://www.facebook.com/UniversityOfArizonaGlobalCampus/, https://twitter.com/UAZGlobalCampus, https://www.youtube.com/c/UniversityofArizonaGlobalCampus/, https://www.instagram.com/uazglobalcampus/";s:4:"logo";a:2:{s:5:"@type";s:11:"ImageObject";s:3:"url";s:29:"/themes/gesso/images/uagc.png";}}";}'
+default_value_callback: ''
+settings: {  }
+field_type: metatag

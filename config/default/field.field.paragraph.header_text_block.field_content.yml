@@ -1,0 +1,21 @@
+uuid: 446b09b5-972e-4d6a-bcda-455d85b6992a
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_content
+    - paragraphs.paragraphs_type.header_text_block
+  module:
+    - text
+id: paragraph.header_text_block.field_content
+field_name: field_content
+entity_type: paragraph
+bundle: header_text_block
+label: 'Content HTML'
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: text_long

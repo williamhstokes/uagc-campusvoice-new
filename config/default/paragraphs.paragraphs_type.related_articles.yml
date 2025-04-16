@@ -1,0 +1,10 @@
+uuid: f13c459e-3e57-4de0-847d-b8541b9cc0f9
+langcode: en
+status: true
+dependencies: {  }
+id: related_articles
+label: 'Related Articles'
+icon_uuid: null
+icon_default: null
+description: ''
+behavior_plugins: {  }

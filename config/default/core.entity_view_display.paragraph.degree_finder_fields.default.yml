@@ -1,0 +1,76 @@
+uuid: d9baf479-f199-4780-9cb6-2e5c5ff0fccd
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.degree_finder_fields.field_core_competences
+    - field.field.paragraph.degree_finder_fields.field_credits
+    - field.field.paragraph.degree_finder_fields.field_learning_outcomes
+    - field.field.paragraph.degree_finder_fields.field_popular_emphases
+    - field.field.paragraph.degree_finder_fields.field_potential_jobs
+    - field.field.paragraph.degree_finder_fields.field_short_overview
+    - field.field.paragraph.degree_finder_fields.field_time
+    - paragraphs.paragraphs_type.degree_finder_fields
+  module:
+    - text
+id: paragraph.degree_finder_fields.default
+targetEntityType: paragraph
+bundle: degree_finder_fields
+mode: default
+content:
+  field_core_competences:
+    type: string
+    label: hidden
+    settings:
+      link_to_entity: false
+    third_party_settings: {  }
+    weight: 5
+    region: content
+  field_credits:
+    type: string
+    label: hidden
+    settings:
+      link_to_entity: false
+    third_party_settings: {  }
+    weight: 0
+    region: content
+  field_learning_outcomes:
+    type: string
+    label: hidden
+    settings:
+      link_to_entity: false
+    third_party_settings: {  }
+    weight: 3
+    region: content
+  field_popular_emphases:
+    type: string
+    label: hidden
+    settings:
+      link_to_entity: false
+    third_party_settings: {  }
+    weight: 4
+    region: content
+  field_potential_jobs:
+    type: string
+    label: hidden
+    settings:
+      link_to_entity: false
+    third_party_settings: {  }
+    weight: 6
+    region: content
+  field_short_overview:
+    type: text_default
+    label: hidden
+    settings: {  }
+    third_party_settings: {  }
+    weight: 2
+    region: content
+  field_time:
+    type: string
+    label: hidden
+    settings:
+      link_to_entity: false
+    third_party_settings: {  }
+    weight: 1
+    region: content
+hidden: {  }

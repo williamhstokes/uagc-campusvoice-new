@@ -1,0 +1,23 @@
+uuid: c734e0a1-379e-414f-92cc-64b37384fec5
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_disable_hztl_metatag
+    - node.type.zes_pages
+id: node.zes_pages.field_disable_hztl_metatag
+field_name: field_disable_hztl_metatag
+entity_type: node
+bundle: zes_pages
+label: 'Disable HZTL Metatag'
+description: ''
+required: false
+translatable: true
+default_value:
+  -
+    value: 0
+default_value_callback: ''
+settings:
+  on_label: 'On'
+  off_label: 'Off'
+field_type: boolean

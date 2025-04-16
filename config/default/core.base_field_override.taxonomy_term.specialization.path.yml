@@ -1,0 +1,20 @@
+uuid: 28867d37-a3fa-4ad8-a083-c259b29f480e
+langcode: en
+status: true
+dependencies:
+  config:
+    - taxonomy.vocabulary.specialization
+  module:
+    - path
+id: taxonomy_term.specialization.path
+field_name: path
+entity_type: taxonomy_term
+bundle: specialization
+label: 'URL alias'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: path

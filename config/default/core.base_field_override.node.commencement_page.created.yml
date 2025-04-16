@@ -1,0 +1,18 @@
+uuid: 977a81d5-94ae-4d21-ab31-0db74fbd5a0a
+langcode: en
+status: true
+dependencies:
+  config:
+    - node.type.commencement_page
+id: node.commencement_page.created
+field_name: created
+entity_type: node
+bundle: commencement_page
+label: 'Authored on'
+description: 'The time that the node was created.'
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: created

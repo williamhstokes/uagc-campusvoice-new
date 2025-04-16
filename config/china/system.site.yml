@@ -1,0 +1,14 @@
+_core:
+  default_config_hash: yTxtFqBHnEWxQswuWvkjE8mKw2t8oKuCL1q8KnfHuGE
+langcode: zh-hant
+uuid: 15bbe11e-7fb4-437e-84f4-6f3e2cbbd89b
+name: 'UAGC | University of Arizona Global Campus'
+mail: webmaster@zovio.com
+slogan: ''
+page:
+  403: ''
+  404: ''
+  front: /node/266
+admin_compact_mode: false
+weight_select_max: 100
+default_langcode: en

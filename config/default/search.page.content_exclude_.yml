@@ -1,0 +1,18 @@
+uuid: ca3e423b-915b-49ed-8060-7c7e0eea6bc1
+langcode: en
+status: true
+dependencies:
+  module:
+    - search_exclude
+id: content_exclude_
+label: 'Content (Exclude)'
+path: nodes
+weight: 0
+plugin: search_exclude_node_search
+configuration:
+  rankings: {  }
+  excluded_bundles:
+    course: course
+    disclaimer_footnote: disclaimer_footnote
+    event: event
+    testimonial: testimonial

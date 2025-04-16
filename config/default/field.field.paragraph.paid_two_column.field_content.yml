@@ -1,0 +1,21 @@
+uuid: 03f83c53-2c21-404c-a27a-f37c68fd3d02
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_content
+    - paragraphs.paragraphs_type.paid_two_column
+  module:
+    - text
+id: paragraph.paid_two_column.field_content
+field_name: field_content
+entity_type: paragraph
+bundle: paid_two_column
+label: 'Paid Two Column Content'
+description: ''
+required: true
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: text_long

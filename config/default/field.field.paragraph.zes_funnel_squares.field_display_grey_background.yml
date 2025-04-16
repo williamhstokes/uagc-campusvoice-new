@@ -1,0 +1,23 @@
+uuid: 60169e62-7747-4139-a33c-018b1fc56aac
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_display_grey_background
+    - paragraphs.paragraphs_type.zes_funnel_squares
+id: paragraph.zes_funnel_squares.field_display_grey_background
+field_name: field_display_grey_background
+entity_type: paragraph
+bundle: zes_funnel_squares
+label: 'Display Grey Background'
+description: ''
+required: false
+translatable: true
+default_value:
+  -
+    value: 0
+default_value_callback: ''
+settings:
+  on_label: 'On'
+  off_label: 'Off'
+field_type: boolean

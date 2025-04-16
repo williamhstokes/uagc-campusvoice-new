@@ -1,0 +1,21 @@
+uuid: 705547f0-33a5-454d-8d57-dfe8bc4d5bc5
+langcode: en
+status: false
+dependencies:
+  module:
+    - search
+  theme:
+    - uagc
+id: searchform
+theme: uagc
+region: content
+weight: -1
+provider: null
+plugin: search_form_block
+settings:
+  id: search_form_block
+  label: 'Search form'
+  label_display: visible
+  provider: search
+  page_id: ''
+visibility: {  }

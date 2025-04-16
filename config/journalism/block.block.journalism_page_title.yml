@@ -1,0 +1,20 @@
+uuid: aa11b865-f27c-46cb-b325-8a65990e2a81
+langcode: en
+status: false
+dependencies:
+  theme:
+    - journalism
+_core:
+  default_config_hash: 7rR9chwXvdM2H8OYMAYx9Zj3GGlPMrZp_M3ZA4thYTk
+id: journalism_page_title
+theme: journalism
+region: content
+weight: -9
+provider: null
+plugin: page_title_block
+settings:
+  id: page_title_block
+  label: 'Page title'
+  label_display: '0'
+  provider: core
+visibility: {  }

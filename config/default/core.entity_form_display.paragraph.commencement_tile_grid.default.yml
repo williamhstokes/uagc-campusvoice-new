@@ -1,0 +1,35 @@
+uuid: 3ae8203a-433e-4d3d-8e0d-aa7fc6041a53
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.commencement_tile_grid.field_grid_items
+    - paragraphs.paragraphs_type.commencement_tile_grid
+  module:
+    - paragraphs
+id: paragraph.commencement_tile_grid.default
+targetEntityType: paragraph
+bundle: commencement_tile_grid
+mode: default
+content:
+  field_grid_items:
+    type: entity_reference_paragraphs
+    weight: 0
+    region: content
+    settings:
+      title: Paragraph
+      title_plural: Paragraphs
+      edit_mode: open
+      add_mode: dropdown
+      form_display_mode: default
+      default_paragraph_type: ''
+    third_party_settings: {  }
+  status:
+    type: boolean_checkbox
+    weight: 1
+    region: content
+    settings:
+      display_label: true
+    third_party_settings: {  }
+hidden:
+  created: true

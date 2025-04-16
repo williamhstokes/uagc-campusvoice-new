@@ -1,0 +1,20 @@
+uuid: acf0e1f1-435e-4625-a0b7-c4adbd6b3c05
+langcode: en
+status: true
+dependencies:
+  config:
+    - taxonomy.vocabulary.disclosure_category
+  module:
+    - text
+id: taxonomy_term.disclosure_category.description
+field_name: description
+entity_type: taxonomy_term
+bundle: disclosure_category
+label: Description
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: text_long

@@ -1,0 +1,135 @@
+uuid: f8a235f0-5357-4b56-8e1e-855f3b8f4e7f
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.zes_partner_divider.field_content
+    - field.field.paragraph.zes_partner_divider.field_cta
+    - field.field.paragraph.zes_partner_divider.field_cta_link
+    - field.field.paragraph.zes_partner_divider.field_dark_blue_background
+    - field.field.paragraph.zes_partner_divider.field_display_grey_background
+    - field.field.paragraph.zes_partner_divider.field_heading_html
+    - field.field.paragraph.zes_partner_divider.field_logo_upload
+    - field.field.paragraph.zes_partner_divider.field_navy_red_heading
+    - field.field.paragraph.zes_partner_divider.field_red_button
+    - field.field.paragraph.zes_partner_divider.field_reduce_font_size
+    - field.field.paragraph.zes_partner_divider.field_rfi_in_modal
+    - paragraphs.paragraphs_type.zes_partner_divider
+  module:
+    - link
+    - media_library
+    - paragraphs
+    - text
+id: paragraph.zes_partner_divider.default
+targetEntityType: paragraph
+bundle: zes_partner_divider
+mode: default
+content:
+  field_bg_class:
+    type: options_select
+    weight: 30
+    region: content
+    settings: {  }
+    third_party_settings: {  }
+  field_content:
+    type: text_textarea
+    weight: 5
+    region: content
+    settings:
+      rows: 5
+      placeholder: ''
+    third_party_settings: {  }
+  field_cta:
+    type: link_default
+    weight: 6
+    region: content
+    settings:
+      placeholder_url: ''
+      placeholder_title: ''
+    third_party_settings: {  }
+  field_cta_link:
+    type: link_default
+    weight: 7
+    region: content
+    settings:
+      placeholder_url: ''
+      placeholder_title: ''
+    third_party_settings: {  }
+  field_dark_blue_background:
+    type: boolean_checkbox
+    weight: 1
+    region: content
+    settings:
+      display_label: true
+    third_party_settings: {  }
+  field_display_grey_background:
+    type: boolean_checkbox
+    weight: 0
+    region: content
+    settings:
+      display_label: true
+    third_party_settings: {  }
+  field_jumplink_label:
+    type: text_textfield
+    weight: 30
+    region: content
+    settings:
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+  field_logo_upload:
+    type: media_library_widget
+    weight: 2
+    region: content
+    settings:
+      media_types: {  }
+    third_party_settings: {  }
+  field_navy_red_heading:
+    type: entity_reference_paragraphs
+    weight: 3
+    region: content
+    settings:
+      title: Paragraph
+      title_plural: Paragraphs
+      edit_mode: open
+      add_mode: dropdown
+      form_display_mode: default
+      default_paragraph_type: navy_blue_heading
+    third_party_settings: {  }
+  field_red_button:
+    type: boolean_checkbox
+    weight: 31
+    region: content
+    settings:
+      display_label: true
+    third_party_settings: {  }
+  field_reduce_font_size:
+    type: boolean_checkbox
+    weight: 4
+    region: content
+    settings:
+      display_label: true
+    third_party_settings: {  }
+  field_remove_padding:
+    type: options_select
+    weight: 30
+    region: content
+    settings: {  }
+    third_party_settings: {  }
+  field_rfi_in_modal:
+    type: boolean_checkbox
+    weight: 1
+    region: content
+    settings:
+      display_label: true
+    third_party_settings: {  }
+  status:
+    type: boolean_checkbox
+    weight: 4
+    region: content
+    settings:
+      display_label: true
+    third_party_settings: {  }
+hidden:
+  created: true
+  field_heading_html: true

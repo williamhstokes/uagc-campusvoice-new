@@ -1,0 +1,18 @@
+uuid: ba1d36b7-d5b0-4538-b64c-c7c77eede33e
+langcode: zh-hant
+status: true
+dependencies:
+  config:
+    - block_content.type.no_results
+  module:
+    - content_translation
+third_party_settings:
+  content_translation:
+    enabled: false
+    bundle_settings:
+      untranslatable_fields_hide: '0'
+id: block_content.no_results
+target_entity_type_id: block_content
+target_bundle: no_results
+default_langcode: site_default
+language_alterable: false

@@ -1,0 +1,21 @@
+uuid: 45e7ca74-89dc-4aea-9da6-022c11447ccc
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_center_header
+    - paragraphs.paragraphs_type.paid_two_column_plain
+id: paragraph.paid_two_column_plain.field_center_header
+field_name: field_center_header
+entity_type: paragraph
+bundle: paid_two_column_plain
+label: 'Center Header'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  on_label: 'On'
+  off_label: 'Off'
+field_type: boolean

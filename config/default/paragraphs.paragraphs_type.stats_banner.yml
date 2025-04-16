@@ -1,0 +1,10 @@
+uuid: de6c0def-9a77-463f-b90f-29fd186dda29
+langcode: en
+status: true
+dependencies: {  }
+id: stats_banner
+label: 'Stats Banner'
+icon_uuid: null
+icon_default: null
+description: ''
+behavior_plugins: {  }

@@ -1,0 +1,11 @@
+uuid: 89a4e335-7765-4122-ba92-34bf7d97fb3c
+langcode: en
+status: true
+dependencies:
+  module:
+    - node
+id: node.success_grid
+label: 'Success Grid'
+description: ''
+targetEntityType: node
+cache: true

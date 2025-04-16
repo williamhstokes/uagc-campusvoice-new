@@ -1,0 +1,19 @@
+uuid: 4e35980d-d5ed-4086-b45b-1eafd0b5524c
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_popular_emphases
+    - paragraphs.paragraphs_type.degree_finder_fields
+id: paragraph.degree_finder_fields.field_popular_emphases
+field_name: field_popular_emphases
+entity_type: paragraph
+bundle: degree_finder_fields
+label: 'Popular Emphases'
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

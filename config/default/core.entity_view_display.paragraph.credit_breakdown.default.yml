@@ -1,0 +1,48 @@
+uuid: bd9da78f-8db8-4839-8290-a0b8fff13a2a
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.credit_breakdown.field_electives
+    - field.field.paragraph.credit_breakdown.field_general_education_credits
+    - field.field.paragraph.credit_breakdown.field_major_requirements
+    - field.field.paragraph.credit_breakdown.field_total
+    - paragraphs.paragraphs_type.credit_breakdown
+id: paragraph.credit_breakdown.default
+targetEntityType: paragraph
+bundle: credit_breakdown
+mode: default
+content:
+  field_electives:
+    type: string
+    label: hidden
+    settings:
+      link_to_entity: false
+    third_party_settings: {  }
+    weight: 2
+    region: content
+  field_general_education_credits:
+    type: string
+    label: hidden
+    settings:
+      link_to_entity: false
+    third_party_settings: {  }
+    weight: 0
+    region: content
+  field_major_requirements:
+    type: string
+    label: hidden
+    settings:
+      link_to_entity: false
+    third_party_settings: {  }
+    weight: 1
+    region: content
+  field_total:
+    type: string
+    label: hidden
+    settings:
+      link_to_entity: false
+    third_party_settings: {  }
+    weight: 3
+    region: content
+hidden: {  }

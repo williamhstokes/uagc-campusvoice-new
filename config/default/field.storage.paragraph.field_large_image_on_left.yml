@@ -1,0 +1,18 @@
+uuid: b1b1facf-03d2-4743-ad03-ef2331c91f87
+langcode: en
+status: true
+dependencies:
+  module:
+    - paragraphs
+id: paragraph.field_large_image_on_left
+field_name: field_large_image_on_left
+entity_type: paragraph
+type: boolean
+settings: {  }
+module: core
+locked: false
+cardinality: 1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

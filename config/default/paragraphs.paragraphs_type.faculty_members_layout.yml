@@ -1,0 +1,10 @@
+uuid: a6da42c6-956c-42d1-8aa2-281f45ec539c
+langcode: en
+status: true
+dependencies: {  }
+id: faculty_members_layout
+label: 'Faculty Members Layout'
+icon_uuid: null
+icon_default: null
+description: ''
+behavior_plugins: {  }

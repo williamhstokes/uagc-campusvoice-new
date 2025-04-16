@@ -1,0 +1,10 @@
+uuid: 1e9779c4-8426-4ee4-b23e-61065f32da54
+langcode: en
+status: true
+dependencies: {  }
+id: commencement_2_column_content
+label: 'Commencement 2 Column Content'
+icon_uuid: null
+icon_default: null
+description: ''
+behavior_plugins: {  }

@@ -1,0 +1,9 @@
+uuid: 04b69f9c-6faf-4f53-bd6f-ede83dac5b76
+langcode: en
+status: true
+dependencies: {  }
+name: Level
+vid: level
+description: 'Degree level'
+weight: 0
+new_revision: false

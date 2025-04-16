@@ -1,0 +1,20 @@
+uuid: 458675ce-f8a1-46df-82e6-61f8b2a8e924
+langcode: en
+status: true
+dependencies:
+  module:
+    - node
+id: node.field_degree_lead_id
+field_name: field_degree_lead_id
+entity_type: node
+type: integer
+settings:
+  unsigned: false
+  size: normal
+module: core
+locked: false
+cardinality: 1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

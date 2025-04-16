@@ -1,0 +1,8 @@
+uuid: d03e239e-28d1-45a5-a2e7-8154ef102f6d
+langcode: en
+status: true
+dependencies: {  }
+id: catalog-sidebar-introduction
+label: 'Catalog Sidebar Introduction'
+description: ''
+locked: false

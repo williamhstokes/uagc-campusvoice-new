@@ -1,0 +1,18 @@
+uuid: 77f21c0e-ba9c-494d-8d60-c420cbca4d4d
+langcode: zh-hant
+status: true
+dependencies:
+  config:
+    - node.type.catalog
+  module:
+    - content_translation
+third_party_settings:
+  content_translation:
+    enabled: false
+    bundle_settings:
+      untranslatable_fields_hide: '1'
+id: node.catalog
+target_entity_type_id: node
+target_bundle: catalog
+default_langcode: site_default
+language_alterable: false

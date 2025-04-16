@@ -1,0 +1,10 @@
+uuid: 2902779a-e6c1-43d3-b003-e4d7fe4ba57f
+langcode: en
+status: true
+dependencies: {  }
+id: sidebar_background
+label: 'Sidebar Background'
+icon_uuid: null
+icon_default: null
+description: ''
+behavior_plugins: {  }

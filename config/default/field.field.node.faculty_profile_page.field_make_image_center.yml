@@ -1,0 +1,21 @@
+uuid: bf371d7a-9067-4b7d-bd27-10719a4491fa
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_make_image_center
+    - node.type.faculty_profile_page
+id: node.faculty_profile_page.field_make_image_center
+field_name: field_make_image_center
+entity_type: node
+bundle: faculty_profile_page
+label: 'Make Image Center'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  on_label: 'True'
+  off_label: 'False'
+field_type: boolean

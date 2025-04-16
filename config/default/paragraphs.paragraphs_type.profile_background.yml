@@ -1,0 +1,10 @@
+uuid: 7471fb83-6ff0-4c85-ad77-9a62d075e159
+langcode: en
+status: true
+dependencies: {  }
+id: profile_background
+label: 'Profile Background'
+icon_uuid: null
+icon_default: null
+description: ''
+behavior_plugins: {  }

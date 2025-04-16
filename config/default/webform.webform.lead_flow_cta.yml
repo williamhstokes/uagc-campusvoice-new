@@ -1,0 +1,398 @@
+uuid: 4495b589-e5fa-47f1-97af-2d5e0ef2d91d
+langcode: en
+status: open
+dependencies:
+  module:
+    - uagc_module
+weight: 0
+open: null
+close: null
+uid: 1
+template: false
+archive: false
+id: lead_flow_cta
+title: 'Lead Flow CTA'
+description: ''
+categories: {  }
+elements: |-
+  interest_information:
+    '#type': container
+    '#title': Interest
+    '#title_display': invisible
+    state:
+      '#type': select
+      '#title': State
+      '#options': taxonomy_term_state
+      '#required': true
+    college_of_interest:
+      '#type': select
+      '#title': 'Area of Interest'
+      '#options': taxonomy_term_interest
+      '#required': true
+    clientdegreeid:
+      '#type': select
+      '#title': 'Select Your Degree'
+      '#options': degree_lead_ids
+      '#required': true
+    registerednurse:
+      '#type': radios
+      '#title': 'Are you currently a licensed RN?'
+      '#title_display': before
+      '#options': yes_no
+      '#options_display': side_by_side
+      '#states':
+        required:
+          ':input[name="clientdegreeid"]':
+            value: '1818'
+      '#default_value': 'Yes'
+    registerednurse_validation_message_container:
+      '#type': container
+      '#attributes':
+        class:
+          - 'form-item validation-message validation-message--error js-registerednurse-validation-message'
+      registerednurse_validation_message:
+        '#type': processed_text
+        '#format': full_html
+        '#text': |
+          <p>This program requires you to be a current licensed registered nurse. Please check out other programs to reach your education goals such as the BA in Health and Wellness.</p>
+  actions:
+    '#type': webform_actions
+    '#title': 'Submit button(s)'
+    '#submit__label': Submit
+  marketing:
+    '#type': container
+    '#title': Marketing
+    '#title_display': invisible
+    referrer:
+      '#type': hidden
+    originpage:
+      '#type': hidden
+    sourceid:
+      '#type': hidden
+      '#title': sourceid
+      '#default_value': ADE219
+    clientdocumentid:
+      '#type': hidden
+      '#title': clientdocumentid
+    revisionid:
+      '#type': hidden
+      '#title': revisionid
+    weblandingurl:
+      '#type': hidden
+      '#title': weblandingurl
+    unique_lead_id:
+      '#type': hidden
+      '#title': 'Unique Lead ID'
+    programid:
+      '#type': hidden
+      '#title': 'Salesforce Program ID'
+css: ''
+javascript: ''
+settings:
+  ajax: false
+  ajax_scroll_top: form
+  ajax_progress_type: ''
+  ajax_effect: ''
+  ajax_speed: null
+  page: true
+  page_submit_path: ''
+  page_confirm_path: ''
+  page_theme_name: ''
+  form_title: source_entity_webform
+  form_submit_once: false
+  form_open_message: ''
+  form_close_message: ''
+  form_exception_message: ''
+  form_previous_submissions: true
+  form_confidential: false
+  form_confidential_message: ''
+  form_disable_remote_addr: false
+  form_convert_anonymous: false
+  form_prepopulate: true
+  form_prepopulate_source_entity: false
+  form_prepopulate_source_entity_required: false
+  form_prepopulate_source_entity_type: ''
+  form_unsaved: false
+  form_disable_back: false
+  form_submit_back: false
+  form_disable_autocomplete: false
+  form_novalidate: false
+  form_disable_inline_errors: false
+  form_required: false
+  form_autofocus: false
+  form_details_toggle: false
+  form_reset: false
+  form_access_denied: default
+  form_access_denied_title: ''
+  form_access_denied_message: ''
+  form_access_denied_attributes: {  }
+  form_file_limit: ''
+  form_attributes: {  }
+  form_method: ''
+  form_action: ''
+  share: false
+  share_node: false
+  share_theme_name: ''
+  share_title: true
+  share_page_body_attributes: {  }
+  submission_label: ''
+  submission_exception_message: ''
+  submission_locked_message: ''
+  submission_log: false
+  submission_excluded_elements: {  }
+  submission_exclude_empty: false
+  submission_exclude_empty_checkbox: false
+  submission_views: {  }
+  submission_views_replace: {  }
+  submission_user_columns: {  }
+  submission_user_duplicate: false
+  submission_access_denied: default
+  submission_access_denied_title: ''
+  submission_access_denied_message: ''
+  submission_access_denied_attributes: {  }
+  previous_submission_message: ''
+  previous_submissions_message: ''
+  autofill: false
+  autofill_message: ''
+  autofill_excluded_elements: {  }
+  wizard_progress_bar: true
+  wizard_progress_pages: false
+  wizard_progress_percentage: false
+  wizard_progress_link: false
+  wizard_progress_states: false
+  wizard_start_label: ''
+  wizard_preview_link: false
+  wizard_confirmation: true
+  wizard_confirmation_label: ''
+  wizard_auto_forward: true
+  wizard_auto_forward_hide_next_button: false
+  wizard_keyboard: true
+  wizard_track: ''
+  wizard_prev_button_label: ''
+  wizard_next_button_label: ''
+  wizard_toggle: true
+  wizard_toggle_show_label: ''
+  wizard_toggle_hide_label: ''
+  wizard_page_type: container
+  wizard_page_title_tag: h2
+  preview: 0
+  preview_label: ''
+  preview_title: ''
+  preview_message: ''
+  preview_attributes: {  }
+  preview_excluded_elements: {  }
+  preview_exclude_empty: true
+  preview_exclude_empty_checkbox: false
+  draft: none
+  draft_multiple: false
+  draft_auto_save: false
+  draft_saved_message: ''
+  draft_loaded_message: ''
+  draft_pending_single_message: ''
+  draft_pending_multiple_message: ''
+  confirmation_type: url
+  confirmation_url: /request-information
+  confirmation_title: ''
+  confirmation_message: ''
+  confirmation_attributes: {  }
+  confirmation_back: true
+  confirmation_back_label: ''
+  confirmation_back_attributes: {  }
+  confirmation_exclude_query: false
+  confirmation_exclude_token: false
+  confirmation_update: false
+  limit_total: null
+  limit_total_interval: null
+  limit_total_message: ''
+  limit_total_unique: false
+  limit_user: null
+  limit_user_interval: null
+  limit_user_message: ''
+  limit_user_unique: false
+  entity_limit_total: null
+  entity_limit_total_interval: null
+  entity_limit_user: null
+  entity_limit_user_interval: null
+  purge: none
+  purge_days: null
+  results_disabled: false
+  results_disabled_ignore: false
+  results_customize: false
+  token_view: false
+  token_update: false
+  token_delete: false
+  serial_disabled: false
+access:
+  create:
+    roles:
+      - anonymous
+      - authenticated
+    users: {  }
+    permissions: {  }
+  view_any:
+    roles: {  }
+    users: {  }
+    permissions: {  }
+  update_any:
+    roles: {  }
+    users: {  }
+    permissions: {  }
+  delete_any:
+    roles: {  }
+    users: {  }
+    permissions: {  }
+  purge_any:
+    roles: {  }
+    users: {  }
+    permissions: {  }
+  view_own:
+    roles: {  }
+    users: {  }
+    permissions: {  }
+  update_own:
+    roles: {  }
+    users: {  }
+    permissions: {  }
+  delete_own:
+    roles: {  }
+    users: {  }
+    permissions: {  }
+  administer:
+    roles: {  }
+    users: {  }
+    permissions: {  }
+  test:
+    roles: {  }
+    users: {  }
+    permissions: {  }
+  configuration:
+    roles: {  }
+    users: {  }
+    permissions: {  }
+handlers:
+  lead_flow_system_short:
+    id: lfs_short
+    handler_id: null
+    label: 'Lead Flow System (Short)'
+    notes: ''
+    status: true
+    conditions: {  }
+    weight: -50
+    settings:
+      id: lfs_short
+      handler_id: null
+      label: 'Lead Flow System (Short)'
+      notes: ''
+      status: true
+      conditions: {  }
+      weight: null
+      settings:
+        id: lfs_short
+        handler_id: null
+        label: 'Lead Flow System (Short)'
+        notes: ''
+        status: true
+        conditions: {  }
+        weight: null
+        settings:
+          id: lfs_short
+          handler_id: null
+          label: 'Lead Flow System (Short)'
+          notes: ''
+          status: true
+          conditions: {  }
+          weight: null
+          settings:
+            id: lfs_short
+            handler_id: null
+            label: 'Lead Flow System (Short)'
+            notes: ''
+            status: true
+            conditions: {  }
+            weight: null
+            settings:
+              id: lfs_short
+              handler_id: null
+              label: 'Lead Flow System (Short)'
+              notes: ''
+              status: true
+              conditions: {  }
+              weight: null
+              settings:
+                id: lfs_short
+                handler_id: null
+                label: 'Lead Flow System (Short)'
+                notes: ''
+                status: true
+                conditions: {  }
+                weight: null
+                settings:
+                  id: lfs_short
+                  handler_id: null
+                  label: 'Lead Flow System (Short)'
+                  notes: ''
+                  status: true
+                  conditions: {  }
+                  weight: null
+                  settings:
+                    id: lfs_short
+                    handler_id: null
+                    label: 'Lead Flow System (Short)'
+                    notes: ''
+                    status: true
+                    conditions: {  }
+                    weight: null
+                    settings:
+                      id: lfs_short
+                      label: 'Lead Flow System (Short)'
+                      notes: ''
+                      handler_id: null
+                      status: 1
+                      conditions: {  }
+                      weight: ''
+                      settings:
+                        id: lfs_short
+                        label: 'Lead Flow System (Short)'
+                        notes: ''
+                        handler_id: null
+                        status: 1
+                        conditions: {  }
+                        weight: ''
+                        settings:
+                          id: lfs_short
+                          handler_id: null
+                          label: 'Lead Flow System (Short)'
+                          notes: ''
+                          status: true
+                          conditions: {  }
+                          weight: null
+                          settings:
+                            id: lfs_short
+                            label: 'Lead Flow System (Short)'
+                            notes: ''
+                            handler_id: null
+                            status: true
+                            conditions: {  }
+                            weight: -50
+                            settings:
+                              id: lfs_short
+                              label: 'Lead Flow System (Short)'
+                              notes: ''
+                              handler_id: lead_flow_system_short
+                              status: true
+                              conditions: {  }
+                              weight: 0
+                              settings: {  }
+  second_lead_flow_system:
+    id: second-lfs
+    handler_id: second_lead_flow_system
+    label: 'Second Lead Flow System'
+    notes: ''
+    status: true
+    conditions: {  }
+    weight: 0
+    settings:
+      url: 'https://apim.workato.com/environmentt528704052/lead-api-v2-intake-v1/uagc-edusite-intake'
+      debug: 0
+      header: "{\r\n    \"API-Token\": \"d9d87751db7dc2304709edb3abac254e7b110a4d4712719f1e291f7039a4f572\"\r\n}"
+variants: {  }

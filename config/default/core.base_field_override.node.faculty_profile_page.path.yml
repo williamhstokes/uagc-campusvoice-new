@@ -1,0 +1,20 @@
+uuid: c9040318-e018-428f-8c7e-ad8ece1d158b
+langcode: en
+status: true
+dependencies:
+  config:
+    - node.type.faculty_profile_page
+  module:
+    - path
+id: node.faculty_profile_page.path
+field_name: path
+entity_type: node
+bundle: faculty_profile_page
+label: 'URL alias'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: path

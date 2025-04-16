@@ -1,0 +1,18 @@
+uuid: f04141c2-bd37-4d64-86e1-1961b7a8b421
+langcode: en
+status: true
+dependencies:
+  config:
+    - taxonomy.vocabulary.emphasis
+id: taxonomy_term.emphasis.name
+field_name: name
+entity_type: taxonomy_term
+bundle: emphasis
+label: Name
+description: ''
+required: true
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

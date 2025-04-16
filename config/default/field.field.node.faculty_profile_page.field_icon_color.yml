@@ -1,0 +1,21 @@
+uuid: 7eb8349d-e0ce-4942-adf6-35fa620b2ad2
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_icon_color
+    - node.type.faculty_profile_page
+  module:
+    - options
+id: node.faculty_profile_page.field_icon_color
+field_name: field_icon_color
+entity_type: node
+bundle: faculty_profile_page
+label: 'Icon Color'
+description: 'Any icon or line that may appear in the body region of this page will be this color.'
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: list_string

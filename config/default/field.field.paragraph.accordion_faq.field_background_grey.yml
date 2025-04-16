@@ -1,0 +1,23 @@
+uuid: 3602b91d-1dd0-4f4b-be69-5911d8de030f
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_background_grey
+    - paragraphs.paragraphs_type.accordion_faq
+id: paragraph.accordion_faq.field_background_grey
+field_name: field_background_grey
+entity_type: paragraph
+bundle: accordion_faq
+label: 'Background Grey'
+description: ''
+required: false
+translatable: true
+default_value:
+  -
+    value: 0
+default_value_callback: ''
+settings:
+  on_label: 'On'
+  off_label: 'Off'
+field_type: boolean

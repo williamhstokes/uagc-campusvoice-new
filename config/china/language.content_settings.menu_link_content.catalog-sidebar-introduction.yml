@@ -1,0 +1,18 @@
+uuid: 79550929-c2cd-4eb7-b953-3daccd42f7dc
+langcode: zh-hant
+status: true
+dependencies:
+  config:
+    - system.menu.catalog-sidebar-introduction
+  module:
+    - content_translation
+third_party_settings:
+  content_translation:
+    enabled: true
+    bundle_settings:
+      untranslatable_fields_hide: '1'
+id: menu_link_content.catalog-sidebar-introduction
+target_entity_type_id: menu_link_content
+target_bundle: catalog-sidebar-introduction
+default_langcode: site_default
+language_alterable: true

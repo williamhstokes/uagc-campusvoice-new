@@ -1,0 +1,19 @@
+uuid: 8234dd3e-1bae-45e3-b6a1-647492fe3896
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_subheading
+    - paragraphs.paragraphs_type.hero_no_image
+id: paragraph.hero_no_image.field_subheading
+field_name: field_subheading
+entity_type: paragraph
+bundle: hero_no_image
+label: Subheading
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

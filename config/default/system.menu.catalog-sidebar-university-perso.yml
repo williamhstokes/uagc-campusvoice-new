@@ -1,0 +1,8 @@
+uuid: cef70ded-1038-4cd0-b339-2433be7ea51b
+langcode: en
+status: true
+dependencies: {  }
+id: catalog-sidebar-university-perso
+label: 'Catalog Sidebar University Personnel'
+description: ''
+locked: false

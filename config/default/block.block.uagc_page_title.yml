@@ -1,0 +1,20 @@
+uuid: 4b24d26c-c93c-42a5-b842-850df278ab72
+langcode: en
+status: false
+dependencies:
+  theme:
+    - uagc
+_core:
+  default_config_hash: 7rR9chwXvdM2H8OYMAYx9Zj3GGlPMrZp_M3ZA4thYTk
+id: uagc_page_title
+theme: uagc
+region: content
+weight: -9
+provider: null
+plugin: page_title_block
+settings:
+  id: page_title_block
+  label: 'Page title'
+  label_display: '0'
+  provider: core
+visibility: {  }

@@ -1,0 +1,23 @@
+uuid: de647a99-20f0-4406-8649-5fce72ca6825
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_add_bottom_spacer
+    - paragraphs.paragraphs_type.hero_no_image
+id: paragraph.hero_no_image.field_add_bottom_spacer
+field_name: field_add_bottom_spacer
+entity_type: paragraph
+bundle: hero_no_image
+label: 'Add Bottom Spacer'
+description: 'Adds a padding below red heading box'
+required: false
+translatable: true
+default_value:
+  -
+    value: 0
+default_value_callback: ''
+settings:
+  on_label: 'On'
+  off_label: 'Off'
+field_type: boolean

@@ -1,0 +1,10 @@
+uuid: 87d0457f-1743-48bb-b623-b70d1251d2f5
+langcode: en
+status: true
+dependencies: {  }
+id: featured_posts
+label: 'Featured Posts'
+icon_uuid: null
+icon_default: null
+description: ''
+behavior_plugins: {  }

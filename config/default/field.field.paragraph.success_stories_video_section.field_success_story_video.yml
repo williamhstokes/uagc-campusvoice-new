@@ -1,0 +1,49 @@
+uuid: 3179e27a-8748-4ee6-9aad-29171203129f
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_success_story_video
+    - paragraphs.paragraphs_type.success_stories_video_section
+    - paragraphs.paragraphs_type.success_story_profile_video
+  module:
+    - entity_reference_revisions
+id: paragraph.success_stories_video_section.field_success_story_video
+field_name: field_success_story_video
+entity_type: paragraph
+bundle: success_stories_video_section
+label: 'Success Story Video'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:paragraph'
+  handler_settings:
+    target_bundles:
+      success_story_profile_video: success_story_profile_video
+    negate: 0
+    target_bundles_drag_drop:
+      featured_posts:
+        weight: 9
+        enabled: false
+      success_stories_profile_header:
+        weight: 10
+        enabled: false
+      success_stories_profile_header_d:
+        weight: 11
+        enabled: false
+      success_stories_sidebar_quote:
+        weight: 12
+        enabled: false
+      success_stories_video_section:
+        weight: 13
+        enabled: false
+      success_story_profile_video:
+        weight: 8
+        enabled: true
+      wysiwyg_paragraph:
+        weight: 14
+        enabled: false
+field_type: entity_reference_revisions

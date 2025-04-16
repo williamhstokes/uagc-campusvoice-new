@@ -1,0 +1,21 @@
+uuid: c6dcd54b-8329-4a51-b858-bfd10c053f5c
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_heading_html
+    - paragraphs.paragraphs_type.countdown_banner_date_text
+  module:
+    - text
+id: paragraph.countdown_banner_date_text.field_heading_html
+field_name: field_heading_html
+entity_type: paragraph
+bundle: countdown_banner_date_text
+label: 'Card Countdown Text'
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: text_long

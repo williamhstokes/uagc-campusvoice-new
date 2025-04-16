@@ -1,0 +1,23 @@
+uuid: 2bd90839-27b8-4e1a-bd1a-ed753d6d37fd
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_left_align_content
+    - paragraphs.paragraphs_type.image_card_layout
+id: paragraph.image_card_layout.field_left_align_content
+field_name: field_left_align_content
+entity_type: paragraph
+bundle: image_card_layout
+label: 'Left Align Cards'
+description: 'If used, the last row of cards will be left aligned'
+required: false
+translatable: true
+default_value:
+  -
+    value: 0
+default_value_callback: ''
+settings:
+  on_label: 'On'
+  off_label: 'Off'
+field_type: boolean

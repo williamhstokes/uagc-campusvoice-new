@@ -1,0 +1,28 @@
+uuid: b04cc235-8346-4e03-a811-0d35605c7e06
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.rfi_one_step_for_edu_pages.field_navy_red_heading
+    - field.field.paragraph.rfi_one_step_for_edu_pages.field_two_step
+    - field.field.paragraph.rfi_one_step_for_edu_pages.field_white_background
+    - paragraphs.paragraphs_type.rfi_one_step_for_edu_pages
+  module:
+    - entity_reference_revisions
+id: paragraph.rfi_one_step_for_edu_pages.default
+targetEntityType: paragraph
+bundle: rfi_one_step_for_edu_pages
+mode: default
+content:
+  field_navy_red_heading:
+    type: entity_reference_revisions_entity_view
+    label: hidden
+    settings:
+      view_mode: default
+      link: ''
+    third_party_settings: {  }
+    weight: 0
+    region: content
+hidden:
+  field_two_step: true
+  field_white_background: true

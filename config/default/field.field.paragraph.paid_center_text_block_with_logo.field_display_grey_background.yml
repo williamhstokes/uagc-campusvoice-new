@@ -1,0 +1,23 @@
+uuid: 2f044b67-8941-426e-8b40-e437980f8051
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_display_grey_background
+    - paragraphs.paragraphs_type.paid_center_text_block_with_logo
+id: paragraph.paid_center_text_block_with_logo.field_display_grey_background
+field_name: field_display_grey_background
+entity_type: paragraph
+bundle: paid_center_text_block_with_logo
+label: 'Display Grey Background'
+description: ''
+required: false
+translatable: true
+default_value:
+  -
+    value: 0
+default_value_callback: ''
+settings:
+  on_label: 'On'
+  off_label: 'Off'
+field_type: boolean

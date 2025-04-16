@@ -1,0 +1,23 @@
+uuid: f83fba6b-6a04-4e5f-b7c4-3eda1a74d5ef
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_icon_option
+    - paragraphs.paragraphs_type.commencement_learn_more
+id: paragraph.commencement_learn_more.field_icon_option
+field_name: field_icon_option
+entity_type: paragraph
+bundle: commencement_learn_more
+label: 'Icon Option'
+description: ''
+required: false
+translatable: true
+default_value:
+  -
+    value: 0
+default_value_callback: ''
+settings:
+  on_label: 'Red Line'
+  off_label: 'Graduation Cap'
+field_type: boolean

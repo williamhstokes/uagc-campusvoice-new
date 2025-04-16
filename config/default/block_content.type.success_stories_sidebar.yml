@@ -1,0 +1,8 @@
+uuid: 0703cc05-03d2-4f64-8cfa-29a9c20adf25
+langcode: en
+status: true
+dependencies: {  }
+id: success_stories_sidebar
+label: 'Success Stories Sidebar'
+revision: false
+description: ''

@@ -1,0 +1,22 @@
+uuid: ab6a4679-fa2e-4b03-b219-e258d18db415
+langcode: en
+status: true
+dependencies:
+  config:
+    - taxonomy.vocabulary.college
+id: taxonomy_term.college.status
+field_name: status
+entity_type: taxonomy_term
+bundle: college
+label: Published
+description: ''
+required: false
+translatable: false
+default_value:
+  -
+    value: 1
+default_value_callback: ''
+settings:
+  on_label: 'On'
+  off_label: 'Off'
+field_type: boolean

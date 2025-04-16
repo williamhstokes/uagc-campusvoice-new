@@ -1,0 +1,29 @@
+uuid: 62ec78c2-081a-4648-9ac4-4b8ffe6b46b8
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_degrees
+    - node.type.degree
+    - node.type.paid_landing_page
+id: node.paid_landing_page.field_degrees
+field_name: field_degrees
+entity_type: node
+bundle: paid_landing_page
+label: Degrees
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:node'
+  handler_settings:
+    target_bundles:
+      degree: degree
+    sort:
+      field: _none
+      direction: ASC
+    auto_create: false
+    auto_create_bundle: ''
+field_type: entity_reference

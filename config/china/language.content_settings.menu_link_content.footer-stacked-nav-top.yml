@@ -1,0 +1,18 @@
+uuid: a1fa5f34-2dfd-4876-888e-7eabef269694
+langcode: zh-hant
+status: true
+dependencies:
+  config:
+    - system.menu.footer-stacked-nav-top
+  module:
+    - content_translation
+third_party_settings:
+  content_translation:
+    enabled: true
+    bundle_settings:
+      untranslatable_fields_hide: '1'
+id: menu_link_content.footer-stacked-nav-top
+target_entity_type_id: menu_link_content
+target_bundle: footer-stacked-nav-top
+default_langcode: site_default
+language_alterable: true

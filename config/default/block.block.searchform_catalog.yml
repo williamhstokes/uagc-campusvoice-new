@@ -1,0 +1,21 @@
+uuid: fa062260-2ca2-4a7c-86f2-d90f7c179c25
+langcode: en
+status: false
+dependencies:
+  module:
+    - search
+  theme:
+    - uagc
+id: searchform_catalog
+theme: uagc
+region: content
+weight: 0
+provider: null
+plugin: search_form_block
+settings:
+  id: search_form_block
+  label: 'Search form Catalog'
+  label_display: visible
+  provider: search
+  page_id: ''
+visibility: {  }

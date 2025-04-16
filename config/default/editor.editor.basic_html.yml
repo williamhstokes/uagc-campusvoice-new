@@ -1,0 +1,115 @@
+uuid: 3a260ace-46a6-4cb5-87f7-3d60f4bce6c2
+langcode: en
+status: true
+dependencies:
+  config:
+    - filter.format.basic_html
+  module:
+    - ckeditor5
+format: basic_html
+editor: ckeditor5
+settings:
+  toolbar:
+    items:
+      - bold
+      - italic
+      - '|'
+      - link
+      - '|'
+      - bulletedList
+      - numberedList
+      - '|'
+      - blockQuote
+      - drupalInsertImage
+      - '|'
+      - heading
+      - style
+      - '|'
+      - sourceEditing
+      - '|'
+  plugins:
+    ckeditor5_heading:
+      enabled_headings:
+        - heading2
+        - heading3
+        - heading4
+        - heading5
+        - heading6
+    ckeditor5_imageResize:
+      allow_resize: true
+    ckeditor5_list:
+      properties:
+        reversed: false
+        startIndex: true
+      multiBlock: true
+    ckeditor5_sourceEditing:
+      allowed_tags:
+        - '<cite>'
+        - '<dl>'
+        - '<dt>'
+        - '<dd>'
+        - '<span>'
+        - '<h5 id>'
+        - '<h6 id>'
+        - '<a hreflang>'
+        - '<ul type>'
+        - '<ol type>'
+        - '<blockquote cite>'
+        - '<h2 id>'
+        - '<h3 id>'
+        - '<h4 id>'
+    ckeditor5_style:
+      styles:
+        -
+          label: Button
+          element: '<a class="button">'
+        -
+          label: 'White Button'
+          element: '<a class="button--white">'
+        -
+          label: 'Transparent Button'
+          element: '<a class="button--transparent">'
+        -
+          label: 'Pull Quote'
+          element: '<blockquote class="pull-quote">'
+        -
+          label: 'Lead H2'
+          element: '<h2 class="lead">'
+        -
+          label: 'Lead H3'
+          element: '<h3 class="lead">'
+        -
+          label: 'Lead H4'
+          element: '<h4 class="lead">'
+        -
+          label: '2 column p'
+          element: '<p class="columns--2">'
+        -
+          label: '3 column p'
+          element: '<p class="columns--3">'
+        -
+          label: 'p Spacing'
+          element: '<p class="top-bottom-spacing">'
+        -
+          label: '2 column ul'
+          element: '<ul class="columns--2">'
+        -
+          label: '3 column ul'
+          element: '<ul class="columns--3">'
+        -
+          label: '2 column ol'
+          element: '<ol class="columns--2">'
+        -
+          label: '3 column ol'
+          element: '<ol class="columns--3">'
+        -
+          label: 'Benefits Icons'
+          element: '<ul class="benefits-icons">'
+image_upload:
+  status: true
+  scheme: public
+  directory: inline-images
+  max_size: null
+  max_dimensions:
+    width: null
+    height: null

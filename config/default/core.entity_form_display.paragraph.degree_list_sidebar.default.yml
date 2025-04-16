@@ -1,0 +1,61 @@
+uuid: ae571550-d86b-4b84-ba1a-bd8225780e50
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.degree_list_sidebar.field_area_of_interest
+    - field.field.paragraph.degree_list_sidebar.field_college
+    - field.field.paragraph.degree_list_sidebar.field_content
+    - field.field.paragraph.degree_list_sidebar.field_degree_level
+    - field.field.paragraph.degree_list_sidebar.field_heading
+    - paragraphs.paragraphs_type.degree_list_sidebar
+  module:
+    - text
+id: paragraph.degree_list_sidebar.default
+targetEntityType: paragraph
+bundle: degree_list_sidebar
+mode: default
+content:
+  field_area_of_interest:
+    type: options_select
+    weight: 2
+    region: content
+    settings: {  }
+    third_party_settings: {  }
+  field_college:
+    type: options_select
+    weight: 4
+    region: content
+    settings: {  }
+    third_party_settings: {  }
+  field_content:
+    type: text_textarea
+    weight: 1
+    region: content
+    settings:
+      rows: 5
+      placeholder: ''
+    third_party_settings: {  }
+  field_degree_level:
+    type: options_select
+    weight: 3
+    region: content
+    settings: {  }
+    third_party_settings: {  }
+  field_heading:
+    type: string_textfield
+    weight: 0
+    region: content
+    settings:
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+  status:
+    type: boolean_checkbox
+    weight: 5
+    region: content
+    settings:
+      display_label: true
+    third_party_settings: {  }
+hidden:
+  created: true

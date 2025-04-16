@@ -1,0 +1,31 @@
+uuid: f162ba03-0be7-489f-81ea-226f3db7a59e
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.scholarship_banner.field_wysiwyg
+    - paragraphs.paragraphs_type.scholarship_banner
+  module:
+    - text
+id: paragraph.scholarship_banner.default
+targetEntityType: paragraph
+bundle: scholarship_banner
+mode: default
+content:
+  field_wysiwyg:
+    type: text_textarea
+    weight: 0
+    region: content
+    settings:
+      rows: 5
+      placeholder: ''
+    third_party_settings: {  }
+  status:
+    type: boolean_checkbox
+    weight: 1
+    region: content
+    settings:
+      display_label: true
+    third_party_settings: {  }
+hidden:
+  created: true

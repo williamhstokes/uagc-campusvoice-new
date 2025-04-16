@@ -1,0 +1,10 @@
+uuid: 4139b1f8-08d3-4101-8a06-72db3fa0a9dd
+langcode: en
+status: true
+dependencies: {  }
+id: tuition_and_fees
+label: 'Tuition & Aid Table'
+icon_uuid: null
+icon_default: null
+description: ''
+behavior_plugins: {  }

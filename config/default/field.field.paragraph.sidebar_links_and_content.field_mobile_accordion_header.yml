@@ -1,0 +1,19 @@
+uuid: e4aa26a5-832c-4f4a-84af-3210d7510889
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_mobile_accordion_header
+    - paragraphs.paragraphs_type.sidebar_links_and_content
+id: paragraph.sidebar_links_and_content.field_mobile_accordion_header
+field_name: field_mobile_accordion_header
+entity_type: paragraph
+bundle: sidebar_links_and_content
+label: 'Mobile Accordion Header'
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

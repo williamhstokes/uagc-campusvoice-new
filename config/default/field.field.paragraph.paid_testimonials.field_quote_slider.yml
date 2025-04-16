@@ -1,0 +1,29 @@
+uuid: 55eb1237-e86d-48e4-aa1f-0d0e35e78756
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_quote_slider
+    - node.type.testimonial
+    - paragraphs.paragraphs_type.paid_testimonials
+id: paragraph.paid_testimonials.field_quote_slider
+field_name: field_quote_slider
+entity_type: paragraph
+bundle: paid_testimonials
+label: 'Quote Slider'
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:node'
+  handler_settings:
+    target_bundles:
+      testimonial: testimonial
+    sort:
+      field: created
+      direction: DESC
+    auto_create: false
+    auto_create_bundle: ''
+field_type: entity_reference

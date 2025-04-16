@@ -1,0 +1,56 @@
+uuid: 963294b5-a358-4fef-a5f4-6a3e1d64bedb
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.commencement_video.field_content
+    - field.field.paragraph.commencement_video.field_display_grey_background
+    - field.field.paragraph.commencement_video.field_headline
+    - field.field.paragraph.commencement_video.field_video_embed
+    - paragraphs.paragraphs_type.commencement_video
+  module:
+    - text
+    - video_embed_field
+id: paragraph.commencement_video.default
+targetEntityType: paragraph
+bundle: commencement_video
+mode: default
+content:
+  field_content:
+    type: text_textarea
+    weight: 1
+    region: content
+    settings:
+      rows: 5
+      placeholder: ''
+    third_party_settings: {  }
+  field_display_grey_background:
+    type: boolean_checkbox
+    weight: 3
+    region: content
+    settings:
+      display_label: true
+    third_party_settings: {  }
+  field_headline:
+    type: string_textfield
+    weight: 0
+    region: content
+    settings:
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+  field_video_embed:
+    type: video_embed_field_textfield
+    weight: 2
+    region: content
+    settings: {  }
+    third_party_settings: {  }
+  status:
+    type: boolean_checkbox
+    weight: 4
+    region: content
+    settings:
+      display_label: true
+    third_party_settings: {  }
+hidden:
+  created: true

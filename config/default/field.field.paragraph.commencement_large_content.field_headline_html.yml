@@ -1,0 +1,21 @@
+uuid: 2841d2c3-ae8b-4191-b5ef-adbfbe8abdac
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_headline_html
+    - paragraphs.paragraphs_type.commencement_large_content
+  module:
+    - text
+id: paragraph.commencement_large_content.field_headline_html
+field_name: field_headline_html
+entity_type: paragraph
+bundle: commencement_large_content
+label: 'Headline HTML'
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: text_long

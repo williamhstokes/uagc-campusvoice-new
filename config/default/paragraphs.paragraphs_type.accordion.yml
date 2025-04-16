@@ -1,0 +1,10 @@
+uuid: bb5b5aa3-f580-43d6-9d70-c2d49f97da9b
+langcode: en
+status: true
+dependencies: {  }
+id: accordion
+label: 'ZES Accordion'
+icon_uuid: null
+icon_default: null
+description: ''
+behavior_plugins: {  }

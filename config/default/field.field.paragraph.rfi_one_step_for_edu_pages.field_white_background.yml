@@ -1,0 +1,23 @@
+uuid: be65b1f5-c8cd-4914-b1a9-8ce56de6c22c
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_white_background
+    - paragraphs.paragraphs_type.rfi_one_step_for_edu_pages
+id: paragraph.rfi_one_step_for_edu_pages.field_white_background
+field_name: field_white_background
+entity_type: paragraph
+bundle: rfi_one_step_for_edu_pages
+label: 'White Background (Homepage)'
+description: ''
+required: false
+translatable: true
+default_value:
+  -
+    value: 0
+default_value_callback: ''
+settings:
+  on_label: 'On'
+  off_label: 'Off'
+field_type: boolean

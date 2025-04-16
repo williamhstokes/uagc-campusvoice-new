@@ -1,0 +1,23 @@
+uuid: 23062dfc-0484-49a1-943d-302c8aebb689
+langcode: en
+status: true
+dependencies:
+  config:
+    - block_content.type.tracking_footer
+    - field.field.block_content.tracking_footer.field_alert
+  module:
+    - text
+id: block_content.tracking_footer.default
+targetEntityType: block_content
+bundle: tracking_footer
+mode: default
+content:
+  field_alert:
+    type: text_default
+    label: hidden
+    settings: {  }
+    third_party_settings: {  }
+    weight: 0
+    region: content
+hidden:
+  langcode: true

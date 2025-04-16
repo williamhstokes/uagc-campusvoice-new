@@ -1,0 +1,21 @@
+uuid: 0f9c7ab5-979a-4f0a-9824-5df393b60525
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_blue_top_content
+    - paragraphs.paragraphs_type.find_your_path
+  module:
+    - text
+id: paragraph.find_your_path.field_blue_top_content
+field_name: field_blue_top_content
+entity_type: paragraph
+bundle: find_your_path
+label: 'Blue Top Content'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: text_long

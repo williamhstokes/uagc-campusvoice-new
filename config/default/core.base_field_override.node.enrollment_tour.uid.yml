@@ -1,0 +1,20 @@
+uuid: 7ef310df-67e5-485b-8d62-1fa8dd7b7d3c
+langcode: en
+status: true
+dependencies:
+  config:
+    - node.type.enrollment_tour
+id: node.enrollment_tour.uid
+field_name: uid
+entity_type: node
+bundle: enrollment_tour
+label: 'Authored by'
+description: 'The username of the content author.'
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: 'Drupal\node\Entity\Node::getDefaultEntityOwner'
+settings:
+  handler: default
+  handler_settings: {  }
+field_type: entity_reference

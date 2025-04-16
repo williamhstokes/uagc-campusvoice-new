@@ -1,0 +1,18 @@
+uuid: 9cff8b20-6f08-4ee2-81c4-b3b33cc44d2a
+langcode: zh-hant
+status: true
+dependencies:
+  config:
+    - paragraphs.paragraphs_type.journey_steps
+  module:
+    - content_translation
+third_party_settings:
+  content_translation:
+    enabled: true
+    bundle_settings:
+      untranslatable_fields_hide: '1'
+id: paragraph.journey_steps
+target_entity_type_id: paragraph
+target_bundle: journey_steps
+default_langcode: site_default
+language_alterable: true

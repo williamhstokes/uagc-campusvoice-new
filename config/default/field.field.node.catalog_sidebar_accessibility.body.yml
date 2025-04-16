@@ -1,0 +1,24 @@
+uuid: 59dceacb-985e-472c-97d9-3b2ef2195a49
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.body
+    - node.type.catalog_sidebar_accessibility
+  module:
+    - text
+id: node.catalog_sidebar_accessibility.body
+field_name: body
+entity_type: node
+bundle: catalog_sidebar_accessibility
+label: Body
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  display_summary: true
+  required_summary: false
+  allowed_formats: {  }
+field_type: text_with_summary

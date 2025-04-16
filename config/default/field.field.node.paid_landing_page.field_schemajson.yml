@@ -1,0 +1,19 @@
+uuid: 24fc2028-6137-4862-976e-87435e08ae76
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_schemajson
+    - node.type.paid_landing_page
+id: node.paid_landing_page.field_schemajson
+field_name: field_schemajson
+entity_type: node
+bundle: paid_landing_page
+label: 'Schema JSON'
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string_long

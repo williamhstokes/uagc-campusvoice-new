@@ -1,0 +1,155 @@
+uuid: c59afaac-72d0-46c1-a87d-4eccf088a045
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.node.zes_pages_new.field_alternate_phone_number
+    - field.field.node.zes_pages_new.field_clientdocumentid
+    - field.field.node.zes_pages_new.field_disable_hztl_metatag
+    - field.field.node.zes_pages_new.field_dynamic_phone_numbers
+    - field.field.node.zes_pages_new.field_exclude_in_partner_search
+    - field.field.node.zes_pages_new.field_feature_spaces_paragraphs
+    - field.field.node.zes_pages_new.field_hide_modal_form
+    - field.field.node.zes_pages_new.field_hztl_metadata_content
+    - field.field.node.zes_pages_new.field_include_in_partner_search
+    - field.field.node.zes_pages_new.field_paragraphs
+    - field.field.node.zes_pages_new.field_revisionid
+    - field.field.node.zes_pages_new.field_salesforce_id
+    - field.field.node.zes_pages_new.field_sourceid
+    - node.type.zes_pages_new
+  module:
+    - entity_reference_revisions
+    - link
+    - user
+id: node.zes_pages_new.default
+targetEntityType: node
+bundle: zes_pages_new
+mode: default
+content:
+  content_moderation_control:
+    settings: {  }
+    third_party_settings: {  }
+    weight: -20
+    region: content
+  field_alternate_phone_number:
+    type: link
+    label: above
+    settings:
+      trim_length: 80
+      url_only: false
+      url_plain: false
+      rel: ''
+      target: ''
+    third_party_settings: {  }
+    weight: 14
+    region: content
+  field_clientdocumentid:
+    type: string
+    label: hidden
+    settings:
+      link_to_entity: false
+    third_party_settings: {  }
+    weight: 2
+    region: content
+  field_disable_hztl_metatag:
+    type: boolean
+    label: hidden
+    settings:
+      format: default
+      format_custom_false: ''
+      format_custom_true: ''
+    third_party_settings: {  }
+    weight: 4
+    region: content
+  field_dynamic_phone_numbers:
+    type: entity_reference_revisions_entity_view
+    label: hidden
+    settings:
+      view_mode: default
+      link: ''
+    third_party_settings: {  }
+    weight: 5
+    region: content
+  field_exclude_in_partner_search:
+    type: boolean
+    label: hidden
+    settings:
+      format: default
+      format_custom_false: ''
+      format_custom_true: ''
+    third_party_settings: {  }
+    weight: 6
+    region: content
+  field_feature_spaces_paragraphs:
+    type: entity_reference_revisions_entity_view
+    label: hidden
+    settings:
+      view_mode: default
+      link: ''
+    third_party_settings: {  }
+    weight: 0
+    region: content
+  field_hide_modal_form:
+    type: boolean
+    label: hidden
+    settings:
+      format: default
+      format_custom_false: ''
+      format_custom_true: ''
+    third_party_settings: {  }
+    weight: 7
+    region: content
+  field_hztl_metadata_content:
+    type: string
+    label: hidden
+    settings:
+      link_to_entity: false
+    third_party_settings: {  }
+    weight: 8
+    region: content
+  field_include_in_partner_search:
+    type: boolean
+    label: hidden
+    settings:
+      format: default
+      format_custom_false: ''
+      format_custom_true: ''
+    third_party_settings: {  }
+    weight: 9
+    region: content
+  field_paragraphs:
+    type: entity_reference_revisions_entity_view
+    label: hidden
+    settings:
+      view_mode: default
+      link: ''
+    third_party_settings: {  }
+    weight: 1
+    region: content
+  field_revisionid:
+    type: string
+    label: hidden
+    settings:
+      link_to_entity: false
+    third_party_settings: {  }
+    weight: 11
+    region: content
+  field_salesforce_id:
+    type: string
+    label: hidden
+    settings:
+      link_to_entity: false
+    third_party_settings: {  }
+    weight: 12
+    region: content
+  field_sourceid:
+    type: string
+    label: hidden
+    settings:
+      link_to_entity: false
+    third_party_settings: {  }
+    weight: 13
+    region: content
+hidden:
+  langcode: true
+  links: true

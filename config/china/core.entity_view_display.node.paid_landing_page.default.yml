@@ -1,0 +1,175 @@
+uuid: 52ec44e0-695b-4e11-8b70-33fcae86546d
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.node.paid_landing_page.field_add_to_partner_list
+    - field.field.node.paid_landing_page.field_alternate_phone_number
+    - field.field.node.paid_landing_page.field_clientdocumentid
+    - field.field.node.paid_landing_page.field_default_phone_number
+    - field.field.node.paid_landing_page.field_degrees
+    - field.field.node.paid_landing_page.field_disable_accreditation
+    - field.field.node.paid_landing_page.field_disable_hztl_metatag
+    - field.field.node.paid_landing_page.field_do_not_show_in_search
+    - field.field.node.paid_landing_page.field_dynamic_phone_numbers
+    - field.field.node.paid_landing_page.field_excerpt
+    - field.field.node.paid_landing_page.field_form_display_grey_backgrou
+    - field.field.node.paid_landing_page.field_form_header
+    - field.field.node.paid_landing_page.field_header_paragraphs
+    - field.field.node.paid_landing_page.field_hide_modal_form
+    - field.field.node.paid_landing_page.field_hide_sidebar_rfi
+    - field.field.node.paid_landing_page.field_hztl_metadata_content
+    - field.field.node.paid_landing_page.field_interest
+    - field.field.node.paid_landing_page.field_meta_tag
+    - field.field.node.paid_landing_page.field_old_id
+    - field.field.node.paid_landing_page.field_paragraphs
+    - field.field.node.paid_landing_page.field_phone_number_override
+    - field.field.node.paid_landing_page.field_revisionid
+    - field.field.node.paid_landing_page.field_schemajson
+    - field.field.node.paid_landing_page.field_sourceid
+    - field.field.node.paid_landing_page.field_summary
+    - node.type.paid_landing_page
+  module:
+    - entity_reference_revisions
+    - link
+    - metatag
+    - user
+id: node.paid_landing_page.default
+targetEntityType: node
+bundle: paid_landing_page
+mode: default
+content:
+  content_moderation_control:
+    settings: {  }
+    third_party_settings: {  }
+    weight: 0
+    region: content
+  field_add_to_partner_list:
+    type: boolean
+    label: hidden
+    settings:
+      format: default
+      format_custom_false: ''
+      format_custom_true: ''
+    third_party_settings: {  }
+    weight: 3
+    region: content
+  field_alternate_phone_number:
+    type: link
+    label: hidden
+    settings:
+      trim_length: 80
+      url_only: false
+      url_plain: false
+      rel: ''
+      target: ''
+    third_party_settings: {  }
+    weight: 9
+    region: content
+  field_disable_hztl_metatag:
+    type: boolean
+    label: above
+    settings:
+      format: default
+      format_custom_false: ''
+      format_custom_true: ''
+    third_party_settings: {  }
+    weight: 11
+    region: content
+  field_dynamic_phone_numbers:
+    type: entity_reference_revisions_entity_view
+    label: hidden
+    settings:
+      view_mode: default
+      link: ''
+    third_party_settings: {  }
+    weight: 10
+    region: content
+  field_excerpt:
+    type: basic_string
+    label: above
+    settings: {  }
+    third_party_settings: {  }
+    weight: 5
+    region: content
+  field_header_paragraphs:
+    type: entity_reference_revisions_entity_view
+    label: above
+    settings:
+      view_mode: default
+      link: ''
+    third_party_settings: {  }
+    weight: 1
+    region: content
+  field_hide_sidebar_rfi:
+    type: boolean
+    label: hidden
+    settings:
+      format: default
+      format_custom_false: ''
+      format_custom_true: ''
+    third_party_settings: {  }
+    weight: 8
+    region: content
+  field_hztl_metadata_content:
+    type: string
+    label: above
+    settings:
+      link_to_entity: false
+    third_party_settings: {  }
+    weight: 12
+    region: content
+  field_meta_tag:
+    type: metatag_empty_formatter
+    label: hidden
+    settings: {  }
+    third_party_settings: {  }
+    weight: 6
+    region: content
+  field_old_id:
+    type: number_integer
+    label: hidden
+    settings:
+      thousand_separator: ''
+      prefix_suffix: true
+    third_party_settings: {  }
+    weight: 4
+    region: content
+  field_paragraphs:
+    type: entity_reference_revisions_entity_view
+    label: above
+    settings:
+      view_mode: default
+      link: ''
+    third_party_settings: {  }
+    weight: 2
+    region: content
+  field_schemajson:
+    type: basic_string
+    label: hidden
+    settings: {  }
+    third_party_settings: {  }
+    weight: 13
+    region: content
+  field_summary:
+    type: basic_string
+    label: hidden
+    settings: {  }
+    third_party_settings: {  }
+    weight: 7
+    region: content
+hidden:
+  field_clientdocumentid: true
+  field_default_phone_number: true
+  field_degrees: true
+  field_disable_accreditation: true
+  field_do_not_show_in_search: true
+  field_form_display_grey_backgrou: true
+  field_form_header: true
+  field_hide_modal_form: true
+  field_interest: true
+  field_phone_number_override: true
+  field_revisionid: true
+  field_sourceid: true
+  langcode: true
+  links: true

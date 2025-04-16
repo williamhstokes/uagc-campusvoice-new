@@ -1,0 +1,17 @@
+uuid: d29b5106-12b5-42d3-a87a-268d3c021f91
+langcode: en
+status: true
+dependencies:
+  module:
+    - focal_point
+name: featured_article_1053x592_
+label: 'Featured Article (1053x592)'
+effects:
+  b095c989-0632-493f-ae0b-c17d009e3a7a:
+    uuid: b095c989-0632-493f-ae0b-c17d009e3a7a
+    id: focal_point_scale_and_crop
+    weight: 1
+    data:
+      width: 1053
+      height: 592
+      crop_type: focal_point

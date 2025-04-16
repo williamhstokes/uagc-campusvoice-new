@@ -1,0 +1,21 @@
+uuid: d32eca32-3ef0-4b80-b0ce-58ea60da6f7b
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_open_in_new_tab
+    - paragraphs.paragraphs_type.link_items
+id: paragraph.link_items.field_open_in_new_tab
+field_name: field_open_in_new_tab
+entity_type: paragraph
+bundle: link_items
+label: 'Open in new Tab'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  on_label: 'On'
+  off_label: 'Off'
+field_type: boolean

@@ -1,0 +1,17 @@
+uuid: b0f9c8b8-6d9d-46aa-933c-f41f9b0d7ceb
+langcode: en
+status: true
+dependencies:
+  module:
+    - focal_point
+name: header_tablet_768x250
+label: header_tablet_768x250
+effects:
+  b3a0d2f1-dcd1-4557-afed-eb55ab3f66c8:
+    uuid: b3a0d2f1-dcd1-4557-afed-eb55ab3f66c8
+    id: focal_point_scale_and_crop
+    weight: 1
+    data:
+      width: 768
+      height: 250
+      crop_type: focal_point

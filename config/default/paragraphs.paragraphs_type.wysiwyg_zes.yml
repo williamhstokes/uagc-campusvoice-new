@@ -1,0 +1,10 @@
+uuid: 0dd2d471-63e6-4481-8eac-2ddb9038e94b
+langcode: en
+status: true
+dependencies: {  }
+id: wysiwyg_zes
+label: 'WYSIWYG ZES'
+icon_uuid: null
+icon_default: null
+description: ''
+behavior_plugins: {  }

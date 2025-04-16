@@ -1,0 +1,139 @@
+uuid: a9be9f23-09a2-4668-b989-7f216604a521
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_header_ctas
+    - paragraphs.paragraphs_type.header_content_with_ctas
+    - paragraphs.paragraphs_type.header_cta
+  module:
+    - entity_reference_revisions
+id: paragraph.header_content_with_ctas.field_header_ctas
+field_name: field_header_ctas
+entity_type: paragraph
+bundle: header_content_with_ctas
+label: 'Header CTAs'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:paragraph'
+  handler_settings:
+    target_bundles:
+      header_cta: header_cta
+    negate: 0
+    target_bundles_drag_drop:
+      blog_listing:
+        weight: 38
+        enabled: false
+      blog_tools:
+        weight: 39
+        enabled: false
+      cta_with_side_content:
+        weight: 40
+        enabled: false
+      events_two_column_cards:
+        weight: 41
+        enabled: false
+      faculty_biography:
+        weight: 42
+        enabled: false
+      faculty_grid:
+        weight: 43
+        enabled: false
+      faculty_profile_background:
+        weight: 44
+        enabled: false
+      featured_posts:
+        weight: 45
+        enabled: false
+      floating_image_text:
+        weight: 46
+        enabled: false
+      header_content_with_ctas:
+        weight: 37
+        enabled: false
+      header_cta:
+        weight: 38
+        enabled: true
+      links:
+        weight: 47
+        enabled: false
+      list_items:
+        weight: 48
+        enabled: false
+      navy_blue_heading:
+        weight: 49
+        enabled: false
+      paid_2_step:
+        weight: 50
+        enabled: false
+      paid_card:
+        weight: 51
+        enabled: false
+      paid_cards:
+        weight: 52
+        enabled: false
+      paid_headline_text:
+        weight: 53
+        enabled: false
+      paid_hero_space:
+        weight: 54
+        enabled: false
+      paid_text_banner:
+        weight: 55
+        enabled: false
+      paid_two_column:
+        weight: 56
+        enabled: false
+      profile_background:
+        weight: 57
+        enabled: false
+      reasons:
+        weight: 58
+        enabled: false
+      reasons_to_choose_uagc:
+        weight: 59
+        enabled: false
+      red_heading:
+        weight: 60
+        enabled: false
+      sidebar_background:
+        weight: 61
+        enabled: false
+      stats_banner:
+        weight: 62
+        enabled: false
+      stats_data:
+        weight: 63
+        enabled: false
+      success_stories_grid:
+        weight: 64
+        enabled: false
+      success_stories_profile_header:
+        weight: 65
+        enabled: false
+      success_stories_profile_header_d:
+        weight: 66
+        enabled: false
+      success_stories_sidebar_quote:
+        weight: 67
+        enabled: false
+      success_stories_video_section:
+        weight: 68
+        enabled: false
+      success_story_profile_video:
+        weight: 69
+        enabled: false
+      tools_card:
+        weight: 70
+        enabled: false
+      wysiwyg_paragraph:
+        weight: 71
+        enabled: false
+      zes_partner_divider:
+        weight: 72
+        enabled: false
+field_type: entity_reference_revisions

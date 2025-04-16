@@ -1,0 +1,21 @@
+uuid: d4916fce-29fa-4b3c-b988-09a341f8686d
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.navy_blue_heading.field_heading
+    - paragraphs.paragraphs_type.navy_blue_heading
+id: paragraph.navy_blue_heading.default
+targetEntityType: paragraph
+bundle: navy_blue_heading
+mode: default
+content:
+  field_heading:
+    type: string
+    label: hidden
+    settings:
+      link_to_entity: false
+    third_party_settings: {  }
+    weight: 0
+    region: content
+hidden: {  }

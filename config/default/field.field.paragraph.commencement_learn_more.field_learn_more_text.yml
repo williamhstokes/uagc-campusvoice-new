@@ -1,0 +1,21 @@
+uuid: fbcad1d6-de12-41c3-b8e6-45c1d458a310
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_learn_more_text
+    - paragraphs.paragraphs_type.commencement_learn_more
+  module:
+    - text
+id: paragraph.commencement_learn_more.field_learn_more_text
+field_name: field_learn_more_text
+entity_type: paragraph
+bundle: commencement_learn_more
+label: 'Learn More Text'
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: text_long

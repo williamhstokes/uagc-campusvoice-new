@@ -1,0 +1,65 @@
+uuid: 703a6940-a384-4ce5-a263-31c194113088
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.stats_data.field_description
+    - field.field.paragraph.stats_data.field_header
+    - field.field.paragraph.stats_data.field_percentage
+    - field.field.paragraph.stats_data.field_show_integer
+    - field.field.paragraph.stats_data.field_text_content
+    - paragraphs.paragraphs_type.stats_data
+  module:
+    - text
+id: paragraph.stats_data.default
+targetEntityType: paragraph
+bundle: stats_data
+mode: default
+content:
+  field_description:
+    type: text_textfield
+    weight: 1
+    region: content
+    settings:
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+  field_header:
+    type: text_textfield
+    weight: 0
+    region: content
+    settings:
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+  field_percentage:
+    type: number
+    weight: 2
+    region: content
+    settings:
+      placeholder: ''
+    third_party_settings: {  }
+  field_show_integer:
+    type: boolean_checkbox
+    weight: 3
+    region: content
+    settings:
+      display_label: true
+    third_party_settings: {  }
+  field_text_content:
+    type: text_textfield
+    weight: 4
+    region: content
+    settings:
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+  status:
+    type: boolean_checkbox
+    weight: 5
+    region: content
+    settings:
+      display_label: true
+    third_party_settings: {  }
+hidden:
+  created: true

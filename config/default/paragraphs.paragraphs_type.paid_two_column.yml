@@ -1,0 +1,10 @@
+uuid: ae46217b-9150-4939-8395-b02c24c3105d
+langcode: en
+status: true
+dependencies: {  }
+id: paid_two_column
+label: 'Paid Two Column'
+icon_uuid: null
+icon_default: null
+description: ''
+behavior_plugins: {  }

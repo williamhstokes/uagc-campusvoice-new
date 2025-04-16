@@ -1,0 +1,45 @@
+uuid: ca0a3d84-ef2f-4098-a6b5-1e59399c0508
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.reasons_to_choose_uagc.field_content
+    - field.field.paragraph.reasons_to_choose_uagc.field_display_grey_background
+    - field.field.paragraph.reasons_to_choose_uagc.field_navy_red_heading
+    - field.field.paragraph.reasons_to_choose_uagc.field_reasons
+    - paragraphs.paragraphs_type.reasons_to_choose_uagc
+  module:
+    - entity_reference_revisions
+    - text
+id: paragraph.reasons_to_choose_uagc.default
+targetEntityType: paragraph
+bundle: reasons_to_choose_uagc
+mode: default
+content:
+  field_content:
+    type: text_default
+    label: hidden
+    settings: {  }
+    third_party_settings: {  }
+    weight: 2
+    region: content
+  field_navy_red_heading:
+    type: entity_reference_revisions_entity_view
+    label: hidden
+    settings:
+      view_mode: default
+      link: ''
+    third_party_settings: {  }
+    weight: 0
+    region: content
+  field_reasons:
+    type: entity_reference_revisions_entity_view
+    label: hidden
+    settings:
+      view_mode: default
+      link: ''
+    third_party_settings: {  }
+    weight: 1
+    region: content
+hidden:
+  field_display_grey_background: true

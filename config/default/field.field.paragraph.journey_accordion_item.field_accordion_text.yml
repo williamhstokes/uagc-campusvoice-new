@@ -1,0 +1,21 @@
+uuid: 4cc8999d-d8ee-4982-833d-629440ca525b
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_accordion_text
+    - paragraphs.paragraphs_type.journey_accordion_item
+  module:
+    - text
+id: paragraph.journey_accordion_item.field_accordion_text
+field_name: field_accordion_text
+entity_type: paragraph
+bundle: journey_accordion_item
+label: 'Accordion Text'
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: text_long

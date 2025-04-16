@@ -1,0 +1,10 @@
+uuid: 3238e6e3-e5c0-4118-aced-6165c98fce77
+langcode: en
+status: true
+dependencies: {  }
+id: testimonial_column
+label: 'ZES Testimonial Column'
+icon_uuid: null
+icon_default: null
+description: ''
+behavior_plugins: {  }

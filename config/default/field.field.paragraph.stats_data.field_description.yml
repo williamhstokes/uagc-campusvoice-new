@@ -1,0 +1,21 @@
+uuid: 9f99ed00-8e27-4d01-8381-75050eb6fe6d
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_description
+    - paragraphs.paragraphs_type.stats_data
+  module:
+    - text
+id: paragraph.stats_data.field_description
+field_name: field_description
+entity_type: paragraph
+bundle: stats_data
+label: Description
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: text

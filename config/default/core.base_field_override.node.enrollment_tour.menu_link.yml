@@ -1,0 +1,20 @@
+uuid: d6959421-2aa8-4712-aeb8-ee4521a44c8d
+langcode: en
+status: true
+dependencies:
+  config:
+    - node.type.enrollment_tour
+id: node.enrollment_tour.menu_link
+field_name: menu_link
+entity_type: node
+bundle: enrollment_tour
+label: 'Menu link'
+description: 'Computed menu link for the node (only available during node saving).'
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: default
+  handler_settings: {  }
+field_type: entity_reference

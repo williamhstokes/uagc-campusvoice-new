@@ -1,0 +1,10 @@
+uuid: 220f8952-4c37-4e7f-8758-1f24f771bea7
+langcode: en
+status: true
+dependencies: {  }
+id: accreditation_logos
+label: 'ZES Accreditation Logos'
+icon_uuid: null
+icon_default: null
+description: ''
+behavior_plugins: {  }

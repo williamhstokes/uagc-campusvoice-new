@@ -1,0 +1,10 @@
+uuid: 687372bd-6fff-4a09-a26d-2d5fcc841fc8
+langcode: en
+status: true
+dependencies: {  }
+id: zes_basic_content
+label: 'ZES Basic Content'
+icon_uuid: null
+icon_default: null
+description: ''
+behavior_plugins: {  }

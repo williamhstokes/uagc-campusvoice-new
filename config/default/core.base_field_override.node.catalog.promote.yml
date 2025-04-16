@@ -1,0 +1,22 @@
+uuid: 86c3d6a8-0bf8-4fea-a162-f8ed8654a8dc
+langcode: en
+status: true
+dependencies:
+  config:
+    - node.type.catalog
+id: node.catalog.promote
+field_name: promote
+entity_type: node
+bundle: catalog
+label: 'Promoted to front page'
+description: ''
+required: false
+translatable: false
+default_value:
+  -
+    value: 1
+default_value_callback: ''
+settings:
+  on_label: 'On'
+  off_label: 'Off'
+field_type: boolean

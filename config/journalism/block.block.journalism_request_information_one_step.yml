@@ -1,0 +1,26 @@
+uuid: 47ce683b-f8a3-4c3b-a4c1-27f6f110e0ca
+langcode: en
+status: false
+dependencies:
+  config:
+    - webform.webform.lead_flow_cta
+  module:
+    - webform
+  theme:
+    - journalism
+id: journalism_request_information_one_step
+theme: journalism
+region: content
+weight: 0
+provider: null
+plugin: webform_block
+settings:
+  id: webform_block
+  label: 'Request Information One Step'
+  label_display: '0'
+  provider: webform
+  webform_id: lead_flow_cta
+  default_data: ''
+  redirect: false
+  lazy: false
+visibility: {  }

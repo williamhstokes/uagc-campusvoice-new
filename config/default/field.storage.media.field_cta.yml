@@ -1,0 +1,19 @@
+uuid: 4eebf749-cdd8-4ba0-b258-3b002e191a0d
+langcode: en
+status: true
+dependencies:
+  module:
+    - link
+    - media
+id: media.field_cta
+field_name: field_cta
+entity_type: media
+type: link
+settings: {  }
+module: link
+locked: false
+cardinality: 1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

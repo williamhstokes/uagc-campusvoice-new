@@ -1,0 +1,21 @@
+uuid: b91bd329-fa6e-4fc2-8ef6-ee59831188e0
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_headline_html
+    - paragraphs.paragraphs_type.icon_grid_item
+  module:
+    - text
+id: paragraph.icon_grid_item.field_headline_html
+field_name: field_headline_html
+entity_type: paragraph
+bundle: icon_grid_item
+label: 'Headline HTML'
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: text_long

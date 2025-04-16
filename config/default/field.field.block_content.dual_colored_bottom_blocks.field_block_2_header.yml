@@ -1,0 +1,19 @@
+uuid: 331d7a24-8167-4e22-8be4-fddca1038ff5
+langcode: en
+status: true
+dependencies:
+  config:
+    - block_content.type.dual_colored_bottom_blocks
+    - field.storage.block_content.field_block_2_header
+id: block_content.dual_colored_bottom_blocks.field_block_2_header
+field_name: field_block_2_header
+entity_type: block_content
+bundle: dual_colored_bottom_blocks
+label: 'Block 2 Header'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

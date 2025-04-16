@@ -1,0 +1,67 @@
+uuid: 4a936ee6-c9dc-471a-b89d-25f1ee82163f
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.feature_space_with_image.field_button
+    - field.field.paragraph.feature_space_with_image.field_feature_space_gradient
+    - field.field.paragraph.feature_space_with_image.field_headline
+    - field.field.paragraph.feature_space_with_image.field_img
+    - field.field.paragraph.feature_space_with_image.field_sub_headline
+    - image.style.thumbnail
+    - paragraphs.paragraphs_type.feature_space_with_image
+  module:
+    - image
+    - link
+id: paragraph.feature_space_with_image.default
+targetEntityType: paragraph
+bundle: feature_space_with_image
+mode: default
+content:
+  field_button:
+    type: link_default
+    weight: 0
+    region: content
+    settings:
+      placeholder_url: ''
+      placeholder_title: ''
+    third_party_settings: {  }
+  field_feature_space_gradient:
+    type: options_select
+    weight: 1
+    region: content
+    settings: {  }
+    third_party_settings: {  }
+  field_headline:
+    type: string_textfield
+    weight: 2
+    region: content
+    settings:
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+  field_img:
+    type: image_image
+    weight: 3
+    region: content
+    settings:
+      progress_indicator: throbber
+      preview_image_style: thumbnail
+    third_party_settings: {  }
+  field_sub_headline:
+    type: string_textfield
+    weight: 4
+    region: content
+    settings:
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+  status:
+    type: boolean_checkbox
+    weight: 5
+    region: content
+    settings:
+      display_label: true
+    third_party_settings: {  }
+hidden:
+  created: true

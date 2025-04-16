@@ -1,0 +1,8 @@
+uuid: f79f83f2-5aeb-4f6f-9220-a5c8240f977c
+langcode: en
+status: true
+dependencies: {  }
+id: catalog-utility
+label: 'Catalog Utility'
+description: ''
+locked: false

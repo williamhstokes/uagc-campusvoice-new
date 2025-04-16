@@ -1,0 +1,12 @@
+uuid: 8a90c9b5-555a-4013-bd17-38c22c4d9b31
+langcode: en
+status: false
+dependencies: {  }
+id: ga3
+label: GA3
+weight: 1
+tag_container_ids: {  }
+advanced_settings: {  }
+dimensions_metrics: {  }
+conditions: {  }
+events: {  }

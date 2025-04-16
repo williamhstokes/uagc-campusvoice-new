@@ -1,0 +1,18 @@
+uuid: 9b188dbf-8567-4fd2-913c-5927b3041a9d
+langcode: zh-hant
+status: true
+dependencies:
+  config:
+    - paragraphs.paragraphs_type.media_bar
+  module:
+    - content_translation
+third_party_settings:
+  content_translation:
+    enabled: true
+    bundle_settings:
+      untranslatable_fields_hide: '0'
+id: paragraph.media_bar
+target_entity_type_id: paragraph
+target_bundle: media_bar
+default_langcode: site_default
+language_alterable: true

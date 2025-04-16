@@ -1,0 +1,23 @@
+uuid: 1fe669b2-9d02-4640-8cf9-b9f7cec8e32e
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_learn_more_cta
+    - paragraphs.paragraphs_type.commencement_learn_more
+  module:
+    - link
+id: paragraph.commencement_learn_more.field_learn_more_cta
+field_name: field_learn_more_cta
+entity_type: paragraph
+bundle: commencement_learn_more
+label: 'Learn More CTA'
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  title: 1
+  link_type: 17
+field_type: link

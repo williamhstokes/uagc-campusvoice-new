@@ -1,0 +1,32 @@
+uuid: f9d4e08b-10d1-449e-a977-d97deb9bb8a6
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.paid_2_step.field_display_grey_background
+    - field.field.paragraph.paid_2_step.field_form_header
+    - paragraphs.paragraphs_type.paid_2_step
+id: paragraph.paid_2_step.default
+targetEntityType: paragraph
+bundle: paid_2_step
+mode: default
+content:
+  field_display_grey_background:
+    type: boolean
+    label: above
+    settings:
+      format: default
+      format_custom_false: ''
+      format_custom_true: ''
+    third_party_settings: {  }
+    weight: 1
+    region: content
+  field_form_header:
+    type: string
+    label: above
+    settings:
+      link_to_entity: false
+    third_party_settings: {  }
+    weight: 2
+    region: content
+hidden: {  }

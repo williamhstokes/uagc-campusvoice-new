@@ -1,0 +1,21 @@
+uuid: 5948e0f4-8167-4077-b5c9-35c9c95139f8
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_date
+    - paragraphs.paragraphs_type.countdown_banner
+  module:
+    - datetime
+id: paragraph.countdown_banner.field_date
+field_name: field_date
+entity_type: paragraph
+bundle: countdown_banner
+label: 'Countdown End Date'
+description: ''
+required: true
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: datetime

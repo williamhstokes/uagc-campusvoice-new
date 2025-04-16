@@ -1,0 +1,14 @@
+uuid: 50b85ca2-d198-4793-b312-b8679f833aaf
+langcode: en
+status: true
+dependencies:
+  module:
+    - honeypot
+id: cron.honeypot
+crontab: '*/15 * * * *'
+plugin: cron
+type: honeypot
+configuration: {  }
+provider: honeypot
+single: false
+weight: 0

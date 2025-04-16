@@ -1,0 +1,29 @@
+uuid: ace14a78-7f26-4d0f-b5ca-02df2ca3cdf2
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_logo_upload
+    - media.type.icon
+    - paragraphs.paragraphs_type.paid_card
+id: paragraph.paid_card.field_logo_upload
+field_name: field_logo_upload
+entity_type: paragraph
+bundle: paid_card
+label: 'Paid Card Icon Upload'
+description: 'If used, this will override any icon selected in the Paid Card Icon select field'
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:media'
+  handler_settings:
+    target_bundles:
+      icon: icon
+    sort:
+      field: _none
+      direction: ASC
+    auto_create: false
+    auto_create_bundle: ''
+field_type: entity_reference

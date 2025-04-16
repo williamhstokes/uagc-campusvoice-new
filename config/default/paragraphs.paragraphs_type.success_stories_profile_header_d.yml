@@ -1,0 +1,10 @@
+uuid: 41ba0736-d786-4426-80ec-73ae84112f3f
+langcode: en
+status: true
+dependencies: {  }
+id: success_stories_profile_header_d
+label: 'Success Stories Profile Header Degree'
+icon_uuid: null
+icon_default: null
+description: ''
+behavior_plugins: {  }

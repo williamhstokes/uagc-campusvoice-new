@@ -1,0 +1,21 @@
+uuid: e462995e-d846-40c2-b949-fc2c9e55ce56
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_subheader_position
+    - paragraphs.paragraphs_type.paid_hero_space
+  module:
+    - options
+id: paragraph.paid_hero_space.field_subheader_position
+field_name: field_subheader_position
+entity_type: paragraph
+bundle: paid_hero_space
+label: 'Subheader Position'
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: list_string

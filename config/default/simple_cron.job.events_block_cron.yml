@@ -1,0 +1,14 @@
+uuid: 97535043-56dc-4859-8851-48d65b5d7fc8
+langcode: en
+status: true
+dependencies:
+  module:
+    - uagc_module
+id: events_block_cron
+crontab: '0 1 * * *'
+plugin: events_block_cron
+type: default
+configuration: {  }
+provider: uagc_module
+single: false
+weight: 0

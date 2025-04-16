@@ -1,0 +1,23 @@
+uuid: 91e72297-801c-4ac8-a321-fbce7cda6cfa
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_remove_top_padding
+    - paragraphs.paragraphs_type.floating_image_text
+id: paragraph.floating_image_text.field_remove_top_padding
+field_name: field_remove_top_padding
+entity_type: paragraph
+bundle: floating_image_text
+label: 'Remove top padding'
+description: 'If used, the padding on top of the container will be set to 0px'
+required: false
+translatable: true
+default_value:
+  -
+    value: 0
+default_value_callback: ''
+settings:
+  on_label: 'On'
+  off_label: 'Off'
+field_type: boolean

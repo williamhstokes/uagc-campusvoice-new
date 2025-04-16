@@ -1,0 +1,14 @@
+_core:
+  default_config_hash: uEePITI9tV6WqzmsTb7MfPCi5yPWXSxAN1xeLcYFQbM
+langcode: zh-hant
+session:
+  parameter: language
+url:
+  source: path_prefix
+  prefixes:
+    en: ''
+    zh-hant: zh-hant
+  domains:
+    en: ''
+    zh-hant: ''
+selected_langcode: site_default

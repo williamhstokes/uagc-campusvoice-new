@@ -1,0 +1,22 @@
+uuid: 18d8f655-f2bb-436c-8267-8099ecf39b4f
+langcode: en
+status: true
+dependencies:
+  config:
+    - block_content.type.catalog_autocomplete_search
+id: block_content.catalog_autocomplete_search.status
+field_name: status
+entity_type: block_content
+bundle: catalog_autocomplete_search
+label: Published
+description: ''
+required: false
+translatable: false
+default_value:
+  -
+    value: 1
+default_value_callback: ''
+settings:
+  on_label: 'On'
+  off_label: 'Off'
+field_type: boolean

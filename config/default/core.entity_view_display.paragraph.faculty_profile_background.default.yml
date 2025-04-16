@@ -1,0 +1,24 @@
+uuid: bada609d-c5c8-46e2-84fa-ec043857b03d
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.faculty_profile_background.field_faculty_profile_background
+    - paragraphs.paragraphs_type.faculty_profile_background
+  module:
+    - entity_reference_revisions
+id: paragraph.faculty_profile_background.default
+targetEntityType: paragraph
+bundle: faculty_profile_background
+mode: default
+content:
+  field_faculty_profile_background:
+    type: entity_reference_revisions_entity_view
+    label: hidden
+    settings:
+      view_mode: default
+      link: ''
+    third_party_settings: {  }
+    weight: 0
+    region: content
+hidden: {  }

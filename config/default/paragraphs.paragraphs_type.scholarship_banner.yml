@@ -1,0 +1,10 @@
+uuid: f95dad82-fd8d-4e5b-935d-b32364763198
+langcode: en
+status: true
+dependencies: {  }
+id: scholarship_banner
+label: 'Scholarship banner'
+icon_uuid: null
+icon_default: null
+description: ''
+behavior_plugins: {  }

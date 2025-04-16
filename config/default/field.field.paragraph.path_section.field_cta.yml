@@ -1,0 +1,23 @@
+uuid: c8f26ab6-7827-4c5c-805c-4a7f58081a7b
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_cta
+    - paragraphs.paragraphs_type.path_section
+  module:
+    - link
+id: paragraph.path_section.field_cta
+field_name: field_cta
+entity_type: paragraph
+bundle: path_section
+label: 'CTA Link'
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  title: 1
+  link_type: 17
+field_type: link

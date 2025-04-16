@@ -1,0 +1,23 @@
+uuid: 1e1f9746-5cfe-4121-bf46-7c1f8ab08c26
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_degree_lead_id
+    - node.type.degree
+id: node.degree.field_degree_lead_id
+field_name: field_degree_lead_id
+entity_type: node
+bundle: degree
+label: 'Lead ID'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  min: 0
+  max: null
+  prefix: ''
+  suffix: ''
+field_type: integer
