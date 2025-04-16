@@ -1,0 +1,320 @@
+﻿
+function GetTooltipImageName(position, radius, border) {
+    return "vtooltip-" + position + "-" + radius.toString() + "-" + border.toString() + ".sepng";
+}
+
+(function ($) {
+
+    function vt_showing() {
+        $(document).trigger("vtooltipshowing");
+    };
+    function vt_hiding(){
+        $(document).trigger("vtooltiphiding");
+    };
+
+    function wrapTipContent(obj, radius, border, arrowPos, width, height) {
+        var tip = $("<div>");
+        tip.data("arrowOffset", { X: 0, Y: 0 });
+        var enableScrolling = ((width) && (height));
+        if (enableScrolling) {
+            alert("Enabled Scolling Detected.  Not implemented yet");
+        }
+        tip.css({
+            position: "absolute",
+            top: 200,
+            left: 200,
+            width: (!width) ? "auto" : width,
+            height: (!height) ? "auto" : height,
+            border: "dashed 0px black",
+            visibility: "hidden"
+        })
+        // Top element
+        var t = $("<div class=\"tt-top\"/>");
+        t.css({
+            position: "relative",
+            top: 0,
+            left: 0,
+            height: radius,
+            width: "100%"
+        });
+        // top left element
+        var tl = $("<div class=\"tt-topleft\" />");
+        tl.css({
+            position: "absolute",
+            top: 0,
+            left: 0,
+            height: radius,
+            width: radius,
+            background: "url(" + GetTooltipImageName("TopLeft", radius, border) + ")"
+        });
+        // top center
+        var tc = $("<div class=\"tt-topcenter\" />");
+        tc.css({
+            position: "absolute",
+            background: "url(" + GetTooltipImageName("Top", radius, border) + ")",
+            top: 0,
+            left: radius,
+            height: radius,
+            width: width - (radius * 2)
+        })
+        // top right
+        var tr = $("<div class=\"tt-topright\" />");
+        tr.css({
+            position: "absolute",
+            top: 0,
+            left: width - radius,
+            height: radius,
+            width: radius,
+            background: "url(" + GetTooltipImageName("TopRight", radius, border) + ")"
+        });
+
+        tip.append(t);
+        t.append(tl);
+        t.append(tc);
+        t.append(tr);
+
+        // middle element
+        var m = $("<div class=\"tt-middle\"/>");
+        m.css({
+            position: "absolute",
+            top: radius,
+            left: 0,
+            width: (width) ? width : "auto",
+            height: (height) ? height - (radius * 2) : "auto"
+        });
+        // middle left element
+        var ml = $("<div class=\"tt-middleLeft\" />");
+        ml.css({
+            position: "absolute",
+            background: "url(" + GetTooltipImageName("Left", radius, border) + ")",
+            top: 0,
+            left: 0,
+            width: radius,
+            height: radius
+        });
+        // middle center element
+        var mc = $("<div class=\"tt-middleCenter\" />");
+        mc.css({
+            position: "absolute",
+            top: 0,
+            left: radius,
+            width: width - (radius * 2),
+            background: "url(" + GetTooltipImageName("Center", radius, border) + ")"
+        });
+        // middle right element
+        var mr = $("<div class=\"tt-middleRight\" />");
+        mr.css({
+            position: "absolute",
+            background: "url(" + GetTooltipImageName("Right", radius, border) + ")",
+            top: 0,
+            left: width - radius,
+            width: radius
+        });
+
+        tip.append(m);
+        m.append(ml);
+        m.append(mc);
+        m.append(mr);
+
+        // bottom element
+        var b = $("<div class=\"tt-bottom\"/>");
+        b.css({
+            position: "absolute",
+            left: 0,
+            top: radius * 2,
+            width: width,
+            height: radius
+        })
+        // bottem left element
+        var bl = $("<div class=\"tt-bottomLeft\" />");
+        bl.css({
+            position: "absolute",
+            background: "url(" + GetTooltipImageName("BottomLeft", radius, border) + ")",
+            top: 0,
+            left: 0,
+            width: radius,
+            height: radius
+        });
+        // bottom center element
+        var bc = $("<div class=\"tt-bottomCenter\" />");
+        bc.css({
+            position: "absolute",
+            background: "url(" + GetTooltipImageName("Bottom", radius, border) + ")",
+            top: 0,
+            left: radius,
+            width: width - (radius * 2),
+            height: radius
+        });
+        // bottom right element
+        var br = $("<div class=\"tt-bottomRight\" />");
+        br.css({
+            position: "absolute",
+            background: "url(" + GetTooltipImageName("BottomRight", radius, border) + ")",
+            top: 0,
+            left: width - radius,
+            width: radius,
+            height: radius
+        });
+
+        tip.append(b);
+        b.append(bl);
+        b.append(bc);
+        b.append(br);
+
+        var d = obj.detach();
+        d.css({ display: "" });
+        mc.append(d);
+
+        $("body").append(tip);
+        m.height(d.outerHeight());
+        if (arrowPos[0] == "top") {
+            tl.css("top", (radius - border));
+            tc.css("top", (radius - border));
+            tr.css("top", (radius - border));
+            t.height(radius + (radius - border));
+            var ta = $("<div class=\"tt-arrow\" />");
+            var arrowLeft = (arrowPos[1] == "left") ? radius : (arrowPos[1] == "right") ? width - (radius * 2) : (width - radius) / 2;
+            ta.css({
+                position: "absolute",
+                top: 1,
+                left: arrowLeft,
+                width: radius,
+                height: radius,
+                background: "url(" + GetTooltipImageName("TopArrow", radius, border) + ")"
+            })
+            t.append(ta);
+            m.css({ "top": radius + (radius - border) });
+            b.css("top", m.outerHeight() + ((radius * 2) - border));
+            tip.height(m.outerHeight() + ((radius * 3) - border));
+
+            tip.data("arrowOffset", { X: arrowLeft + (radius / 2), Y: 0 });
+
+        }
+        else if (arrowPos[0] == "bottom") {
+            b.height(radius + (radius - border));
+            var ba = $("<div class=\"tt-arrow\" />");
+            var arrowLeft = (arrowPos[1] == "left") ? radius : (arrowPos[1] == "right") ? width - (radius * 2) : (width - radius) / 2;
+            ba.css({
+                position: "absolute",
+                top: radius - border,
+                left: arrowLeft,
+                width: radius,
+                height: radius,
+                background: "url(" + GetTooltipImageName("BottomArrow", radius, border) + ")"
+            })
+            b.append(ba);
+            b.css("top", m.outerHeight() + (radius));
+            tip.height(m.outerHeight() + ((radius * 3) - border));
+            tip.data("arrowOffset", { X: arrowLeft + (radius / 2), Y: m.outerHeight() + ((radius * 3) - border) });
+        }
+        else if (arrowPos[0] == "left") {
+            m.width(width + (radius - border));
+            t.css("left", radius - border);
+            ml.css("left", radius - border);
+            mc.css("left", radius + (radius - border));
+            mr.css("left", (width - radius) + (radius - border));
+            b.css({ "left": radius - border, "top": radius + m.outerHeight() });
+            var arrowTop = (arrowPos[1] == "top") ? 0 : (arrowPos[1] == "bottom") ? m.outerHeight() - radius : (m.outerHeight() - radius) / 2;
+            var la = $("<div class=\"tt-arrow\" />");
+            la.css({
+                position: "absolute",
+                top: arrowTop,
+                left: 1,
+                width: radius,
+                height: radius,
+                background: "url(" + GetTooltipImageName("LeftArrow", radius, border) + ")"
+            })
+            m.append(la);
+            tip.data("arrowOffset", { X: 0, Y: (radius + arrowTop) + (radius / 2) });
+        }
+        else if (arrowPos[0] == "right") {
+            m.width(width + (radius - border));
+            b.css({ "top": radius + m.outerHeight() });
+            var la = $("<div class=\"tt-arrow\" />");
+            var arrowTop = (arrowPos[1] == "top") ? 0 : (arrowPos[1] == "bottom") ? m.outerHeight() - radius : (m.outerHeight() - radius) / 2;
+            la.css({
+                position: "absolute",
+                top: arrowTop,
+                left: width - border,
+                width: radius,
+                height: radius,
+                background: "url(" + GetTooltipImageName("RightArrow", radius, border) + ")"
+            })
+            m.append(la);
+            tip.data("arrowOffset", { X: width + radius, Y: (radius + arrowTop) + (radius / 2) });
+        }
+
+
+        mc.height(m.outerHeight());
+        mr.height(m.outerHeight());
+        ml.height(m.outerHeight());
+
+        tip.css({
+            visibility: "visible"
+        });
+        tip.hide();
+        return tip;
+    };
+
+    $.fn.extend({
+
+        vTooltip: function (tipObject, options) {
+
+            var defaults = {
+                'cornerRadius': 16,
+                'borderThickness': 2,
+                'tipLocation': ['left', 'top'],
+                'width': 250,
+                'height': null
+            };
+
+            var settings = $.extend(defaults, options);
+            var index = 0;
+
+            return this.each(function () {
+                index++;
+                var o = options;
+                var obj = $(this);
+
+                var tip = wrapTipContent(
+                            tipObject,
+                            settings.cornerRadius,
+                            settings.borderThickness,
+                            settings.tipLocation,
+                            settings.width,
+                            settings.height);
+
+                obj
+                .mouseover(function (e) {
+                    // calculate the location to show the popup.
+                    var offset = tip.data("arrowOffset");
+
+                    var top = $(this).offset().top + ((settings.tipLocation[0] == "top") ? $(this).outerHeight() : (settings.tipLocation[0] == "bottom") ? 0 : $(this).outerHeight() / 2) - offset.Y;
+                    var left = $(this).offset().left + ((settings.tipLocation[0] == "left") ? $(this).outerWidth() : (settings.tipLocation[0] == "right") ? 0 : $(this).outerWidth() / 2) - offset.X;
+                    tip.css({ top: top, left: left });
+                    vt_showing();
+                    if (settings.tipLocation[0] == "left"){
+                        tip.animate({ left: '+=5' }, 100).show();
+                    }
+                    else if (settings.tipLocation[0] == "right"){
+                        tip.animate({ left: '-=5' }, 100).show();
+                    }
+                    else if (settings.tipLocation[0] == "top"){
+                        tip.animate({ top: '+=5' }, 100).show();
+                    }
+                    else if (settings.tipLocation[0] == "bottom"){
+                        tip.animate({ top: '-=5' }, 100).show();
+                    }
+                    else{
+                        tip.fadeIn(200);
+                    }
+                })
+                .mouseout(function () {
+                    vt_hiding()
+                    tip.fadeOut(200);
+                });
+            });
+        }
+    });
+
+})(jQuery);

@@ -1,0 +1,357 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <title>Accredited Online University: Master's, Bachelor's, Associate's Degree  | Ashford University</title>
+        <link rel="stylesheet" type="text/css" href="css/form.css">
+        <script src="//code.jquery.com/jquery-1.10.1.min.js"></script>
+        <script src="//code.jquery.com/jquery-migrate-1.2.1.min.js"></script>
+        <script src="js/jquery.cookie.js"></script>
+        <script src="js/jqueryValidatePlugin.js"></script>
+        <script src="js/jquery.maskedinput.js"></script>
+        <script type="text/javascript">
+        
+        
+        
+        	// FB thank you conversion code
+			function fb_invoke() {
+				(function() {
+					var _fbq = window._fbq || (window._fbq = []);
+					if (!_fbq.loaded) {
+                        //console.log("connect.facebook.net Thank you fired");					
+						var fbds = document.createElement('script');
+						fbds.async = true;
+						fbds.src = '//connect.facebook.net/en_US/fbds.js';
+						var s = document.getElementsByTagName('script')[0];
+						s.parentNode.insertBefore(fbds, s);
+						_fbq.loaded = true;
+					}
+				})();
+				window._fbq = window._fbq || [];
+				window._fbq.push(['track', '6013337933278', {'value':'0.00','currency':'USD'}]);
+			}
+        
+        
+        
+            $.validator.setDefaults({
+                submitHandler: function() {
+                    $(".form_contact_info").fadeOut("slow", function(){
+                        $(".form_div").css ("padding-right","30px");
+                    });
+                    $(".form_footer").fadeOut("slow", function(){});
+                    $("#results").fadeIn("slow", function(){
+                        $(this).html('<img id="progressbar" src="images/ajax-loader.gif">');
+                    });                    
+                    var url = "lib/proxy.php";
+                    $.ajax({
+                        type:"POST",
+                        url: url,
+                        data: $("#signupForm").serialize(),
+                        success: function() {},
+                        error: function() {
+                            $('#results').css ('font-size','10pt');
+                            $('#results').css ('text-align', 'left');
+                            $('#results').html("Opps, something failed.  <a href='#' onclick='location.reload();'>Please try again.</a>");
+                        }
+                    }).done(function(){
+                        $('#progressbar').fadeOut("slow");
+                        $('#results').css ('font-size','10pt');
+                        $('#results').css ('text-align', 'left');
+                        $("#results").fadeIn("slow", function(){
+                            $('#results').html("<span>Thank you for investing in yourself.  Congratulations, you've taken a bold first step toward a new future. Your Admissions Counselor will call you very soon to answer any questions. Be ready for their call!");
+                        });
+                        fb_invoke();
+                    });
+                }
+            });
+            $().ready(function(){
+                $.cookie("test", "true");
+                if ($.cookie("test")){
+                    $('#cookiestatus').value = "enabled";
+                }else{
+                    $('#cookiestatus').value = "disabled";
+                }
+                $("#zip").mask("99999");
+                $("#phone").mask("(999) 999-9999");
+                
+                
+				// US#34071                
+				jQuery.validator.addMethod("checkState",function(value) {
+					if ($("#state").val() == "MA") {
+						return false;
+					}
+					else {
+						return true;	
+					}
+				}, "<img src='images/remove.png'>Programs currently not available in this state.");
+				jQuery.validator.classRuleSettings.checkState = { checkState: true };
+                
+                
+                $("#signupForm").validate({
+                    rules: {
+                        programselect: "required",
+                        firstname: "required",
+                        lastname: "required",
+                        address1: "required",
+                        city: "required",
+                        state: "required",
+                        zipcode: "required",
+                        phone1: "required",
+                        emailaddress: {required:true,email:true},
+                        ddagegroup_ashford: "required"
+                    },
+                    messages: {
+                        firstname: "<img src='images/remove.png'>",
+                        lastname: "<img src='images/remove.png'>", 
+                        address1: "<img src='images/remove.png'>",
+                        city: "<img src='images/remove.png'>",
+                        state: "<img src='images/remove.png'>",
+                        zipcode: "<img src='images/remove.png'>",
+                        phone1: "<img src='images/remove.png'>",
+                        emailaddress: "<img src='images/remove.png'>",
+                        ddagegroup_ashford: "<img src='images/remove.png'>"
+                    }
+                });
+            });
+        </script>
+    </head>
+    <body>
+        <div id="fb-root"></div>
+        <script>
+        window.fbAsyncInit = function() {
+            FB.init({
+              appId      : '1400748923512686',
+              status     : true,
+              xfbml      : true
+            });
+            FB.getLoginStatus(function(response) {
+            if (response.status === 'connected') {
+            // the user is logged in and has authenticated your
+            // app, and response.authResponse supplies
+            // the user's ID, a valid access token, a signed
+            // request, and the time the access token 
+            // and signed request each expire
+            var uid = response.authResponse.userID;
+            var accessToken = response.authResponse.accessToken;
+            FB.api('/me', function(response){
+                $('#firstname').val(response.first_name);
+                $('#lastname').val(response.last_name);
+                $('#email').val(response.email);
+                //$.each(response, function(key, value){
+                //    alert(key + ": " +value);
+                //});
+            });
+            } else if (response.status === 'not_authorized') {
+            // the user is logged in to Facebook, 
+            // but has not authenticated your app
+            } else {
+            // the user isn't logged in to Facebook.
+            }
+            });
+        };
+
+
+        (function(d, s, id){
+         var js, fjs = d.getElementsByTagName(s)[0];
+            if (d.getElementById(id)) {return;}
+            js = d.createElement(s); js.id = id;
+            js.src = "//connect.facebook.net/en_US/all.js";
+            fjs.parentNode.insertBefore(js, fjs);
+        }(document, 'script', 'facebook-jssdk'));
+        </script>
+        
+        
+
+
+        
+        
+        <div class="form_div">
+            <div class="form_header">
+                <h2>Request More Details</h2>
+                <span>You'll be contacted within 24 hours or you can call us toll-free at <i>866.253.7474</i>.</span>
+            </div>
+            <div id="results"></div>
+            <div class="form_contact_info">
+                <form name="signupForm" id="signupForm" action="" method="">
+                    <input id="referredBy" name="referrer" type="hidden" value="">
+                    <input id="pageSuccess" name="pageSuccess" type="hidden" value="/3414.htm">
+                    <input id="originpage" name="originpage" value="" type="hidden" />
+                    <input id="designid" name="designid" value="/static/info/16705.htm" type="hidden" />
+                    <input id="clientdocumentid" name="clientdocumentid" value="261" type="hidden" />
+                    <input id="campus" name="campus" value="167" type="hidden" />
+                    <input id="sourceid" name="sourceid" value="C98D74" type="hidden" />
+                    <input id="hosturl" name="hosturl" value="" type="hidden" />
+                    <input id="sourcecode" name="sourcecode" value="" type="hidden" />
+                    <input id="utm_campaign" name="utm_campaign" value="" type="hidden" />
+                    <input id="utm_content" name="utm_content" value="" type="hidden" />
+                    <input id="utm_source" name="utm_source" value="" type="hidden" />
+                    <input id="utm_medium" name="utm_medium" value="" type="hidden" />
+                    <input id="utm_term" name="utm_term" value="" type="hidden" />
+                    <input id="Engine_ID" name="Engine_ID" value="" type="hidden" />
+                    <input id="Search_Keyword" name="Search_Keyword" value="" type="hidden" />
+                    <input id="Search_Type" name="Search_Type" value="" type="hidden" />
+                    <input id="IsTestMode" name="IsTestMode" value="" type="hidden" />
+                    <input id="visitorid" name="visitorid" value="" type="hidden" />
+                    <input id="AffiliateId" name="AffiliateId" value="" type="hidden" />
+                    <input id="emailLeadOnly" name="emailLeadOnly" value="false" type="hidden" />
+                    <input id="emailLeadAddress" name="emailLeadAddress" value="" type="hidden" />
+                    <input id="refererurl" name="refererurl" value="www.facebook.com" type="hidden" />
+                    <input id="cookiestatus" name="cookiestatus" value="" type="hidden" /> 
+                    <input id="consent_to_call" name="consent_to_call" value="PEWC" type="hidden" /> 
+                    <input id="revisionID" name="revisionID" value="ASHFB.101514" type="hidden" />
+                    <input id="address2" name="address2" value="" type="hidden" />                            
+                    <input id="emailconfirmation" name="emailconfirmation" value="" type="hidden" />
+                    <input id="gv" name="ddEducationLevel_Ashford" value="" type="hidden" />
+                    <input id="employer" name="CurrentEmployer" value="" type="hidden" />
+                    <input id="militaryaffiliationcode" name="militaryaffiliationcode" value="None" type="hidden" />
+                    <input id="ddclientdegreeid" name="ddclientdegreeid" value="1295" type="hidden" />
+                    <label for="areaofinterest">
+                        <span>Area of Interest:</span>
+                        <select name="programselect" id="areaofinterest" class="form_aoi_select">
+                            <option value="1">Online Associate's Degrees</option>
+                            <option value="2">Online Bachelor's Degrees</option>
+                            <option value="3">Online Master's Degrees</option>
+                            <option value="4">Clinton, Iowa Campus</option>
+                        </select>
+                    </label>
+                    <label for="firstname">
+                        <span>First Name</span>
+                        <input name="firstname" id="firstname" type="text">
+                    </label>
+                    <label for="lastname">
+                        <span>Last Name</span>
+                        <input name="lastname" id="lastname" type="text">
+                    </label>
+                    <label for="address">
+                        <span>Address</span>
+                        <input name="address1" id="address" class="form_address_input" type="text" >
+                    </label>
+                    <div class="form_city_state">
+                        <div class="form_city">
+                            <label for="city">
+                                <span>City</span>
+                                <input name="city" id="city" type="text">
+                            </label>
+                        </div>
+                        <div class="form_state">
+                            <label for="state">
+                                <span>State</span>
+                                <select name="state" id="state"     class="checkState">
+                                    <option value="">Select State</option>
+                                    <option value="AL">Alabama</option>
+                                    <option value="AK">Alaska</option>
+                                    <option value="AZ">Arizona</option>
+                                    <option value="AR">Arkansas</option>
+                                    <option value="CA">California</option>
+                                    <option value="CO">Colorado</option>
+                                    <option value="CT">Connecticut</option>
+                                    <option value="DE">Delaware</option>
+                                    <option value="DC">District of Columbia</option>
+                                    <option value="FL">Florida</option>
+                                    <option value="GA">Georgia</option>
+                                    <option value="HI">Hawaii</option>
+                                    <option value="ID">Idaho</option>
+                                    <option value="IL">Illinois</option>
+                                    <option value="IN">Indiana</option>
+                                    <option value="IA">Iowa</option>
+                                    <option value="KS">Kansas</option>
+                                    <option value="KY">Kentucky</option>
+                                    <option value="LA">Louisiana</option>
+                                    <option value="ME">Maine</option>
+                                    <option value="MD">Maryland</option>
+                                    <option value="MA">Massachusetts</option>
+                                    <option value="MI">Michigan</option>
+                                    <option value="MN">Minnesota</option>
+                                    <option value="MS">Mississippi</option>
+                                    <option value="MO">Missouri</option>
+                                    <option value="MT">Montana</option>
+                                    <option value="NE">Nebraska</option>
+                                    <option value="NV">Nevada</option>
+                                    <option value="NH">New Hampshire</option>
+                                    <option value="NJ">New Jersey</option>
+                                    <option value="NM">New Mexico</option>
+                                    <option value="NY">New York</option>
+                                    <option value="NC">North Carolina</option>
+                                    <option value="ND">North Dakota</option>
+                                    <option value="OH">Ohio</option>
+                                    <option value="OK">Oklahoma</option>
+                                    <option value="OR">Oregon</option>
+                                    <option value="PA">Pennsylvania</option>
+                                    <option value="RI">Rhode Island</option>
+                                    <option value="SC">South Carolina</option>
+                                    <option value="SD">South Dakota</option>
+                                    <option value="TN">Tennessee</option>
+                                    <option value="TX">Texas</option>
+                                    <option value="UT">Utah</option>
+                                    <option value="VT">Vermont</option>
+                                    <option value="VA">Virginia</option>
+                                    <option value="WA">Washington</option>
+                                    <option value="WV">West Virginia</option>
+                                    <option value="WI">Wisconsin</option>
+                                    <option value="WY">Wyoming</option>
+                                    <option value="AA">Armed Forces Americas</option>
+                                    <option value="AE">Armed Forces Europe</option>
+                                    <option value="AP">Armed Forces Pacific</option>
+                                    <option value="PR">Puerto Rico</option>
+                                    <option value="GU">Guam</option>
+                                </select>
+                            </label>
+                        </div>
+                    </div>
+                    <label for="zip">
+                        <span>Zip:</span>
+                        <input name="zipcode" id="zip" type="text">
+                    </label>
+                    <label for="phone">
+                        <span>Phone</span>
+                        <input name="phone1" id="phone" type="text">
+                    </label>
+                    <label for="email">
+                        <span>Email Address:</span>
+                        <input name="emailaddress" id="email" type="text">
+                    </label>
+                    <label for="age">
+                        <span>Age</span>
+                        <select name="ddagegroup_ashford" id="age">
+                            <option value="">Select a range...</option>
+                            <option value="21 or UNDER">21 or Under</option>
+                            <option value="22-35">22-35</option>
+                            <option value="36-45">36-45</option>
+                            <option value="46-55">46-55</option>
+                            <option value="56 OR OVER">56 or ABOVE</option>
+                        </select>
+                    </label>
+                    
+                    <div class="form_footer">
+						<span>
+							<br/>By submitting this form, I consent to receive phone calls, pre-recorded messages and/or text messages about educational services from Ashford University at the phone number(s) provided, including a wireless number, using automated technology. Submitting this form is required for Ashford University to contact me, without obligation to attend the University.  <br/><br/>Certain degree programs may not be available in all states. id=ASHFB.101514
+						</span>
+            		</div>
+            		
+                    <div class="form_submit_button">
+                        <label for="submit">
+                            <span></span>
+                            <input name="submit" id="submit" type="image" src="images/button_image.jpg" alt="Submit" >
+                        </label>
+                    </div>
+                </form>
+            </div>
+
+        </div>
+        
+        
+		<script>
+			// US#34071
+			$().ready(function(){
+				$("#state").rules("add", {
+					required: true ,
+					messages: {
+						required: "<img src='images/remove.png'>"
+					}
+				});
+			});
+		</script>        
+        
+        
+    </body>
+</html>

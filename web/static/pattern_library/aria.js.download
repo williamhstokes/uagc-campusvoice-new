@@ -1,0 +1,72 @@
+﻿//aria tags
+$(document).ready(function () {
+    
+    SettingUpLabels();
+    // Set role=banner on #branding wrapper div.
+    $(".banner, #banner").attr("role", "banner");
+    $(".Banner, #Banner").attr("role", "banner");
+    $(".navbar-nav").attr("role", "tablist");
+    $(".navbar-nav > li").attr("role", "tab");
+    $(".innerTab").attr("role", "tab");
+
+    $(".btn").attr("role", "button");
+
+    //$("h3").each(function () {
+        
+    //    if ($.trim($(this).text()).length <= 0) {
+    //        $(this).remove();
+           
+    //    }
+        
+    //});
+   
+    $(".level-1-paragraph > .first-child").each(function () {
+        var ele = findDeepest($(this));
+        ele.attr("role", "heading");
+        ele.attr("aria-level", "1");
+    });
+    $(".level-1 > .first-child").each(function () {
+        var ele = findDeepest($(this));
+        ele.attr("role", "heading");
+        ele.attr("aria-level", "1");
+    });
+    $(".level-2-composite > .first-child").each(function () {
+        var ele = findDeepest($(this));
+        ele.attr("role", "heading");
+        ele.attr("aria-level", "2");
+    });
+    $(".level-3-composite > .first-child").each(function () {
+        var ele = findDeepest($(this));
+        ele.attr("role", "heading");
+        ele.attr("aria-level", "3");
+    });
+
+
+});
+
+function SettingUpLabels() {
+    $(".middle").each(function () {
+        try{
+            var title = $(".Title", this);
+            var ele = findDeepest(title);
+            var questionElement = $(".Control >input", this);
+            if (questionElement==undefined || questionElement.length == 0) {
+                questionElement = $(".Control >select", this);
+            }
+            if ( ele.html()!=null && questionElement.length > 0) {
+                questionElement.attr("aria-label", ele.html().trim());
+            }
+        }catch(e){
+        }
+       // ele.attr("aria-level", "3");
+    });
+}
+
+function findDeepest(ele) {
+    var $target = ele.children();
+
+    while ($target.length) {
+        $target = $target.children();
+    }
+    return $target.end();
+}

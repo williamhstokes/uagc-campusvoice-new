@@ -1,0 +1,2062 @@
+<!DOCTYPE html>
+<!-- saved from url=(0014)about:internet -->
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+        <script>
+           
+            if (navigator.userAgent.match(/Windows Phone/i)) {
+                var msViewportStyle = document.createElement("style");
+                msViewportStyle.appendChild(
+                  document.createTextNode(
+                    "@-ms-viewport{width:auto!important}"
+                  )
+                );
+                document.getElementsByTagName("head")[0].
+                  appendChild(msViewportStyle);
+            }
+   
+        </script>
+        <title>
+	Ashford University -&nbsp;Net Price Calculator
+</title>
+            <link href="./bootstrap.css" rel="stylesheet">
+            <link id="ctl00_ctl00_mainStyle" rel="Stylesheet" type="text/css" href="./Style.ashx">
+    
+    <style>
+       
+         .markerBorderColor{
+            border:solid 1px red;
+            display:inline-block;
+            line-height:0px;
+        }
+         .markerBorderColor >input:not([type]){
+             line-height:initial;
+         }
+         .markerBorderColor >input,select{
+             margin-left:0px!important;
+             margin-right:0px!important;
+             margin-top:0px!important;
+             margin-bottom:0px!important;
+         }
+         .Question.inerror > .middle{
+             border-width:0px;
+         }
+         ::-webkit-input-placeholder {
+             color: #b3b3b3;
+             
+            }
+            :-moz-placeholder { /* older Firefox*/
+             color: #b3b3b3;
+            }
+            ::-moz-placeholder { /* Firefox 19+ */ 
+             color: #b3b3b3;
+            } 
+            :-ms-input-placeholder { 
+             color: #b3b3b3;
+            }
+            .FullName > .middle > .ControlPlaceHolder{
+                margin-left:5px;
+            }
+            .SingleCoulmn{
+                margin-left:5px !important;
+                float:left !important;
+            }
+            .clearBtn{
+                margin-top:15px;
+            }
+    </style>
+    
+    <style>
+        /*for bigger screens to adjust help icon close to question*/
+        
+            @media(min-width:1200px) {
+                .helpIconSurvey {
+                    right: 120px !important;
+                }
+            }
+        
+        @media only screen and (min-device-width : 320px) and (max-device-width : 736px) {
+          select {
+                font-size: 16px;
+                background: #eee;
+              
+            }
+           input {
+                font-size: 16px;
+                background: #eee;
+              
+            }
+           input[type=radio] {
+                width: 20px;
+                height: 20px;
+            }
+           input[type=checkbox] {
+                width: 20px;
+                height: 20px;
+               
+            }
+            .CheckBox .middle .Title{
+               margin-left:40px !important;
+               margin-top:5px !important;
+           }
+            
+            input[type=radio] {
+                width: 20px;
+                height: 20px;
+            }
+            input[type=radio] + label{
+                vertical-align:middle;
+                margin-bottom:10px;
+            }
+           
+         }
+
+        
+       
+        .SurveyHelp{
+            display:none;
+        }
+        .middle>.Error{
+            clear:both;
+            float:left;
+        }
+      .selected.SurveyElement{
+          background-color:transparent;
+      }
+
+      .error {
+            -moz-box-shadow: 0 0 10px #888;
+			-webkit-box-shadow: 0 0 10px#888;
+			box-shadow: 0 0 7px #888;
+           
+        }
+
+        input[type=number]::-webkit-outer-spin-button,
+        input[type=number]::-webkit-inner-spin-button {
+            -webkit-appearance: none;
+            margin: 0;
+        }
+
+        input[type=number] {
+            -moz-appearance:textfield;
+        }
+
+        .SurveyElement.selected {
+          background-color:none;
+        }
+
+        .Question.selected > .middle {
+          border-width:1px;
+         border-color:transparent;
+         background-color:transparent;
+        }
+
+      
+       
+    </style>
+
+
+        <!--[if lte IE 8]>
+        <style>
+            .modal-dialog {
+                width: 50%;
+            }
+        </style>
+        <![endif]-->
+        
+        <style type="text/css">
+            
+            .SurveyPresenter {
+                position: relative;
+            }
+            table.SurveyStyle {
+                border-collapse: separate;
+            }
+
+        </style>
+        <!--[if IE 6]>
+        <script type="text/javascript">
+            var _ie6 = true;
+        </script>
+        <![endif]-->
+        
+        
+               <script></script><!-- Google Tag Manager --> 
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start': 
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0], 
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src= 
+'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f); 
+})(window,document,'script','dataLayer','GTM-TD4RZ4);</script> 
+<!-- End Google Tag Manager --><script></script>
+        </head>
+    <body id="ctl00_ctl00_Body1" style="">
+        <form name="aspnetForm" method="post" action="https://ashford.studentaidcalculator.com/survey.aspx" onsubmit="javascript:return WebForm_OnSubmit();" id="aspnetForm">
+<div>
+<input type="hidden" name="__EVENTTARGET" id="__EVENTTARGET" value="" autocomplete="off">
+<input type="hidden" name="__EVENTARGUMENT" id="__EVENTARGUMENT" value="" autocomplete="off">
+<input type="hidden" name="__VIEWSTATE" id="__VIEWSTATE" value="/wEPDwUKMTMxNTA0MTQ4NA9kFgJmD2QWAmYPZBYEZg9kFgICBA8WAh4EaHJlZgULL1N0eWxlLmFzaHhkAgEPZBYEZg9kFgICAw9kFgoCAg9kFgICAQ9kFgRmD2QWAgIBDxYCHgtfIUl0ZW1Db3VudAICFgRmD2QWAmYPDxYEHg9Db21tYW5kQXJndW1lbnQFATEeB0VuYWJsZWRoZBYCZg8VAQdFbmdsaXNoZAICD2QWAmYPDxYCHwIFATJkFgJmDxUBCEVzcGHDsW9sZAICDw8WAh4HVmlzaWJsZWdkZAIDD2QWCgICD2QWBmYPZBYCAgEPFgIfAQICFgRmD2QWAmYPDxYEHwIFATEfA2hkFgJmDxUBB0VuZ2xpc2hkAgIPZBYCZg8PFgIfAgUBMmQWAmYPFQEIRXNwYcOxb2xkAgEPFgIeBXN0eWxlBRt0ZXh0LWFsaWduOmxlZnQ7ZmxvYXQ6bm9uZTsWAgIBDw8WBB4IQ3NzQ2xhc3MFIWludGVybmFsIHZhbGlkYXRlIGJ0biBidG4tcHJpbWFyeR4EXyFTQgICZGQCAg9kFgICAQ8PFgQfBgUhaW50ZXJuYWwgdmFsaWRhdGUgYnRuIGJ0bi1wcmltYXJ5HwcCAmRkAgMPZBYGZg9kFgICAQ8WAh8BAgIWBGYPZBYCZg8PFgQfAgUBMR8DaGQWAmYPFQEHRW5nbGlzaGQCAg9kFgJmDw8WAh8CBQEyZBYCZg8VAQhFc3Bhw7FvbGQCAQ8WAh8FBRt0ZXh0LWFsaWduOmxlZnQ7ZmxvYXQ6bm9uZTsWAgIBDw8WBB8GBSFpbnRlcm5hbCB2YWxpZGF0ZSBidG4gYnRuLXByaW1hcnkfBwICZGQCAg9kFgICAQ8PFgQfBgUhaW50ZXJuYWwgdmFsaWRhdGUgYnRuIGJ0bi1wcmltYXJ5HwcCAmRkAgQPZBYGZg9kFgICAQ8WAh8BAgIWBGYPZBYCZg8PFgQfAgUBMR8DaGQWAmYPFQEHRW5nbGlzaGQCAg9kFgJmDw8WAh8CBQEyZBYCZg8VAQhFc3Bhw7FvbGQCAQ8WAh8FBRt0ZXh0LWFsaWduOmxlZnQ7ZmxvYXQ6bm9uZTsWAgIBDw8WBB8GBSFpbnRlcm5hbCB2YWxpZGF0ZSBidG4gYnRuLXByaW1hcnkfBwICZGQCAg9kFgICAQ8PFgQfBgUhaW50ZXJuYWwgdmFsaWRhdGUgYnRuIGJ0bi1wcmltYXJ5HwcCAmRkAgUPFCsAAmQywDYAAQAAAP////8BAAAAAAAAAAQBAAAA+wFTeXN0ZW0uQ29sbGVjdGlvbnMuR2VuZXJpYy5EaWN0aW9uYXJ5YDJbW1N5c3RlbS5JbnQzMiwgbXNjb3JsaWIsIFZlcnNpb249NC4wLjAuMCwgQ3VsdHVyZT1uZXV0cmFsLCBQdWJsaWNLZXlUb2tlbj1iNzdhNWM1NjE5MzRlMDg5XSxbUmV6b2x2ZS5TdXJ2ZXlFbmdpbmUuTW9kZWwuQW5zd2Vycy5BbnN3ZXIsIFN1cnZleUVuZ2luZS5Nb2RlbCwgVmVyc2lvbj02LjAuMC41LCBDdWx0dXJlPW5ldXRyYWwsIFB1YmxpY0tleVRva2VuPW51bGxdXQQAAAAHVmVyc2lvbghDb21wYXJlcghIYXNoU2l6ZQ1LZXlWYWx1ZVBhaXJzAAMAAwiRAVN5c3RlbS5Db2xsZWN0aW9ucy5HZW5lcmljLkdlbmVyaWNFcXVhbGl0eUNvbXBhcmVyYDFbW1N5c3RlbS5JbnQzMiwgbXNjb3JsaWIsIFZlcnNpb249NC4wLjAuMCwgQ3VsdHVyZT1uZXV0cmFsLCBQdWJsaWNLZXlUb2tlbj1iNzdhNWM1NjE5MzRlMDg5XV0I/wFTeXN0ZW0uQ29sbGVjdGlvbnMuR2VuZXJpYy5LZXlWYWx1ZVBhaXJgMltbU3lzdGVtLkludDMyLCBtc2NvcmxpYiwgVmVyc2lvbj00LjAuMC4wLCBDdWx0dXJlPW5ldXRyYWwsIFB1YmxpY0tleVRva2VuPWI3N2E1YzU2MTkzNGUwODldLFtSZXpvbHZlLlN1cnZleUVuZ2luZS5Nb2RlbC5BbnN3ZXJzLkFuc3dlciwgU3VydmV5RW5naW5lLk1vZGVsLCBWZXJzaW9uPTYuMC4wLjUsIEN1bHR1cmU9bmV1dHJhbCwgUHVibGljS2V5VG9rZW49bnVsbF1dW10sAAAACQIAAABZAAAACQMAAAAEAgAAAJEBU3lzdGVtLkNvbGxlY3Rpb25zLkdlbmVyaWMuR2VuZXJpY0VxdWFsaXR5Q29tcGFyZXJgMVtbU3lzdGVtLkludDMyLCBtc2NvcmxpYiwgVmVyc2lvbj00LjAuMC4wLCBDdWx0dXJlPW5ldXRyYWwsIFB1YmxpY0tleVRva2VuPWI3N2E1YzU2MTkzNGUwODldXQAAAAAHAwAAAAABAAAALAAAAAP9AVN5c3RlbS5Db2xsZWN0aW9ucy5HZW5lcmljLktleVZhbHVlUGFpcmAyW1tTeXN0ZW0uSW50MzIsIG1zY29ybGliLCBWZXJzaW9uPTQuMC4wLjAsIEN1bHR1cmU9bmV1dHJhbCwgUHVibGljS2V5VG9rZW49Yjc3YTVjNTYxOTM0ZTA4OV0sW1Jlem9sdmUuU3VydmV5RW5naW5lLk1vZGVsLkFuc3dlcnMuQW5zd2VyLCBTdXJ2ZXlFbmdpbmUuTW9kZWwsIFZlcnNpb249Ni4wLjAuNSwgQ3VsdHVyZT1uZXV0cmFsLCBQdWJsaWNLZXlUb2tlbj1udWxsXV0MBQAAAElTdXJ2ZXlFbmdpbmUuTW9kZWwsIFZlcnNpb249Ni4wLjAuNSwgQ3VsdHVyZT1uZXV0cmFsLCBQdWJsaWNLZXlUb2tlbj1udWxsBPz////9AVN5c3RlbS5Db2xsZWN0aW9ucy5HZW5lcmljLktleVZhbHVlUGFpcmAyW1tTeXN0ZW0uSW50MzIsIG1zY29ybGliLCBWZXJzaW9uPTQuMC4wLjAsIEN1bHR1cmU9bmV1dHJhbCwgUHVibGljS2V5VG9rZW49Yjc3YTVjNTYxOTM0ZTA4OV0sW1Jlem9sdmUuU3VydmV5RW5naW5lLk1vZGVsLkFuc3dlcnMuQW5zd2VyLCBTdXJ2ZXlFbmdpbmUuTW9kZWwsIFZlcnNpb249Ni4wLjAuNSwgQ3VsdHVyZT1uZXV0cmFsLCBQdWJsaWNLZXlUb2tlbj1udWxsXV0CAAAAA2tleQV2YWx1ZQAECClSZXpvbHZlLlN1cnZleUVuZ2luZS5Nb2RlbC5BbnN3ZXJzLkFuc3dlcgUAAAAQBwAACQYAAAAB+f////z////SEwAACQgAAAAB9/////z////TEwAACQoAAAAB9f////z///8uAAAACQwAAAAB8/////z///8lAAAACQ4AAAAB8f////z////bDgAACRAAAAAB7/////z////aDgAACRIAAAAB7f////z////4DgAACRQAAAAB6/////z////eDgAACRYAAAAB6f////z///8XDAAACRgAAAAB5/////z////cDgAACRoAAAAB5f////z///8nAAAACRwAAAAB4/////z///8PAQAACR4AAAAB4f////z///9tAQAACSAAAAAB3/////z///+HFAAACSIAAAAB3f////z///8iFAAACSQAAAAB2/////z////LAAAACSYAAAAB2f////z///9TBAAACSgAAAAB1/////z///8zDAAACSoAAAAB1f////z///+JBAAACSwAAAAB0/////z///93AQAACS4AAAAB0f////z///8wAAAACTAAAAABz/////z///+UAQAACTIAAAABzf////z///8tAAAACTQAAAABy/////z///8sAAAACTYAAAAByf////z///9WBAAACTgAAAABx/////z///92AAAACToAAAABxf////z///91AAAACTwAAAABw/////z///98BAAACT4AAAABwf////z///8CAQAACUAAAAABv/////z///8LAAAACUIAAAABvf////z///8NAAAACUQAAAABu/////z///9wDAAACUYAAAABuf////z///8KAgAACUgAAAABt/////z///8dAAAACUoAAAABtf////z///8eAAAACUwAAAABs/////z///8KFgAACU4AAAABsf////z///+ZAAAACVAAAAABr/////z////XCwAACVIAAAABrf////z////YCwAACVQAAAABq/////z////TCwAACVYAAAABqf////z///89AAAACVgAAAABp/////z////UCwAACVoAAAABpf////z////VCwAACVwAAAAMXQAAAElTeXN0ZW0sIFZlcnNpb249NC4wLjAuMCwgQ3VsdHVyZT1uZXV0cmFsLCBQdWJsaWNLZXlUb2tlbj1iNzdhNWM1NjE5MzRlMDg5BQYAAAApUmV6b2x2ZS5TdXJ2ZXlFbmdpbmUuTW9kZWwuQW5zd2Vycy5BbnN3ZXINAAAADkFuc3dlck1vZGlmaWVkD1Byb3BlcnR5Q2hhbmdlZAhtRmllbGRJZA1tUXVlc3Rpb25OYW1lBm1TdGF0ZRdCaW5kaW5nTGlzdGAxK2FkZE5ld1BvcyRCaW5kaW5nTGlzdGAxK3JhaXNlTGlzdENoYW5nZWRFdmVudHMkQmluZGluZ0xpc3RgMStyYWlzZUl0ZW1DaGFuZ2VkRXZlbnRzFkJpbmRpbmdMaXN0YDErYWxsb3dOZXcXQmluZGluZ0xpc3RgMSthbGxvd0VkaXQZQmluZGluZ0xpc3RgMSthbGxvd1JlbW92ZR1CaW5kaW5nTGlzdGAxK3VzZXJTZXRBbGxvd05ldxJDb2xsZWN0aW9uYDEraXRlbXMDBAABBAAAAAAAAAADE1N5c3RlbS5FdmVudEhhbmRsZXIxU3lzdGVtLkNvbXBvbmVudE1vZGVsLlByb3BlcnR5Q2hhbmdlZEV2ZW50SGFuZGxlcl0AAAAIL1Jlem9sdmUuU3VydmV5RW5naW5lLk1vZGVsLkFuc3dlcnMuZUFuc3dlclN0YXRlBQAAAAgBAQEBAQF/U3lzdGVtLkNvbGxlY3Rpb25zLkdlbmVyaWMuTGlzdGAxW1tTeXN0ZW0uU3RyaW5nLCBtc2NvcmxpYiwgVmVyc2lvbj00LjAuMC4wLCBDdWx0dXJlPW5ldXRyYWwsIFB1YmxpY0tleVRva2VuPWI3N2E1YzU2MTkzNGUwODldXQUAAAAKChAHAAAKBaL///8vUmV6b2x2ZS5TdXJ2ZXlFbmdpbmUuTW9kZWwuQW5zd2Vycy5lQW5zd2VyU3RhdGUBAAAAB3ZhbHVlX18ACAUAAAABAAAA/////wEAAAEBAAlfAAAAAQgAAAAGAAAACgrSEwAACgGg////ov///wEAAAD/////AQAAAQEACWEAAAABCgAAAAYAAAAKCtMTAAAKAZ7///+i////AQAAAP////8BAAABAQAJYwAAAAEMAAAABgAAAAoKLgAAAAoBnP///6L///8BAAAA/////wEAAAEBAAllAAAAAQ4AAAAGAAAACgolAAAACgGa////ov///wEAAAD/////AQAAAQEACWcAAAABEAAAAAYAAAAKCtsOAAAKAZj///+i////AQAAAP////8BAAABAQAJaQAAAAESAAAABgAAAAoK2g4AAAoBlv///6L///8BAAAA/////wEAAAEBAAlrAAAAARQAAAAGAAAACgr4DgAACgGU////ov///wEAAAD/////AQAAAQEACW0AAAABFgAAAAYAAAAKCt4OAAAKAZL///+i////AQAAAP////8BAAABAQAJbwAAAAEYAAAABgAAAAoKFwwAAAoBkP///6L///8BAAAA/////wEAAAEBAAlxAAAAARoAAAAGAAAACgrcDgAACgGO////ov///wEAAAD/////AQAAAQEACXMAAAABHAAAAAYAAAAKCicAAAAKAYz///+i////AQAAAP////8BAAABAQAJdQAAAAEeAAAABgAAAAoKDwEAAAoBiv///6L///8BAAAA/////wEAAAEBAAl3AAAAASAAAAAGAAAACgptAQAACgGI////ov///wEAAAD/////AQAAAQEACXkAAAABIgAAAAYAAAAKCocUAAAKAYb///+i////AQAAAP////8BAAABAQAJewAAAAEkAAAABgAAAAoKIhQAAAoBhP///6L///8BAAAA/////wEAAAEBAAl9AAAAASYAAAAGAAAACgrLAAAACgGC////ov///wEAAAD/////AQAAAQEACX8AAAABKAAAAAYAAAAKClMEAAAKAYD///+i////AQAAAP////8BAAABAQAJgQAAAAEqAAAABgAAAAoKMwwAAAoBfv///6L///8BAAAA/////wEAAAEBAAmDAAAAASwAAAAGAAAACgqJBAAACgF8////ov///wEAAAD/////AQAAAQEACYUAAAABLgAAAAYAAAAKCncBAAAKAXr///+i////AQAAAP////8BAAABAQAJhwAAAAEwAAAABgAAAAoKMAAAAAoBeP///6L///8BAAAA/////wEAAAEBAAmJAAAAATIAAAAGAAAACgqUAQAACgF2////ov///wEAAAD/////AQAAAQEACYsAAAABNAAAAAYAAAAKCi0AAAAKAXT///+i////AQAAAP////8BAAABAQAJjQAAAAE2AAAABgAAAAoKLAAAAAoBcv///6L///8BAAAA/////wEAAAEBAAmPAAAAATgAAAAGAAAACgpWBAAACgFw////ov///wEAAAD/////AQAAAQEACZEAAAABOgAAAAYAAAAKCnYAAAAKAW7///+i////AQAAAP////8BAAABAQAJkwAAAAE8AAAABgAAAAoKdQAAAAoBbP///6L///8BAAAA/////wEAAAEBAAmVAAAAAT4AAAAGAAAACgp8BAAACgFq////ov///wEAAAD/////AQAAAQEACZcAAAABQAAAAAYAAAAKCgIBAAAKAWj///+i////AQAAAP////8BAAABAQAJmQAAAAFCAAAABgAAAAoKCwAAAAoBZv///6L///8BAAAA/////wEAAAEBAAmbAAAAAUQAAAAGAAAACgoNAAAACgFk////ov///wEAAAD/////AQAAAQEACZ0AAAABRgAAAAYAAAAKCnAMAAAKAWL///+i////AQAAAP////8BAAABAQAJnwAAAAFIAAAABgAAAAoKCgIAAAoBYP///6L///8BAAAA/////wEAAAEBAAmhAAAAAUoAAAAGAAAACgodAAAACgFe////ov///wEAAAD/////AQAAAQEACaMAAAABTAAAAAYAAAAKCh4AAAAKAVz///+i////AQAAAP////8BAAABAQAJpQAAAAFOAAAABgAAAAoKChYAAAoBWv///6L///8BAAAA/////wEAAAEBAAmnAAAAAVAAAAAGAAAACgqZAAAACgFY////ov///wEAAAD/////AQAAAQEACakAAAABUgAAAAYAAAAKCtcLAAAKAVb///+i////AQAAAP////8BAAABAQAJqwAAAAFUAAAABgAAAAoK2AsAAAoBVP///6L///8BAAAA/////wEAAAEBAAmtAAAAAVYAAAAGAAAACgrTCwAACgFS////ov///wEAAAD/////AQAAAQEACa8AAAABWAAAAAYAAAAKCj0AAAAKAVD///+i////AQAAAP////8BAAABAQAJsQAAAAFaAAAABgAAAAoK1AsAAAoBTv///6L///8BAAAA/////wEAAAEBAAmzAAAAAVwAAAAGAAAACgrVCwAACgFM////ov///wEAAAD/////AQAAAQEACbUAAAAEXwAAAH9TeXN0ZW0uQ29sbGVjdGlvbnMuR2VuZXJpYy5MaXN0YDFbW1N5c3RlbS5TdHJpbmcsIG1zY29ybGliLCBWZXJzaW9uPTQuMC4wLjAsIEN1bHR1cmU9bmV1dHJhbCwgUHVibGljS2V5VG9rZW49Yjc3YTVjNTYxOTM0ZTA4OV1dAwAAAAZfaXRlbXMFX3NpemUIX3ZlcnNpb24GAAAICAm2AAAAAQAAAAEAAAABYQAAAF8AAAAJtwAAAAEAAAABAAAAAWMAAABfAAAACbgAAAABAAAAAQAAAAFlAAAAXwAAAAm5AAAAAQAAAAEAAAABZwAAAF8AAAAJugAAAAEAAAABAAAAAWkAAABfAAAACbsAAAABAAAAAQAAAAFrAAAAXwAAAAm8AAAAAQAAAAEAAAABbQAAAF8AAAAJvQAAAAEAAAABAAAAAW8AAABfAAAACb4AAAABAAAAAQAAAAFxAAAAXwAAAAm/AAAAAQAAAAEAAAABcwAAAF8AAAAJwAAAAAEAAAABAAAAAXUAAABfAAAACcEAAAABAAAAAQAAAAF3AAAAXwAAAAnCAAAAAQAAAAEAAAABeQAAAF8AAAAJwwAAAAEAAAABAAAAAXsAAABfAAAACcQAAAABAAAAAQAAAAF9AAAAXwAAAAnFAAAAAQAAAAEAAAABfwAAAF8AAAAJxgAAAAEAAAABAAAAAYEAAABfAAAACccAAAABAAAAAQAAAAGDAAAAXwAAAAnIAAAAAQAAAAEAAAABhQAAAF8AAAAJyQAAAAEAAAABAAAAAYcAAABfAAAACcoAAAABAAAAAQAAAAGJAAAAXwAAAAnLAAAAAQAAAAEAAAABiwAAAF8AAAAJzAAAAAEAAAABAAAAAY0AAABfAAAACc0AAAABAAAAAQAAAAGPAAAAXwAAAAnOAAAAAQAAAAEAAAABkQAAAF8AAAAJzwAAAAEAAAABAAAAAZMAAABfAAAACdAAAAABAAAAAQAAAAGVAAAAXwAAAAnRAAAAAQAAAAEAAAABlwAAAF8AAAAJ0gAAAAEAAAABAAAAAZkAAABfAAAACdMAAAABAAAAAQAAAAGbAAAAXwAAAAnUAAAAAQAAAAEAAAABnQAAAF8AAAAJ1QAAAAEAAAABAAAAAZ8AAABfAAAACdYAAAABAAAAAQAAAAGhAAAAXwAAAAnXAAAAAQAAAAEAAAABowAAAF8AAAAJ2AAAAAEAAAABAAAAAaUAAABfAAAACdkAAAABAAAAAQAAAAGnAAAAXwAAAAnaAAAAAQAAAAEAAAABqQAAAF8AAAAJ2wAAAAEAAAABAAAAAasAAABfAAAACdwAAAABAAAAAQAAAAGtAAAAXwAAAAndAAAAAQAAAAEAAAABrwAAAF8AAAAJ3gAAAAEAAAABAAAAAbEAAABfAAAACd8AAAABAAAAAQAAAAGzAAAAXwAAAAngAAAAAQAAAAEAAAABtQAAAF8AAAAJ4QAAAAEAAAABAAAAEbYAAAAEAAAABuIAAAAEMTIwNw0DEbcAAAAEAAAABuMAAAAHYXNoZm9yZA0DEbgAAAAEAAAABuQAAAABMQ0DEbkAAAAEAAAABuUAAAABMg0DEboAAAAEAAAABuYAAAABMA0DEbsAAAAEAAAABucAAAABMA0DEbwAAAAEAAAABugAAAABMA0DEb0AAAAEAAAABukAAAABMA0DEb4AAAAEAAAABuoAAAABMA0DEb8AAAAEAAAABusAAAABMA0DEcAAAAAEAAAABuwAAAABMA0DEcEAAAAEAAAABu0AAAABMA0DEcIAAAAEAAAABu4AAAABMA0DEcMAAAAEAAAABu8AAAABMA0DEcQAAAAEAAAABvAAAAABMA0DEcUAAAAEAAAABvEAAAABMA0DEcYAAAAEAAAABvIAAAABMA0DEccAAAAEAAAABvMAAAABMA0DEcgAAAAEAAAABvQAAAAEVHJ1ZQ0DEckAAAAEAAAABvUAAAABMA0DEcoAAAAEAAAABvYAAAABMA0DEcsAAAAEAAAABvcAAAAFRmFsc2UNAxHMAAAABAAAAAb4AAAAATANAxHNAAAABAAAAAb5AAAAATENAxHOAAAABAAAAAb6AAAAATENAxHPAAAABAAAAAb7AAAAATANAxHQAAAABAAAAAb8AAAAATANAxHRAAAABAAAAAb9AAAABk1vdGhlcg0DEdIAAAAEAAAABv4AAAABMA0DEdMAAAAEAAAABv8AAAABMQ0DEdQAAAAEAAAABgABAAABMA0DEdUAAAAEAAAABgEBAAABMA0DEdYAAAAEAAAABgIBAAAADQMR1wAAAAQAAAAGAwEAAAVGYWxzZQ0DEdgAAAAEAAAABgQBAAAFRmFsc2UNAxHZAAAABAAAAAYFAQAABUZhbHNlDQMR2gAAAAQAAAAGBgEAAAIyMA0DEdsAAAAEAAAABgcBAAABMA0DEdwAAAAEAAAACQIBAAANAxHdAAAABAAAAAkCAQAADQMR3gAAAAQAAAAJAgEAAA0DEd8AAAAEAAAABgkBAAABMA0DEeAAAAAEAAAACQIBAAANAxHhAAAABAAAAAkCAQAADQMLFgRmDxYCHgVWYWx1ZWVkAgEPZBYCAgEPZBYCZg8QDxYCHgdDaGVja2VkaGRkZGQCBg9kFgQCAQ8WBB8FBRt0ZXh0LWFsaWduOmxlZnQ7ZmxvYXQ6bm9uZTsfBGhkAgUPFgIfBQUbdGV4dC1hbGlnbjpsZWZ0O2Zsb2F0Om5vbmU7FgICAQ8PFgQfBgUhaW50ZXJuYWwgdmFsaWRhdGUgYnRuIGJ0bi1wcmltYXJ5HwcCAmRkAgQPFgIfBGdkAgUPFgIfBGhkAgYPFgIeBFRleHQFNTxzY3JpcHQgc3JjPScvc2NyaXB0L3RoZW1lL0RlZmF1bHRUaGVtZS5qcyc+PC9zY3JpcHQ+ZAIGDw9kFgIeBHR5cGUFD3RleHQvamF2YXNjcmlwdGQYAgUeX19Db250cm9sc1JlcXVpcmVQb3N0QmFja0tleV9fFgEFUmN0bDAwJGN0bDAwJE1haW5Cb2R5JE1haW5Cb2R5JFN1cnZleUNvbnRyb2wxJG1pbmlzdXJ2ZXlyZWZlcmVuY2UxI3Jrbm1ldXFwcm5xZyRjaGsFLGN0bDAwJGN0bDAwJE1haW5Cb2R5JE1haW5Cb2R5JFN1cnZleUNvbnRyb2wxDxQrAAlkZmRkZAUibWluaXN1cnZleXJlZmVyZW5jZTEjSW50cm9QYWdlTWluaSgpbVN5c3RlbS5HbG9iYWxpemF0aW9uLkN1bHR1cmVJbmZvLCBtc2NvcmxpYiwgVmVyc2lvbj00LjAuMC4wLCBDdWx0dXJlPW5ldXRyYWwsIFB1YmxpY0tleVRva2VuPWI3N2E1YzU2MTkzNGUwODkCZW5oaGR+AWYnnuogzN77WNFoeKChdiIkDg==" autocomplete="off">
+</div>
+
+<script type="text/javascript">
+//<![CDATA[
+var theForm = document.forms['aspnetForm'];
+if (!theForm) {
+    theForm = document.aspnetForm;
+}
+function __doPostBack(eventTarget, eventArgument) {
+    if (!theForm.onsubmit || (theForm.onsubmit() != false)) {
+        theForm.__EVENTTARGET.value = eventTarget;
+        theForm.__EVENTARGUMENT.value = eventArgument;
+        theForm.submit();
+    }
+}
+//]]>
+</script>
+
+
+<script src="./WebResource.axd" type="text/javascript"></script>
+
+
+<script type="text/javascript">
+//<![CDATA[
+function FinishLaterPostback() { window._validNavigate = true; __doPostBack('ctl00$ctl00$BelowWrapper$LightweightLogin','FinishLater') }//]]>
+</script>
+
+<script src="./ScriptResource.axd" type="text/javascript"></script>
+<script type="text/javascript">
+//<![CDATA[
+if (typeof(Sys) === 'undefined') throw new Error('ASP.NET Ajax client-side framework failed to load.');
+//]]>
+</script>
+
+<script src="./ScriptResource(1).axd" type="text/javascript"></script>
+<script src="./jquery-1.10.2.min.js.download" type="text/javascript"></script>
+<script src="./WebKit.js.download" type="text/javascript"></script>
+<script src="./jquery.vAlign.js.download" type="text/javascript"></script>
+<script src="./json2.js.download" type="text/javascript"></script>
+<script src="./jquery.urldecoder.min.js.download" type="text/javascript"></script>
+<script src="./flowplayer-3.2.6.min.js.download" type="text/javascript"></script>
+<script src="./jquery.vtooltip.js.download" type="text/javascript"></script>
+<script src="./jquery.rezolve.transactionalField.js.download" type="text/javascript"></script>
+<script src="./jquery.wrapRoundedCorner.js.download" type="text/javascript"></script>
+<script src="./jquery.corner.js.download" type="text/javascript"></script>
+<script src="./jquery.rezolve.accordion.js.download" type="text/javascript"></script>
+<script src="./bootstrap.min.js.download" type="text/javascript"></script>
+<script src="./placeholders.min.js.download" type="text/javascript"></script>
+<script src="./jquery.backstretch.min.js.download" type="text/javascript"></script>
+<script src="./jquery.ncc.development.aspx" type="text/javascript"></script>
+<script src="./idle-timer.js.download" type="text/javascript"></script>
+<script src="./jquery.outerHTML.js.download" type="text/javascript"></script>
+<script src="./aria.js.download" type="text/javascript"></script>
+<script src="./ScriptResource(2).axd" type="text/javascript"></script>
+<script src="./SurveyEngineFixes.js.download" type="text/javascript"></script>
+<script src="./LightweightLogin.js.download" type="text/javascript"></script>
+<script src="./jsdebug" type="text/javascript"></script>
+<script type="text/javascript">
+//<![CDATA[
+function s_getBoolVariableValue(input) {
+    if (input == null) {
+        return null;
+    }
+    else if (input instanceof Boolean) {
+        return input;
+    }
+    else {
+        return input.toString().toLowerCase() == "true";
+    }
+}
+
+function WebForm_OnSubmit() {
+window._validNavigate = true;
+return true;
+}
+//]]>
+</script>
+
+<div>
+
+	<input type="hidden" name="__VIEWSTATEGENERATOR" id="__VIEWSTATEGENERATOR" value="67F08486" autocomplete="off">
+</div>
+            <script type="text/javascript">
+//<![CDATA[
+Sys.WebForms.PageRequestManager._initialize('ctl00$ctl00$ScriptManager1', 'aspnetForm', [], [], [], 90, 'ctl00$ctl00');
+//]]>
+</script>
+
+            <!--[if lte IE 8]><html class="ie7"><![endif]-->
+             <!--[if lt IE 9]>
+                <script src="script/html5shiv.min.js"></script>
+                <script src="script/respond.min.js"></script>
+            <![endif]-->
+            <script type="text/javascript">
+                //function adapt_to_orientation() {
+                //    var ori = window.orientation;
+                //   // alert(ori);
+                //    var screenwidth = (ori == 90 || ori == -90) ? screen.height : screen.width;
+                //    var screenheight = (ori == 90 || ori == -90) ? screen.width : screen.height;
+                //   // alert(screenwidth);
+                //    // alert(screenheight);
+                //    // resize meta viewport
+                //    $('meta[name=viewport]').attr('content', '');
+                //    $('meta[name=viewport]').attr('content', 'initial-scale=1.0,maximum-scale=1.0,minimum-scale=1.0,user-scalable=no');
+                //}
+                //adapt_to_orientation();
+                $(function () {
+                    $("input[type=\"hidden\"][data-outputmodule]").each(function() {
+                        var that = $(this);
+                        that.detach();
+                        $("body").append(that);
+                    });
+
+                });
+
+                
+
+                /* turned off logging of javascript errors.
+                window.onerror = function (msg, url, line) {
+                    var headers = {};
+                    try {
+                        var sc = $find(rez_surveycontrol_id);
+                        if (sc != null) {
+                            // try to include some additional information in the header.
+                            headers = {
+                                "Survey_Page": $(".MenuItem.selected > .innerTab").html(),
+                                "Survey_Question": (sc.get_currentQuestion() != null) ? sc.get_currentQuestion().get_id() : ""
+                            };
+                        }
+                    } catch (ex) {
+                        headers = {};
+                    }
+                    if (url == null || url.length == 0 || line == 0 || line > 10000) {
+                        return;
+                    }
+                    $.ajax({
+                        headers: headers,
+                        type: "POST",
+                        url: "Utility.asmx/JSErrorReport",
+                        contentType: "application/json; charset=utf-8",
+                        data: JSON.stringify({ msg: msg, url: url, line: line })
+                    });
+                };
+                */
+
+                function ShowValueProposition() {
+                    $("#ValueProposition").modal("show");
+                }
+                function ShowValueProposition2() {
+                    $("#ValueProposition2").modal("show");
+                }
+
+                function ShowAddlInfo() {
+                    $("#AddlInfoWindowDlg").modal("show");
+                }
+
+                function ShowTOU() {
+                    $("#TermsOfUseDialog").modal("show");
+                }
+
+                $(function () {
+                    
+                    // we first need to check if this page is in an iFrame and Safari browser
+                    if (top.location != self.location && navigator.userAgent.indexOf("Safari") > -1 && navigator.userAgent.indexOf("Chrome") == -1) {
+                        top.location = self.location.href;
+                        return;
+                    }
+
+                    $(".showtermsofuse").on("click", function (evt) {
+                        evt.preventDefault();
+                        ShowTOU();
+                        return false;
+                    });
+
+                    $(".showvalueproposition").on("click", function (evt) {
+                        evt.preventDefault();
+                        ShowValueProposition();
+                        return false;
+                    });
+                    $(".showvaluepropositionNew").on("click", function (evt) {
+                        evt.preventDefault();
+                        ShowValueProposition2();
+                        return false;
+                    });
+                    $(".AddlInfoWindow").on("click", function (evt) {
+                        evt.preventDefault();
+                        ShowAddlInfo();
+                        return false;
+                    });
+
+                    $("input[fieldid],select[fieldid]").TransactionField();
+
+                    $("div[data-img-src]").each(function() {
+                        $(this).backstretch($(this).attr("data-img-src"));
+                    });
+
+                });
+
+            </script>
+            <div class="themeBg">
+                <div class="wrapper">
+                    
+    
+    <input type="hidden" name="ctl00$ctl00$MainBody$SurveyVersion" id="ctl00_ctl00_MainBody_SurveyVersion" value="5.5.84" autocomplete="off">
+   
+    <style>
+         #aac_calc_url{
+            word-wrap:break-word;
+        }
+        #ncc_calc_url{
+             word-wrap:break-word;
+        }
+       
+    </style>
+     
+    <script type="text/javascript">
+    
+        var message_id = 0;
+        jQuery.PopSessionInfo = function(message) {
+            if ($("#session_info").length > 0) {
+                message_id++;
+                var mid = "npc_idle_message_" + message_id.toString();
+                var e = $("<span id=\"" + mid + "\">" + message + "</span>");
+                $("#session_info").append(e);
+                window.setTimeout(Function.createDelegate(this, function() { $("#" + mid).remove(); }), 5000);
+            }
+        };
+        
+        jQuery.SessionTimeoutUrl = '/SessionTimeout.aspx';
+
+        jQuery.IdleActivityEventHandler = function() {
+            $.idleTimer("destroy");
+            jQuery.PopSessionInfo("user idle event");
+            // function you want to fire when the user goes idle
+
+            window.ShowBootstrapDialog(
+                "Idle Activity Detection",
+                "<p>Due to an extended period of inactivity, your session will be abandoned.<br/>We do this to protect your personal information.</p>",
+                [
+                    { 
+                        "html" : "Continue Session", 
+                        "style" : "primary", 
+                        "action" : function() {
+                            if ($.logoutTimer != null) {
+                                window.clearTimeout($.logoutTimer);
+                            }
+                            $.idleTimer($(document).data("timeout_interval"));
+                            $(document).bind("idle.idleTimer", jQuery.IdleActivityEventHandler);
+                            window.HideBootstrapDialog();
+                        }
+                    },
+                    {
+                        "html" : "End Session",
+                        "action" : function() {
+                            window.location.href = "?stid=0";
+                            window.HideBootstrapDialog();
+                        }
+                    }
+                ]);
+            
+            if ($.idleMessageAutoRedirectTimeout != null) {
+                $.logoutTimer = window.setTimeout(function() {
+                    window._validNavigate = true;
+                    window.location.href = jQuery.SessionTimeoutUrl;
+                }, jQuery.idleMessageAutoRedirectTimeout);
+            }
+        };
+
+        jQuery.SessionDroppedEventHandler = function() {
+            window.location.href = jQuery.SessionTimeoutUrl;
+        };
+
+        jQuery.SessionVerifiedEventHandler = function() {
+            jQuery.PopSessionInfo("Server session verified.");
+            $.lastSessionReset = new Date();
+        };
+
+        jQuery.SessionCheckErrorEventHandler = function(e, m, x) {
+            jQuery.PopSessionInfo("Server not responding!");
+            
+            window.ShowBootstrapDialog(
+                "Server Communication Error",
+                "<p>We detected the web service is no longer available. To protect your personal information, we ended your session. Click \"OK\" to start over.</p>",
+                [
+                    { 
+                        "html" : "OK", 
+                        "style" : "primary", 
+                        "action" : function() {
+                            window.location.href = "?stid=0";
+                            window.HideBootstrapDialog();
+                        }
+                    }
+                ]);
+        };
+
+        jQuery.fn.initializeIdleTimer = function(surveyTransactionId, timeoutMinutes, displayMessageMinutes, sessionCheckInterval) {
+            $._stid = surveyTransactionId;
+            $.lastSessionReset = new Date();
+            $(document).data("timeout_interval", 60000 * timeoutMinutes);
+            $.idleTimer($(document).data("timeout_interval"));
+            $.idleMessageAutoRedirectTimeout = displayMessageMinutes * 60000;
+            $(document).bind("idle.idleTimer", jQuery.IdleActivityEventHandler);
+            $.sessionResetInterval = window.setInterval(function() {
+                jQuery.PopSessionInfo("check server session...");
+                $.ajax({
+                    type: "POST",
+                    url: "Utility.asmx/SessionTest",
+                    contentType: "application/json; charset=utf-8",
+                    data: JSON.stringify({ transactionId: $._stid }),
+                    success: function(data) {
+                        if (data != null && data.d != null && data.d == true) {
+                            jQuery.SessionVerifiedEventHandler();
+                        } else {
+                            jQuery.SessionDroppedEventHandler();
+                        }
+                    },
+                    error: jQuery.SessionCheckErrorEventHandler
+                });
+            }, 60000 * sessionCheckInterval);
+        };
+
+    </script>
+    
+    <script type="text/javascript">
+
+        $(function() {		
+        					
+            // hide the .IntroPageTitle > .middle > .Title style for older browsers.
+            $(".IntroPageTitle > .middle > .Title").hide();
+            // Suppress the navigate away warning when changing languages.
+            $(".langChoice a.choice").bind("click", function(e) {
+                window._validNavigate = true;
+                return true;
+            });
+            $(".ViewInSurveyCommand a").bind("click", function(e) {
+                window._validNavigate = true;
+                return true;
+            });
+            // validate test id ******
+            
+
+        });
+
+       
+        
+    </script>
+
+    <div id="Outerwrapper">
+        <div class="border">
+                        
+            <div class="border-top"><div class="border-top-left"><div class="border-top-right"></div></div></div>
+            <div class="border-left" id="Header"><div class="border-right"> 
+                    
+                <div class="header" id="header">
+	
+<div class="langChoice"><a disabled="disabled" class="choice">English</a>&nbsp;|&nbsp;<a class="choice" href="javascript:__doPostBack(&#39;ctl00$ctl00$MainBody$ctl05$LanguageChoice$ctl02$ctl00&#39;,&#39;&#39;)">Español</a></div><div id="logoarea">
+
+	</div><div id="ctl00_ctl00_MainBody_SaveFinishLaterLayer" class="SaveFinishLater">
+		<a href="https://ashford.studentaidcalculator.com/LoadSaved.aspx">Returning User Login</a>
+	</div><div style="clear:both;"></div>
+</div>
+            </div></div>
+            <div style="clear:both;"></div>
+            <div class="border-left" id="contentarea"><div class="border-right">
+                
+                <div id="nbResizer"><div id="nbResizeDetect">
+                    
+    
+    <div id="progress_complete"></div>
+    <input type="hidden" name="ctl00$ctl00$MainBody$MainBody$AddressVerificationStatus" id="ctl00_ctl00_MainBody_MainBody_AddressVerificationStatus" value="-1" autocomplete="off">
+    <input id="ctl00$ctl00$MainBody$MainBody$SurveyControl1_prefix" name="ctl00_ctl00_MainBody_MainBody_SurveyControl1_prefix" type="hidden" value="minisurveyreference1#" autocomplete="off"><table class="SurveyStyle" cellpadding="0" cellspacing="0" id="ctl00_ctl00_MainBody_MainBody_SurveyControl1" style="margin: 10px 70px 0px; width: auto;">
+	<tbody><tr>
+		<td class="SurveyPresenter" valign="top"><div class="Children" style="clear:both;">
+			<input type="hidden" name="ctl00$ctl00$MainBody$MainBody$SurveyControl1$var_xfbplwnrld" id="ctl00_ctl00_MainBody_MainBody_SurveyControl1_var_xfbplwnrld" autocomplete="off"><div class="SurveyElement IntroPageStyle Container Page IntroPageStyle" id="ctl00_ctl00_MainBody_MainBody_SurveyControl1_minisurveyreference1#IntroPageMini">
+				<div class="top">
+
+				</div><div class="middle">
+					<div class="Title">
+						
+					</div><div class="Caption">
+						
+					</div><div class="Children" style="clear:both;">
+						<div id="ctl00_ctl00_MainBody_MainBody_SurveyControl1_minisurveyreference1#emuqsobgefwrw" class="SurveyElement ExternalContent">
+							<h1>Ashford Net Price Calculator</h1>
+<p>The benefits of an education far outweigh the costs. Understanding those costs, however, can be challenging. Use the Net Price Calculator to estimate the net price* of your program.</p>
+<p>Determine the costs to graduate based on where you live, whether you attend class online or in person, and other factors. Results are estimates and will vary by what you enter. </p>
+<p>This calculator is designed for full-time undergraduate students seeking first degrees; the actual cost of attendance will differ if you do not identify as such. A personal consultation with your Student Advisor is always recommended.**</p>
+<div class="highlightHtmlContent">
+<h2>What You'll Need</h2>To use the calculator, you should have the following items ready: 
+<ul class="checks">
+<li>Earnings Statements (W2 forms, recent paycheck stubs)</li>
+<li>Bank statements</li>
+<li>Grade point average (GPA)</li>
+
+<p>If you don't have this information available, it's okay to make an estimate. The online calculator takes about eight minutes to complete.</p></ul></div>
+<span style="font-size: 8pt; font-style: italic;"><p>*The Higher Education Opportunity Act of 2008 (HEOA) defines estimated net price as the difference between an institution's average Cost of Attendance (the sum of direct and indirect costs, including tuition and fees, room and board, books and supplies, and other expenses, such as personal expenses and transportation, for a first-time, full-time undergraduate student) and need- and merit-based grant aid awards. The regulation does not allow inclusion of private grants and scholarships in the calculation.</p>
+<p>** The Ashford Net Price Calculator is provided as an additional source of information for prospective students, and any results are ESTIMATES based on the information provided by the individual. The calculator does not replace the Free Application for Federal Student Aid (FAFSA), and does not pre-qualify the student for any loans, grants, or scholarships. Again, the calculator is for informational purposes, and any results obtained are general estimates that can change based upon a student's individual circumstances, including any changes to the student's schedule and tuition rates.
+</p></span><div style="clear:both;"></div>
+						</div><div class="SurveyElement Question HasHelp CheckBox" id="ctl00_ctl00_MainBody_MainBody_SurveyControl1_minisurveyreference1#rknmeuqprnqg">
+							<div class="top">
+
+							</div><div class="middle">
+								<div class="Title">
+									I accept the <a href="https://ashford.studentaidcalculator.com/survey.aspx#" class="showtermsofuse">Terms of Use</a> agreement.
+								</div><div class="Caption">
+									
+								</div><div class="Control">
+									<input id="ctl00_ctl00_MainBody_MainBody_SurveyControl1_minisurveyreference1#rknmeuqprnqg_chk" type="checkbox" name="ctl00$ctl00$MainBody$MainBody$SurveyControl1$minisurveyreference1#rknmeuqprnqg$chk" aria-label="Terms of Use" autocomplete="off">
+								</div><div id="rknmeuqprnqg_Error" class="Error">
+
+								</div><div style="clear:both;"></div>
+							</div><div class="bottom">
+
+							</div>
+						</div>
+					</div><div id="IntroPageMini_Error" class="Error">
+
+					</div><div style="clear:both;"></div>
+				</div><div class="bottom">
+
+				</div>
+			</div>
+		</div></td>
+	</tr>
+</tbody></table>
+    <div class="NavigationControls" style="margin: 10px 70px 0px; padding-bottom: 10px;">
+        <div class="container-fluid">
+            <div id="ctl00_ctl00_MainBody_MainBody_buttonTable" class="row" style="border-collapse: separate; width:100%">
+                 
+                
+                <div id="ctl00_ctl00_MainBody_MainBody_nextButtonCell" class="nextButton btnForXS" style="text-align:left;float:none;">
+                    <a id="ctl00_ctl00_MainBody_MainBody_btnNext" class="internal validate btn btn-primary" href="javascript:__doPostBack(&#39;ctl00$ctl00$MainBody$MainBody$btnNext&#39;,&#39;&#39;)" role="button">Get Started</a>
+                </div>
+            
+            </div>
+        </div>
+        
+    </div>
+
+    <script type="text/javascript">
+        //<!-- <![CDATA[
+        window._validNavigate = false;
+        window.onbeforeunload = confirmBrowseAway;
+        var rez_surveycontrol_id = "ctl00_ctl00_MainBody_MainBody_SurveyControl1";
+        function confirmBrowseAway() {
+            var inFrame = window.location != window.parent.location;
+            if (inFrame == false && !window._validNavigate) {
+                $.idleTimer('destroy');
+                if ($._stid > 0) {
+                    window.setTimeout(function () { $.idleTimer(60000 * 30); }, 1000);
+                }
+                return "To avoid losing your data, be sure to use the \"Previous\" and \"Next\" buttons to navigate through the application";
+            }
+        }
+        var addressCheckClear = false;
+
+        function SubmitHandler() {
+            var sc = $find(rez_surveycontrol_id);
+            var result = sc.validate();
+            if (result) {
+                window._validNavigate = true;
+                if (addressCheckClear == false) {
+                    var addressValidated = validateAddress();
+                    return addressValidated;
+                }
+                return true;
+            }
+            else {
+                sc.moveToError();
+                return false;
+            }
+        }
+
+        
+        //]]> -->
+    </script>
+    
+    <script type="text/javascript">
+
+        function SurveyEngineDatabaseCallCache() {
+            this.items = [];
+            
+        }
+        
+        SurveyEngineDatabaseCallCache.getKeyFromParams = function(method, params) {
+            return method + "(" + params.join(",") + ")";
+        };
+        
+        SurveyEngineDatabaseCallCache.prototype = {
+            GetValue: function(method, params) {
+                var key = SurveyEngineDatabaseCallCache.getKeyFromParams(method, params);
+                for (var i = 0; i < this.items.length; i++) {
+                    if (this.items[i].key == key) {
+                        return this.items[i].value;
+                    }
+                }
+                return this.LoadValue(method, params);
+            },
+            LoadValue: function(method, params) {
+                var $this = this;
+                var $item = null;
+                $.ajax({
+                    type: "POST",
+                    contentType: "application/json; charset=utf-8",
+                    url: "Services/SurveyEngine.asmx/SurveyDatabaseCall",
+                    data: Sys.Serialization.JavaScriptSerializer.serialize({ methodName: method, parameters: params }),
+                    dataType: "json",
+                    async: false,
+                    success: function(data) {
+                        $item = {
+                            key: SurveyEngineDatabaseCallCache.getKeyFromParams(method, params),
+                            value: data.d
+                        };
+                        $this.items.push($item);
+                    }
+                });
+                return $item.value;
+            }
+        };
+
+        var databaseCallCache = new SurveyEngineDatabaseCallCache();
+
+        function HandleDatabaseCall(sender, args) {
+
+            var v1 = args.get_methodName(); // string
+            var v2 = args.get_parameters(); // array
+            var o = databaseCallCache.GetValue(v1, v2);
+            args.set_results(o);
+
+        }
+
+        
+
+        //<!-- <![CDATA[
+        // this function will get called after the page is loaded. It must be
+        // attached to the PageRequestManager's pageLoaded event handler.
+        function AttachSurveyAlertHandler(sender, args) {
+            // attached the alert event handler.
+            
+            $find(rez_surveycontrol_id).add_alert(SurveyAlertHandler);
+            $find(rez_surveycontrol_id).add_databaseCall(HandleDatabaseCall);
+            $find(rez_surveycontrol_id).add_event(HandleSurveyEvent);
+            $find(rez_surveycontrol_id).add_showHelp(function (sender, e) {
+                var target = e.target;
+                if (target == null) {
+                    return;
+                }
+                $(target.get_element()).removeClass("selected");
+                $(":input,radio,input:checkbox", target.get_element()).addClass("error");
+                return;
+                if (e == null) {
+                    return;
+                }
+                
+                var help = $(".middle > .Help", target.get_element());
+                help.show(500);
+                
+            });
+            $find(rez_surveycontrol_id).add_hideHelp(function (sender, e) {
+                var target = e.target;
+                if (target == null) {
+                    return;
+                }
+                $(":input,radio,input:checkbox", target.get_element()).removeClass("error");
+                return;
+                if (e == null) {
+                    return;
+                }
+               
+                var help = $(".middle > .Help", target.get_element());
+                help.hide(500);
+                
+            });
+            scrollTo(0, 0);
+            InitializeSurveyStyleFixes();
+        }
+        // attach the above event handler to the pageLoaded event.
+        Sys.Application.add_load(AttachSurveyAlertHandler);
+
+        // this function will get called when the survey control
+        // raises the "alert" event.
+        function SurveyAlertHandler(sender, args) {
+            // The alert event handler passes a title, body, and importance property in the event args.
+            ShowDialog(args.title, args.body, args.importance, args.dialogDismissHandler);
+        }
+
+        function HandleSurveyEvent(sender, args){
+            if (args.Code == "UpdateProgress"){
+                if (typeof ShowProgressUI == "function"){
+                    var pageName = (function() {
+                        var prefix = $("table[id$=\"SurveyControl1\"").prop("id");
+                        return $("td.SurveyPresenter div.SurveyElement:first").prop("id").substring(prefix.length+1);
+                    })();
+                    var isDependant = (function(survey) { 
+                        var v = survey.getVariableById(31); 
+                        if (v == null) { 
+                            return true; 
+                        } 
+                        var value = v.get_value(0);
+                        if (value == null) {
+                            return true;
+                        }
+                        return value.toLowerCase() != "independent";
+                    })(sender);
+                    // call web service
+                    $.ajax({
+                        type: "POST",
+                        contentType: "application/json; charset=utf-8",
+                        url: "Services/SurveyEngine.asmx/SurveyCalculateProgress",
+                        data: Sys.Serialization.JavaScriptSerializer.serialize({ currentPageUniqueName: pageName, isDependant: isDependant }),
+                        dataType: "json",
+                        context: sender
+                    }).done(function(data) {
+                        this.set_percentComplete(data.d);
+                        ShowProgressUI(this);
+                    });
+                }
+                else {
+                    return;
+                }
+            }
+        }
+
+
+        // quick and dirty dialog
+        function ShowDialog(title, body, importance, dialogClosedHandler) {
+        
+            window.ShowBootstrapDialog(
+                (title==null || title.length == 0) ? "Alert" : title,
+                body,
+                [
+                    {
+                        "html": "OK",
+                        "style": "primary",
+                        "action": function() {
+                            try {
+                                window.HideBootstrapDialog();
+                                if (dialogClosedHandler) {
+                                    dialogClosedHandler();
+                                }
+                            }
+                            catch(ex) {
+                            }
+                            return true;
+                        }
+                    }
+                ]);
+
+        }
+        //]]> -->
+    </script> 
+
+    <script type="text/javascript">
+
+        $(function() {
+
+            $._stid = new Number(0);
+            if ($._stid > 0) {
+                $.fn.initializeIdleTimer(
+                    $._stid, // the current survey transaction id (used to verify the session via web service)
+                    new Number(30),      // the inactivity timeout (the number of minutes the end user has no activity before showing the inactivity message)
+                    new Number(2),       // automatic redirect (the number of minutes the inactivity message should remain on screen before automatically redirecting the user)
+                    new Number(5)        // server session verify interval (the number of minutes between server queries to verify the session is still alive)
+                );
+            }
+
+            $("a.internal").bind("click", function(e) {
+                window._validNavigate = true;
+                return true;
+            });
+
+            $("a.validate").bind("click", function(e) {
+                if (!SubmitHandler()) {
+                    e.preventDefault();
+                    e.stopImmediatePropagation();
+                    return false;
+                }
+                return true;
+            });
+
+            // rewite all "javascript:__doPostBack..." events for IE6. (stupid IE 6!)
+            if (window._ie6 !== undefined && window._ie6 == true) {
+                var postBackLinks = $("a[href^=\"javascript:__doPostBack\"]");
+                $.each(postBackLinks, function(i,val) {
+                    var o = $(val);
+                    var href = o.attr("href");
+                    var re = /__doPostBack\('([^']+)','([^']*)'\)/;
+                    re.exec(href);
+                    o.bind("click", {target: RegExp.$1,args:RegExp.$2},function(e) {
+                        e.preventDefault();
+                        __doPostBack(e.data.target, e.data.args);
+                        return false;
+                    });
+                    o.attr("href", "#");
+                });
+            };
+
+
+
+        });
+
+        $("select").change(function (e) {
+            if(screen.width < 500 ||
+                         navigator.userAgent.match(/Android/i) ||
+                         navigator.userAgent.match(/webOS/i) ||
+                         navigator.userAgent.match(/iPhone/i) ||
+                         navigator.userAgent.match(/iPod/i)) {
+                $(this).blur();
+            }
+          
+          
+        });
+        
+        
+
+    </script>
+
+      <div id="myModal" class="modal fade" tabindex="-1">
+            <div class="modal-dialog">
+                <div class="modal-content">
+                    <div class="modal-header">
+                        <button type="button" class="close" data-dismiss="modal" aria-hidden="true">×</button>
+                        <h3 class="modal-title modal-title-help">Help</h3>
+                    </div>
+                    <div class="modal-body modal-body-help">
+                       
+                    </div>
+                    <div class="modal-footer">
+                        <button type="button" class="btn btn-primary" data-dismiss="modal" role="button">Close</button>
+                       
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    <div id="myModalAddress" class="modal fade" tabindex="-1">
+            <div class="modal-dialog">
+                <div class="modal-content">
+                    <div class="modal-header customHeader">
+                        
+                        <button type="button" class="close" data-dismiss="modal" aria-hidden="true">×</button>
+                        <h4 class="modal-title" id="myModalLabel">Verify your mailing address</h4>
+                                            </div>
+                    <div class="modal-body modal-body-help" style="padding-top:5px;padding-bottom:5px;">
+                        <p style="border-bottom:1px solid #e5e5e5;padding-bottom:5px;">There's a problem with the address you provided - we've marked our suggestions in red below. Please choose which version of the address you want to use.</p>
+                      
+                           <div id="origAddress" class="addressDiv">
+                            <div style="display: table-row;">
+                               <div class="addressRadio">
+                                    <input type="radio" onclick="SelectAddress(&#39;origAddress&#39;);" name="rdoAddressList" title="Select Address" id="rdoAddress1" value="" style="vertical-align: text-top" autocomplete="off">
+                              </div>
+                               <div style="	display: table-cell;">
+                                  <b> Original Address</b>
+                                     
+                                      <div id="_origAddress">
+                                      
+                                       </div>
+                                </div>
+                            </div>
+                            </div>
+                        
+                    <div class="selected-row addressDiv" id="newAddress">
+                         <div style="display: table-row;">
+                        <div class="addressRadio">
+                            <input type="radio" onclick="SelectAddress(&#39;newAddress&#39;);" name="rdoAddressList" title="Select Address" id="rdoAddress2" value="" checked="checked" autocomplete="off">
+                            </div>
+                        <div>
+                              <div style="	display: table-cell;">
+                            <b> Suggested Address</b>
+                            <div id="_address">
+                                      
+                                </div>
+                            </div> 
+                            </div>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="modal-footer">
+                       <div class="container-fluid" style="width:90%">
+                                <div class="col-xs-12 col-sm-5 btnForXS">
+                                <button type="button" class="btn btn-primary" id="selectAddress" data-dismiss="modal" role="button">Use this Address</button>
+                                </div>
+                                <div class="col-xs-12 col-sm-6 btnForXS">
+                                     <button type="button" class="internal btn btn-default" data-dismiss="modal" role="button">Edit this Address</button>
+                                  </div>
+                                <div class="col-xs-12 col-sm-1 btnForXS clearBtn">
+                                      <a id="clearAddress" style="vertical-align:bottom;" data-dismiss="modal">Clear</a>
+                                   
+                                </div>
+                            </div>
+                           
+                    </div>
+                </div>
+            </div>
+        </div>
+   <div id="noMatchAddress" class="modal fade" tabindex="-1">
+            <div class="modal-dialog">
+                <div class="modal-content">
+                    <div class="modal-header">
+                        <button type="button" class="close" data-dismiss="modal" aria-hidden="true">×</button>
+                        <h4 class="modal-title" id="myModalLabel">Address Not Found</h4>
+                    </div>
+                    <div class="modal-body modal-body-help">
+                      <div>
+                          Your address could not be verified, do you want to continue with this address, or edit and recheck?
+                      </div>
+                    </div>
+                    <div class="modal-footer">
+                       <button type="button" class="internal btn btn-default" data-dismiss="modal" role="button">Edit</button>
+                       <button type="button" class="internal btn btn-default" id="noMatchContinue" data-dismiss="modal" role="button">Continue</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    <div class="detectMobileDevices"></div>
+    <script type="text/javascript">
+
+        $(function () {
+            function reposition() {
+                var modal = $(this),
+                    dialog = modal.find('.modal-dialog');
+                modal.css('display', 'block');
+
+                // Dividing by two centers the modal exactly, but dividing by three 
+                // or four works better for larger screens.
+                dialog.css("margin-top", Math.max(0, ($(window).height() - dialog.height()) / 2));
+            }
+            // Reposition when a modal is shown
+            $('.modal').on('show.bs.modal', reposition);
+            // Reposition when the window is resized
+            $(window).on('resize', function () {
+                $('.modal:visible').each(reposition);
+            });
+        });
+        
+        $(".Question > .middle > .Help").parent(".middle").parent(".Question").each(function () {
+            var $this = $(this);
+            var $this = $(this);
+            var topmar = 3;
+            if($(".Title", $this).html()!=undefined){
+                if ($(".Title", $this).html().trim() == "High School Selection") {
+                    topmar = -20;
+                }
+            }
+            var a = $("<a class=\"helpIconSurvey\" tabindex=\"0\" data-container=\"body\" data-toggle=\"popover\" data-trigger=\"focus\" data-placement=\"left\" title=\"\" href=\"#\"></a>").css({
+                position: "absolute",
+                top: topmar,
+                right: 2,
+                width: 20,
+                height: 20
+            });
+            a.css('color', '#787878');
+            a.on("click", function (e) {
+                e.preventDefault();
+                e.stopPropagation();
+               
+                // alert(e.target.parentElement.id);
+                var title = e.target.parentElement.getAttribute("modaltitle");
+                var content = e.target.parentElement.getAttribute("data-content");
+                if (title == null) {
+                    title = e.target.getAttribute("modaltitle");
+                }
+                if(content==null) {
+                    content = e.target.getAttribute("data-content");
+                }
+                $(".modal-title-help").html(title);
+                $(".modal-body-help").html(content);
+                $("#myModal").modal('show');
+            });
+           
+           
+            a.attr("id", this.id + "_help");
+            a.attr("modaltitle", $(" > .middle > .Help > .help-title", $this).html());
+            a.attr("data-content", $(" > .middle > .Help > .help-body", $this).html());
+            var spanid = this.id + "_help_span";
+            var titleId = this.id + "_help_title";
+            var contentId = this.id + "_help_content";
+            a.append("<span style=\"font-size: 18px\" id="+spanid +" class=\"glyphicon glyphicon-question-sign\"></span>");
+            $this.append(a);
+            //var rootTip = a.popover({ placement: 'left', html: 'true' }).data('bs.popover').tip();
+           // rootTip.children("h3.popover-title").attr("id", titleId);
+            //rootTip.children("div.popover-content").attr("id",contentId);
+        });
+        //type=Number handling in different browsers
+
+        //for firefox remove type=number
+        jQuery(document).ready(function ($) {
+            var FF = !(window.mozInnerScreenX == null);
+            if (FF) {
+                $(':input[type=number]').each(function () {
+                    $(this).attr("type", "text");
+                });
+            }
+            //if chrome and desktop remove type
+            if ($('.detectMobileDevices').css('display') == 'none') {
+               
+            } else {
+                try {
+                    var ua = navigator.userAgent;
+                    if (/Chrome/i.test(ua)) {
+                        $(':input[type=number]').each(function () {
+                            $(this).attr("type", "text");
+                        });
+                    }
+                }
+                catch (ex) { }
+            }
+        });
+        var delayed = false;
+        var survey = "ctl00_ctl00_MainBody_MainBody_SurveyControl1";
+        jQuery(document).ready(function ($) {
+            $("input").attr("autocomplete", "off");
+            $('input').bind('keydown', function (e) {
+                if (e.keyCode == '38' || e.keyCode == '40') {
+                    e.preventDefault();
+                }
+            });
+            $(':input[type=number]').on('mousewheel', function (e) {
+                e.preventDefault();
+            });
+            //handling for zip type
+           // alert(navigator.userAgent.match(/(iPod|iPhone|iPad)/));
+            if (navigator.userAgent.match(/(iPod|iPhone|iPad)/)) {
+                try{
+                    $find(survey).getVariableById(258).add_changed(function () {
+                        try{
+                            var country = $find(survey).getVariableById(258).get_value(0);
+                            if (country == "1") {
+                                //alert($(this)[0].id);
+                                $(':input[type=text]').each(function () {
+                                    var component = $find($(this)[0].id);
+                                    if (component.get_FieldId() == 9) {
+                                        $(this).attr("type", "text");
+                                        $(this).attr("pattern", "[0-9]*");
+                                    }
+                                });
+                       
+                        
+                            } else {
+                                $(':input[type=text]').each(function () {
+                                    var component = $find($(this)[0].id);
+                                    if (component.get_FieldId() == 9) {
+                                        $(this).removeAttr("pattern");
+                                    }
+                                });
+                        
+                            }
+                        }catch(ex){}
+                    });
+               
+                    $(':input[type=number]').each(function () {
+                        // alert(2);
+                        try{
+                            var component = $find($(this)[0].id);
+                            var country = $find(survey).getVariableById(258).get_value(0);
+                            if (component.get_FieldId() == 9 && country == "1") {
+                                //alert($(this)[0].id);
+                                $(this).attr("type", "text");
+                                $(this).attr("pattern", "[0-9]*");
+                            } else if (component.get_FieldId() == 9) {
+                                $(this).attr("type", "text");
+                                $(this).removeAttr("pattern");
+                            }
+                        }catch(ex)
+                        {
+                        }
+
+                    });
+                }catch(ex){}
+            } else {
+               
+               // alert(2);
+                $(':input[type=number]').focus(function () {
+                    //alert(1);
+                    try{
+                        var component = $find($(this)[0].id);
+                        var country = $find(survey).getVariableById(258).get_value(0);
+                        if (component.get_FieldId() == 9 && country != "1") {
+                            //not USA
+                        } else if (component.get_FieldId() == 9){
+                            delayed = false;
+                            setTimeout(function () { delayed = true; }, 1000);
+                            //only change type on smaller devices
+                            if ($('.detectMobileDevices').css('display') == 'none') {
+                                $(this).attr("type", "number");
+                            }
+                           
+                            //  $(this).focus();
+                        }
+                    }catch(ex){}
+
+                });
+                $(':input[type=number]').blur(function () {
+                    if (delayed) {
+                        $(this).attr("type", "text");
+                    }
+
+                });
+                $(':input[type=number]').each(function () {
+                    try{
+                        // alert(2);
+                        var component = $find($(this)[0].id);
+                        if (component.get_FieldId() == 9) {
+                            $(this).attr("type", "text");
+                            $(this).val($find(survey).getVariableById(9).get_value(0));
+                        }}
+                    catch(ex){}
+
+
+                });
+            }
+
+        });
+        
+       
+        var survey = "ctl00_ctl00_MainBody_MainBody_SurveyControl1";
+        function validateAddress() {
+            if ($find(survey).getVariableById(7) != null && $find(survey).getVariableById(350) != null && $find(survey).getVariableById(258) != null 
+                && $find(survey).getVariableById(10) != null && $find(survey).getVariableById(11) != null) {
+
+                var address1 = $find(survey).getVariableById(7).get_value(0);
+                var address2 = $find(survey).getVariableById(350).get_value(0);
+                var country = $find(survey).getVariableById(258).get_value(0);
+                var zip = $find(survey).getVariableById(9).get_value(0);
+                var city = $find(survey).getVariableById(10).get_value(0);
+                var state = $find(survey).getVariableById(11).get_value(0);
+                if (!address1.trim() || !country.trim() || !city.trim() || !state.trim() || country != "1" || state==0) {
+                    //set address_validation_result, set not checked/verified
+                    if (addVerification != null) {
+                        addVerification.value = '5';
+                    }
+                    return true;
+                }
+                //only for USA
+              
+                country = "USA";
+               
+                $.ajax({
+                    type: "POST",
+                    contentType: "application/json; charset=utf-8",
+                    url: "Services/SurveyEngine.asmx/ValidateAddress",
+                    data: Sys.Serialization.JavaScriptSerializer.serialize({ address1: address1, address2: address2, country: country, state: state, city: city, zip: zip }),
+                    dataType: "json",
+                    async: true,
+                    success: function (data) {
+                        AddressResult(data);
+
+                    }
+                });
+                return false;
+
+            } else {
+                return true;
+            }
+        }
+        var addressData = null;
+        var addVerification = document.getElementById("ctl00_ctl00_MainBody_MainBody_AddressVerificationStatus");
+        function AddressResult(data) {
+            addressData = data.d;
+            if (data.d.HaveSuggestedAddress) {
+                var address1 = $find(survey).getVariableById(7).get_value(0);
+                var address2 = $find(survey).getVariableById(350).get_value(0);
+                var country = $find(survey).getVariableById(258).get_value(0);
+                var zip = $find(survey).getVariableById(9).get_value(0);
+                var city = $find(survey).getVariableById(10).get_value(0);
+                var state = $find(survey).getVariableById(11).get_value(0);
+                var _OrigAddressHtml = '<span id="spnAddress">' + address1 + ',&nbsp;' + address2 + ',&nbsp;' + city + '  ' + data.d.OrigState + ' ' + zip + '&nbsp;' + '</span>';
+                $("#_origAddress").html(_OrigAddressHtml);
+                var newadd1 = (address1 != data.d.Address1) ? "<span class='addDiff'>" + data.d.Address1 + "</span>" : data.d.Address1;
+                var newadd2 = (address2 != data.d.Address2) ? "<span class='addDiff'>" + data.d.Address2 + "</span>" : data.d.Address2;
+                var newcity = (city != data.d.City) ? "<span class='addDiff'>" + data.d.City + "</span>" : data.d.City;
+                var newstate = (data.d.OrigState != data.d.State) ? "<span class='addDiff'>" + data.d.State + "</span>" : data.d.State;
+                var newzip = (zip != data.d.Zip) ? "<span class='addDiff'>" + data.d.Zip + "</span>" : data.d.Zip;
+                //match with multiple address.
+                if (newadd1.trim() && data.d.Address1.trim()) {
+                   
+                    newadd1 = newadd1 + ",&nbsp;";
+                }
+                if (newadd2.trim() && data.d.Address2.trim()) {
+                    newadd2 = newadd2 + ",&nbsp;";
+                }
+                var _addressHtml = '<span id="spnAddress">' + newadd1 + newadd2 + newcity + '&nbsp;' + newstate + '&nbsp;' + newzip + '&nbsp;' + '</span>';
+                $("#_address").html(_addressHtml);
+                $("#myModalAddress").modal('show');
+            }
+            else if (data.d.ServiceFailed == true) {
+               
+                if ( addVerification!= null) {
+                    addVerification.value = '4';
+                }
+                //service call failed, dont stop move on..
+                addressCheckClear = true;
+                document.getElementById("ctl00_ctl00_MainBody_MainBody_btnNext").click();
+            }
+            else if (data.d.Result == true) {
+                //set address_validation_result, set  verified no suggestion
+                if (addVerification != null) {
+                    addVerification.value = '1';
+                }
+                //all passed submit
+                addressCheckClear = true;
+                document.getElementById("ctl00_ctl00_MainBody_MainBody_btnNext").click();
+            }
+            else {
+                //no match
+                //set address_validation_result, set no match found
+                if (addVerification != null) {
+                    addVerification.value = '3';
+                }
+                $("#noMatchAddress").modal('show');
+            }
+
+        }
+
+        function SelectAddress(ele) {
+            document.getElementById('newAddress').className = 'addressDiv';
+            document.getElementById('origAddress').className = 'addressDiv';
+            document.getElementById(ele).className = 'selected-row addressDiv';
+        };
+        $("#clearAddress").on("click", function (e) {
+            
+                $find(survey).getVariableById(10).set_value('', 0);
+                $find(survey).getVariableById(7).set_value('', 0);
+                $find(survey).getVariableById(350).set_value('', 0);
+                $find(survey).getVariableById(9).set_value('', 0);
+                $find(survey).getVariableById(11).set_value('0', 0);
+                if (addVerification != null) {
+                    addVerification.value = '5';
+                }
+                addressCheckClear = true;
+                document.getElementById("ctl00_ctl00_MainBody_MainBody_btnNext").click();
+           
+        });
+
+        $("#noMatchContinue").on("click", function (e) {
+            if (addVerification != null) {
+                addVerification.value = '3';
+            }
+            addressCheckClear = true;
+            document.getElementById("ctl00_ctl00_MainBody_MainBody_btnNext").click();
+        });
+        $("#selectAddress").on("click", function (e) {
+        addressCheckClear = true;
+        if ($('#rdoAddress2').is(':checked')) {
+            $find(survey).getVariableById(10).set_value(addressData.City, 0);
+            $find(survey).getVariableById(7).set_value(addressData.Address1, 0);
+            $find(survey).getVariableById(350).set_value(addressData.Address2, 0);
+            $find(survey).getVariableById(11).set_value(addressData.StateId, 0);
+            $find(survey).getVariableById(9).set_value(addressData.Zip, 0);
+            //set address_validation_result, suggested address accepted
+            if (addVerification != null) {
+                addVerification.value = '2';
+            }
+        }
+        else {
+            //check if main address is verified or not
+            if (addressData != null && addressData.Result==true) {
+                addVerification.value = '2';
+            } else  {
+                addVerification.value = '5';
+            }
+        }
+        document.getElementById("ctl00_ctl00_MainBody_MainBody_btnNext").click();
+    });
+    </script>
+    <style>
+        .addDiff{
+            color:red;
+        }
+        .selected-row{
+            background-color:#FFF7F8;
+            border: 1px solid #FFE9EC;
+        }
+        .addressDiv{
+            padding-top: 5px; 
+            padding-bottom: 10px;
+            display: table;
+            width:100%;
+            border-radius:5px;
+            
+        }
+        .addressRadio{
+            margin-right: 20px;
+            padding-left: 10px; 
+           	display: table-cell;
+        }
+        .customHeader {
+           background:#f0f0f0;
+           border-top-left-radius: 5px;
+           border-top-right-radius: 5px;
+        }
+        /*some school specfic style overrides.*/
+        .TxtAreaClass .Control{
+            margin-left:0px !important;
+        }
+        .TxtAreaClass textarea{
+            width:100%;
+        }
+    </style>
+  
+
+
+                <div id="YouthGradientFooter"></div>
+                </div></div>
+                
+            </div></div>
+                    
+            <div id="NCTNotebookBottom"></div>
+            <div id="ctl00_ctl00_MainBody_FootnoteInner" class="footnote"><span id="ctl00_ctl00_MainBody_itsFooterInner"><span style="margin-left:8px;float:right;margin-top:22px;">©&nbsp;2020&nbsp;All rights reserved.</span></span></div>
+            <div class="border-bottom"><div class="border-bottom-left"><div class="border-bottom-right"></div></div></div>
+                    
+        </div>
+    </div>
+    
+    <script src="./DefaultTheme.js.download"></script>
+
+                </div>
+            </div>
+            <div style="clear: both;">
+                
+    
+    <div id="ctl00_ctl00_BelowWrapper_testInfo" class="testInfo"><div>Survey Version: 5.5.84</div></div>
+    
+    
+<script type="text/javascript">
+
+    FinishLater.HasLogon = new Boolean( false);
+
+</script>
+
+<input type="hidden" name="ctl00$ctl00$BelowWrapper$LightweightLogin$FinishLaterEmail" id="FinishLaterEmail" autocomplete="off">
+<input type="hidden" name="ctl00$ctl00$BelowWrapper$LightweightLogin$FinishLaterPassword" id="FinishLaterPassword" autocomplete="off">
+<input type="hidden" name="ctl00$ctl00$BelowWrapper$LightweightLogin$FinishLaterQuestion" id="FinishLaterQuestion" autocomplete="off">
+<input type="hidden" name="ctl00$ctl00$BelowWrapper$LightweightLogin$FinishLaterAnswer" id="FinishLaterAnswer" autocomplete="off">
+
+<div class="modal fade ls-auth no-rtf" id="ls-auth-load" tabindex="-1" role="dialog" data-backdrop="false">
+    <div class="modal-dialog">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3 data-cmsinfo="{ &quot;type&quot;: &quot;SchoolText&quot;, &quot;schoolTextTypeId&quot;: 296, &quot;schoolTextTypeName&quot;: &quot;FinishDialogMessage&quot; }">
+	Please login to access your saved information. 
+</h3>
+            </div>
+            <div class="modal-body">
+                <div class="form-horizontal">
+                    <div class="form-group">
+                        <label class="col-sm-3 control-label" for="ls-auth-load-email">
+                            <span id="ctl00_ctl00_BelowWrapper_LightweightLogin_SchoolTextControl2" data-cmsinfo="{ &quot;type&quot;: &quot;SchoolText&quot;, &quot;schoolTextTypeId&quot;: 297, &quot;schoolTextTypeName&quot;: &quot;EmailAddressLabel&quot; }">Email Address</span>
+                        </label>
+                        <div class="col-sm-9">
+                            <input class="form-control" data-state="email" id="ls-auth-load-email" name="ls-auth-load-email" type="email" placeholder="Email" autocomplete="off">
+                            <p id="lsAuthLoadEmailReq" class="alert alert-danger hide" data-cmsinfo="{ &quot;type&quot;: &quot;SchoolText&quot;, &quot;schoolTextTypeId&quot;: 298, &quot;schoolTextTypeName&quot;: &quot;EmailRequireValMsg&quot; }">Email address is required</p>
+                            <p id="lsAuthLoadEmailFormat" class="alert alert-danger hide" data-cmsinfo="{ &quot;type&quot;: &quot;SchoolText&quot;, &quot;schoolTextTypeId&quot;: 299, &quot;schoolTextTypeName&quot;: &quot;EmailValidFormatValMsg&quot; }">Email address is not in a valid format</p>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label class="col-sm-3 control-label" for="ls-auth-load-password">
+                            <span id="ctl00_ctl00_BelowWrapper_LightweightLogin_SchoolTextControl3" data-cmsinfo="{ &quot;type&quot;: &quot;SchoolText&quot;, &quot;schoolTextTypeId&quot;: 300, &quot;schoolTextTypeName&quot;: &quot;PasswordLabel&quot; }">Password</span>
+                        </label>
+                        <div class="col-sm-9">
+                            <input class="form-control" id="ls-auth-load-password" name="ls-auth-load-password" type="password" placeholder="Password" autocomplete="off">
+                            <p id="lsAuthLoadPasswordReq" class="alert alert-danger hide" data-cmsinfo="{ &quot;type&quot;: &quot;SchoolText&quot;, &quot;schoolTextTypeId&quot;: 301, &quot;schoolTextTypeName&quot;: &quot;PasswordRequiredValMsg&quot; }">Password is required</p>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <div class="col-sm-offset-3 col-sm-9 form-control-static">
+                            <a href="https://ashford.studentaidcalculator.com/survey.aspx#" class="ls-forgot-password-link">
+                                <span data-cmsinfo="{ &quot;type&quot;: &quot;SchoolText&quot;, &quot;schoolTextTypeId&quot;: 314, &quot;schoolTextTypeName&quot;: &quot;ForgotMyPasswordLink&quot; }">I forgot my password</span>
+                            </a>
+                        </div>
+                    </div>
+                    
+                    <div class="form-group hide" id="lsAuthLoadNotFoundGrp">
+                        <div class="col-sm-offset-3 col-sm-9 form-control-static">
+                            <p id="lsAuthLoadNotFound" class="alert alert-danger" data-cmsinfo="{ &quot;type&quot;: &quot;SchoolText&quot;, &quot;schoolTextTypeId&quot;: 315, &quot;schoolTextTypeName&quot;: &quot;ResponseDoesNotMatchMsg&quot; }">The response you provided does not match our records.</p>
+                        </div>
+                    </div>
+                    
+
+                </div>
+            </div>
+            <div class="modal-footer">
+                <button type="button" id="ls-auth-load-cancel" class="btn btn-default" role="button">
+                    <span data-cmsinfo="{ &quot;type&quot;: &quot;SchoolText&quot;, &quot;schoolTextTypeId&quot;: 310, &quot;schoolTextTypeName&quot;: &quot;CancelButton&quot; }">Cancel</span>
+                </button>
+                <button type="button" id="ls-auth-load-submit" class="btn btn-primary" role="button">
+                    <span data-cmsinfo="{ &quot;type&quot;: &quot;SchoolText&quot;, &quot;schoolTextTypeId&quot;: 313, &quot;schoolTextTypeName&quot;: &quot;SubmitButton&quot; }">Submit</span>
+                </button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="modal fade ls-auth no-rtf" id="ls-auth-save" tabindex="-1" role="dialog" data-backdrop="false">
+    <div class="modal-dialog">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3 data-cmsinfo="{ &quot;type&quot;: &quot;SchoolText&quot;, &quot;schoolTextTypeId&quot;: 322, &quot;schoolTextTypeName&quot;: &quot;SaveDialogMessage&quot; }">
+	Please&nbsp;provide the following information to save your session.
+</h3>
+            </div>
+            <div class="modal-body">
+                <div class="form-horizontal">
+                    <div class="form-group">
+                        <label class="col-sm-3 control-label" for="ls-auth-save-email">
+                            <span data-cmsinfo="{ &quot;type&quot;: &quot;SchoolText&quot;, &quot;schoolTextTypeId&quot;: 297, &quot;schoolTextTypeName&quot;: &quot;EmailAddressLabel&quot; }">Email Address</span>
+                        </label>
+                        <div class="col-sm-9">
+                            <input class="form-control" data-state="email" id="ls-auth-save-email" name="ls-auth-save-email" type="email" placeholder="Email" autocomplete="off">
+                            <p id="lsAuthSaveEmailReq" class="alert alert-danger hide" data-cmsinfo="{ &quot;type&quot;: &quot;SchoolText&quot;, &quot;schoolTextTypeId&quot;: 298, &quot;schoolTextTypeName&quot;: &quot;EmailRequireValMsg&quot; }">Email address is required</p>
+                            <p id="lsAuthSaveEmailFormat" class="alert alert-danger hide" data-cmsinfo="{ &quot;type&quot;: &quot;SchoolText&quot;, &quot;schoolTextTypeId&quot;: 299, &quot;schoolTextTypeName&quot;: &quot;EmailValidFormatValMsg&quot; }">Email address is not in a valid format</p>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label class="col-sm-3 control-label" for="ls-auth-save-password">
+                            <span data-cmsinfo="{ &quot;type&quot;: &quot;SchoolText&quot;, &quot;schoolTextTypeId&quot;: 300, &quot;schoolTextTypeName&quot;: &quot;PasswordLabel&quot; }">Password</span>
+                        </label>
+                        <div class="col-sm-9">
+                            <input class="form-control" id="ls-auth-save-password" name="ls-auth-save-password" type="password" placeholder="Password" autocomplete="off">
+                            <p id="lsAuthSavePasswordReq" class="alert alert-danger hide" data-cmsinfo="{ &quot;type&quot;: &quot;SchoolText&quot;, &quot;schoolTextTypeId&quot;: 301, &quot;schoolTextTypeName&quot;: &quot;PasswordRequiredValMsg&quot; }">Password is required</p>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <div class="col-sm-offset-3 col-sm-9 form-control-static">
+                            <a href="https://ashford.studentaidcalculator.com/survey.aspx#" class="ls-forgot-password-link">
+                                <span data-cmsinfo="{ &quot;type&quot;: &quot;SchoolText&quot;, &quot;schoolTextTypeId&quot;: 314, &quot;schoolTextTypeName&quot;: &quot;ForgotMyPasswordLink&quot; }">I forgot my password</span>
+                            </a>
+                        </div>
+                    </div>
+                    
+                    <div class="form-group hide" id="lsAuthSaveNotFoundGrp">
+                        <div class="col-sm-offset-3 col-sm-9 form-control-static">
+                            <p id="lsAuthSaveNotFound" class="alert alert-danger" data-cmsinfo="{ &quot;type&quot;: &quot;SchoolText&quot;, &quot;schoolTextTypeId&quot;: 315, &quot;schoolTextTypeName&quot;: &quot;ResponseDoesNotMatchMsg&quot; }">The response you provided does not match our records.</p>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+            <div class="modal-footer">
+                <button type="button" id="ls-auth-save-cancel" class="btn btn-default" role="button">
+                    <span data-cmsinfo="{ &quot;type&quot;: &quot;SchoolText&quot;, &quot;schoolTextTypeId&quot;: 310, &quot;schoolTextTypeName&quot;: &quot;CancelButton&quot; }">Cancel</span>
+                </button>
+                <button type="button" id="ls-auth-save-submit" class="btn btn-primary" role="button">
+                    <span data-cmsinfo="{ &quot;type&quot;: &quot;SchoolText&quot;, &quot;schoolTextTypeId&quot;: 313, &quot;schoolTextTypeName&quot;: &quot;SubmitButton&quot; }">Submit</span>
+                </button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="modal fade ls-auth no-rtf" id="ls-auth-create" tabindex="-1" role="dialog" data-backdrop="false">
+    <div class="modal-dialog">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3 data-cmsinfo="{ &quot;type&quot;: &quot;SchoolText&quot;, &quot;schoolTextTypeId&quot;: 322, &quot;schoolTextTypeName&quot;: &quot;SaveDialogMessage&quot; }">
+	Please&nbsp;provide the following information to save your session.
+</h3>
+            </div>
+            <div class="modal-body">
+                <div class="form-horizontal">
+                    <div class="form-group">
+                        <label class="col-sm-3 control-label" for="ls-auth-create-email">
+                            <span data-cmsinfo="{ &quot;type&quot;: &quot;SchoolText&quot;, &quot;schoolTextTypeId&quot;: 297, &quot;schoolTextTypeName&quot;: &quot;EmailAddressLabel&quot; }">Email Address</span>
+                        </label>
+                        <div class="col-sm-9">
+                            <input class="form-control" data-state="email" id="ls-auth-create-email" name="ls-auth-create-email" type="email" placeholder="Email" autocomplete="off">
+                            <p id="lsAuthCreateEmailReq" class="alert alert-danger hide" data-cmsinfo="{ &quot;type&quot;: &quot;SchoolText&quot;, &quot;schoolTextTypeId&quot;: 298, &quot;schoolTextTypeName&quot;: &quot;EmailRequireValMsg&quot; }">Email address is required</p>
+                            <p id="lsAuthCreateEmailInvalid" class="alert alert-danger hide" data-cmsinfo="{ &quot;type&quot;: &quot;SchoolText&quot;, &quot;schoolTextTypeId&quot;: 299, &quot;schoolTextTypeName&quot;: &quot;EmailValidFormatValMsg&quot; }">Email address is not in a valid format</p>
+                            <p id="lsAuthCreateEmailDuplicate" class="alert alert-danger hide" data-cmsinfo="{ &quot;type&quot;: &quot;SchoolText&quot;, &quot;schoolTextTypeId&quot;: 309, &quot;schoolTextTypeName&quot;: &quot;EmailAlreadyExistsMsg&quot; }">This email address already exists. Please provide a new email address or click on "I already have an account".</p>
+                            <p>
+                                <a href="https://ashford.studentaidcalculator.com/survey.aspx#" id="ls-auth-create-existing">
+                                    <span data-cmsinfo="{ &quot;type&quot;: &quot;SchoolText&quot;, &quot;schoolTextTypeId&quot;: 326, &quot;schoolTextTypeName&quot;: &quot;UseExistingLoginLink&quot; }">I already have an account.</span>
+                                </a>
+                            </p>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label class="col-sm-3 control-label" for="ls-auth-create-password">
+                            <span data-cmsinfo="{ &quot;type&quot;: &quot;SchoolText&quot;, &quot;schoolTextTypeId&quot;: 300, &quot;schoolTextTypeName&quot;: &quot;PasswordLabel&quot; }">Password</span>
+                        </label>
+                        <div class="col-sm-9">
+                            <input class="form-control" id="ls-auth-create-password" name="ls-auth-create-password" type="password" placeholder="Password" autocomplete="off">
+                            <p id="lsAuthCreatePasswordReq" class="alert alert-danger hide" data-cmsinfo="{ &quot;type&quot;: &quot;SchoolText&quot;, &quot;schoolTextTypeId&quot;: 301, &quot;schoolTextTypeName&quot;: &quot;PasswordRequiredValMsg&quot; }">Password is required</p>
+                            <p id="lsAuthCreatePasswordInvalid" class="alert alert-danger hide" data-cmsinfo="{ &quot;type&quot;: &quot;SchoolText&quot;, &quot;schoolTextTypeId&quot;: 302, &quot;schoolTextTypeName&quot;: &quot;InsufficientPasswordLabel&quot; }">Your password must be at least 5 characters and include at least one letter and&nbsp;one number.</p>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label class="col-sm-3 control-label" for="ls-auth-create-password-confirm">
+                            <span data-cmsinfo="{ &quot;type&quot;: &quot;SchoolText&quot;, &quot;schoolTextTypeId&quot;: 303, &quot;schoolTextTypeName&quot;: &quot;ConfirmPasswordLabel&quot; }">Confirm password</span>
+                        </label>
+                        <div class="col-sm-9">
+                            <input class="form-control" id="ls-auth-create-password-confirm" name="ls-auth-create-password-confirm" type="password" placeholder="Re-type Password" autocomplete="off">
+                            <p id="lsAuthCreatePasswordConfirm" class="alert alert-danger hide" data-cmsinfo="{ &quot;type&quot;: &quot;SchoolText&quot;, &quot;schoolTextTypeId&quot;: 304, &quot;schoolTextTypeName&quot;: &quot;ConfirmPasswordValMsg&quot; }">Your confirmed password does not match</p>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label class="col-sm-3 control-label" for="ls-auth-create-question">
+                            <span data-cmsinfo="{ &quot;type&quot;: &quot;SchoolText&quot;, &quot;schoolTextTypeId&quot;: 305, &quot;schoolTextTypeName&quot;: &quot;ChallengeQuestionLabel&quot; }">Challenge Question</span>
+                        </label>
+                        <div class="col-sm-9">
+                            <select class="form-control" data-state="questionId" id="ls-auth-create-question" name="ls-auth-create-question">
+                                <option value="0">Select</option><option value="1">What is your mother's maiden name?</option><option value="2">What is the name of your elementary school?</option><option value="3">What is the name of your favorite pet?</option><option value="4">What is your father's middle name?</option><option value="5">What was your first car?</option><option value="6">What street did you live on while growing up?</option>
+                            </select>
+                            <p id="lsAuthCreateQuestionReq" class="alert alert-danger hide" data-cmsinfo="{ &quot;type&quot;: &quot;SchoolText&quot;, &quot;schoolTextTypeId&quot;: 306, &quot;schoolTextTypeName&quot;: &quot;ChallengeQuestionRequireValMsg&quot; }">You must select a challenge question</p>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label class="col-sm-3 control-label" for="ls-auth-create-answer">
+                            <span data-cmsinfo="{ &quot;type&quot;: &quot;SchoolText&quot;, &quot;schoolTextTypeId&quot;: 307, &quot;schoolTextTypeName&quot;: &quot;ChallengeAnswerLabel&quot; }">Challenge Answer</span>
+                        </label>
+                        <div class="col-sm-9">
+                            <input class="form-control" data-state="answer" id="ls-auth-create-answer" name="save-later-challenge-answer" type="text" autocomplete="off">
+                            <p id="lsAuthCreateAnswerReq" class="alert alert-danger hide" data-cmsinfo="{ &quot;type&quot;: &quot;SchoolText&quot;, &quot;schoolTextTypeId&quot;: 308, &quot;schoolTextTypeName&quot;: &quot;ChallengeAnswerRequiredValMsg&quot; }">Challenge answer is required</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="modal-footer">
+                <button type="button" class="btn btn-default" id="lsAuthCreateCancel" role="button">
+                    <span data-cmsinfo="{ &quot;type&quot;: &quot;SchoolText&quot;, &quot;schoolTextTypeId&quot;: 310, &quot;schoolTextTypeName&quot;: &quot;CancelButton&quot; }">Cancel</span>
+                </button>
+                <button type="button" class="btn btn-primary" id="lsAuthCreateSaveAndExit" role="button">
+                    <span data-cmsinfo="{ &quot;type&quot;: &quot;SchoolText&quot;, &quot;schoolTextTypeId&quot;: 311, &quot;schoolTextTypeName&quot;: &quot;SaveAndExitButton&quot; }">Save and Exit</span>
+                </button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="modal fade ls-auth no-rtf" id="ls-fatal" tabindex="-1" role="dialog" data-backdrop="false">
+    <div class="modal-dialog">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3>System Error</h3>
+            </div>
+            <div class="modal-body">
+                <p data-state="error">We're sorry but there was a system error that we could not recover from.</p>
+            </div>
+            <div class="modal-footer">
+                <button type="button" class="btn btn-primary" id="lsfatalOK" data-dismiss="modal" role="button">OK</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="modal fade ls-auth no-rtf" id="ls-error" tabindex="-1" role="dialog" data-backdrop="false">
+    <div class="modal-dialog">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3>Warning</h3>
+            </div>
+            <div class="modal-body">
+                <p data-state="error">We're sorry but there was a system error that we could not recover from.</p>
+            </div>
+            <div class="modal-footer">
+                <button type="button" id="ls-error-ok" class="btn btn-primary" role="button">OK</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="modal fade ls-auth no-rtf" id="ls-auth-forgot" tabindex="-1" role="dialog" data-backdrop="false">
+    <div class="modal-dialog">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3 data-cmsinfo="{ &quot;type&quot;: &quot;SchoolText&quot;, &quot;schoolTextTypeId&quot;: 323, &quot;schoolTextTypeName&quot;: &quot;ForgotPasswordDialogMessage&quot; }">
+	Please provide your email address.
+</h3>
+            </div>
+            <div class="modal-body">
+                <div class="form-horizontal">
+                    <div class="form-group">
+                        <label class="col-sm-3 control-label" for="ls-auth-forgot-email">
+                            <span data-cmsinfo="{ &quot;type&quot;: &quot;SchoolText&quot;, &quot;schoolTextTypeId&quot;: 297, &quot;schoolTextTypeName&quot;: &quot;EmailAddressLabel&quot; }">Email Address</span>
+                        </label>
+                        <div class="col-sm-9">
+                            <input class="form-control" data-state="email" id="ls-auth-forgot-email" name="ls-auth-forgot-email" type="email" placeholder="Email" autocomplete="off">
+                            <p id="lsAuthForgotEmailReq" class="alert alert-danger hide" data-cmsinfo="{ &quot;type&quot;: &quot;SchoolText&quot;, &quot;schoolTextTypeId&quot;: 298, &quot;schoolTextTypeName&quot;: &quot;EmailRequireValMsg&quot; }">Email address is required</p>
+                            <p id="lsAuthForgotEmailInvalid" class="alert alert-danger hide" data-cmsinfo="{ &quot;type&quot;: &quot;SchoolText&quot;, &quot;schoolTextTypeId&quot;: 299, &quot;schoolTextTypeName&quot;: &quot;EmailValidFormatValMsg&quot; }">Email address is not in a valid format</p>
+                            <p id="lsAuthForgotEmailReviewContentMsg" class="alert alert-danger hide" data-cmsinfo="{ &quot;type&quot;: &quot;SchoolText&quot;, &quot;schoolTextTypeId&quot;: 316, &quot;schoolTextTypeName&quot;: &quot;ReviewContentMsg&quot; }">We do not have a match for the information you provided. Please review and correct your information.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="modal-footer">
+                <button id="ls-auth-forgot-email-cancel" type="button" class="btn btn-default" role="button">
+                    <span data-cmsinfo="{ &quot;type&quot;: &quot;SchoolText&quot;, &quot;schoolTextTypeId&quot;: 310, &quot;schoolTextTypeName&quot;: &quot;CancelButton&quot; }">Cancel</span>
+                </button>
+                <button id="ls-auth-forgot-email-next" type="button" class="btn btn-primary" role="button">
+                    <span data-cmsinfo="{ &quot;type&quot;: &quot;SchoolText&quot;, &quot;schoolTextTypeId&quot;: 320, &quot;schoolTextTypeName&quot;: &quot;NextButton&quot; }">Next</span>
+                </button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="modal fade ls-auth no-rtf" id="ls-auth-forgot-challage" tabindex="-1" role="dialog" data-backdrop="false">
+    <div class="modal-dialog">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3 data-cmsinfo="{ &quot;type&quot;: &quot;SchoolText&quot;, &quot;schoolTextTypeId&quot;: 324, &quot;schoolTextTypeName&quot;: &quot;ChallengeDialogMessage&quot; }">
+	Please answer the security challenge question below.
+</h3>
+            </div>
+            <div class="modal-body">
+                <input type="hidden" data-state="email" id="ls-auth-forgot-challage-email" name="ls-auth-forgot-challage-email" autocomplete="off">
+                <input type="hidden" data-state="transactionId" id="ls-auth-forgot-challage-transaction-id" name="ls-auth-forgot-challage-transaction-id" autocomplete="off">
+                <input type="hidden" data-state="questionId" id="ls-auth-forgot-challage-question-id" name="ls-auth-forgot-challage-question-id" autocomplete="off">
+                <div class="form-horizontal">
+                    <div class="form-group">
+                        <label class="col-sm-3 control-label" for="ls-auth-forgot-challage-question">
+                            <span data-cmsinfo="{ &quot;type&quot;: &quot;SchoolText&quot;, &quot;schoolTextTypeId&quot;: 305, &quot;schoolTextTypeName&quot;: &quot;ChallengeQuestionLabel&quot; }">Challenge Question</span>
+                        </label>
+                        <div class="col-sm-9">
+                            <p id="ls-auth-forgot-challage-question" data-state="questionText" class="form-control-static"></p>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label class="col-sm-3 control-label" for="ls-auth-forgot-challange-answer">
+                            <span data-cmsinfo="{ &quot;type&quot;: &quot;SchoolText&quot;, &quot;schoolTextTypeId&quot;: 307, &quot;schoolTextTypeName&quot;: &quot;ChallengeAnswerLabel&quot; }">Challenge Answer</span>
+                        </label>
+                        <div class="col-sm-9">
+                            <input class="form-control" data-state="answer" id="ls-auth-forgot-challange-answer" name="ls-auth-forgot-challange-answer" type="text" autocomplete="off">
+                            <p id="lsAuthForgotChallangeAnswerRequired" class="alert alert-danger hide" data-cmsinfo="{ &quot;type&quot;: &quot;SchoolText&quot;, &quot;schoolTextTypeId&quot;: 308, &quot;schoolTextTypeName&quot;: &quot;ChallengeAnswerRequiredValMsg&quot; }">Challenge answer is required</p>
+                            <p id="lsAuthForgotChallangeAnswerIncorrect" class="alert alert-danger hide" data-cmsinfo="{ &quot;type&quot;: &quot;SchoolText&quot;, &quot;schoolTextTypeId&quot;: 315, &quot;schoolTextTypeName&quot;: &quot;ResponseDoesNotMatchMsg&quot; }">The response you provided does not match our records.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="modal-footer">
+                <button id="ls-auth-forgot-challage-previous" class="btn btn-default" type="button" role="button">
+                    <span data-cmsinfo="{ &quot;type&quot;: &quot;SchoolText&quot;, &quot;schoolTextTypeId&quot;: 84, &quot;schoolTextTypeName&quot;: &quot;ButtonPrevious&quot; }">Previous</span>
+                </button>
+                <button id="ls-auth-forgot-challage-next" class="btn btn-primary" type="button" role="button">
+                    <span data-cmsinfo="{ &quot;type&quot;: &quot;SchoolText&quot;, &quot;schoolTextTypeId&quot;: 320, &quot;schoolTextTypeName&quot;: &quot;NextButton&quot; }">Next</span>
+                </button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="modal fade ls-auth no-rtf" id="ls-auth-forgot-reset" tabindex="-1" role="dialog" data-backdrop="false">
+    <div class="modal-dialog">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3 data-cmsinfo="{ &quot;type&quot;: &quot;SchoolText&quot;, &quot;schoolTextTypeId&quot;: 325, &quot;schoolTextTypeName&quot;: &quot;ResetPasswordDialogMessage&quot; }">
+	Please provide a new password. This will reset your current password.
+</h3>
+            </div>
+            <div class="modal-body">
+                <input type="hidden" data-state="email" id="ls-auth-forgot-reset-email" name="ls-auth-forgot-reset-email" autocomplete="off">
+                <input type="hidden" data-state="questionId" id="ls-auth-forgot-reset-question-id" name="ls-auth-forgot-question-id" autocomplete="off">
+                <input type="hidden" data-state="answer" id="ls-auth-forgot-reset-answer" name="ls-auth-forgot-reset-answer" autocomplete="off">
+                <div class="form-horizontal">
+                    <div class="form-group">
+                        <label class="col-sm-3 control-label" for="ls-auth-forgot-reset-password">
+                            <span data-cmsinfo="{ &quot;type&quot;: &quot;SchoolText&quot;, &quot;schoolTextTypeId&quot;: 300, &quot;schoolTextTypeName&quot;: &quot;PasswordLabel&quot; }">Password</span>
+                        </label>
+                        <div class="col-sm-9">
+                            <input type="password" class="form-control" id="ls-auth-forgot-reset-password" name="ls-auth-forgot-reset-password" autocomplete="off">
+                            <p id="lsAuthForgotResetPasswordReq" class="alert alert-danger hide" data-cmsinfo="{ &quot;type&quot;: &quot;SchoolText&quot;, &quot;schoolTextTypeId&quot;: 301, &quot;schoolTextTypeName&quot;: &quot;PasswordRequiredValMsg&quot; }">Password is required</p>
+                            <p id="lsAuthForgotResetPasswordInvalid" class="alert alert-danger hide" data-cmsinfo="{ &quot;type&quot;: &quot;SchoolText&quot;, &quot;schoolTextTypeId&quot;: 302, &quot;schoolTextTypeName&quot;: &quot;InsufficientPasswordLabel&quot; }">Your password must be at least 5 characters and include at least one letter and&nbsp;one number.</p>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label class="col-sm-3 control-label" for="ls-auth-forgot-reset-confirm">
+                            <span data-cmsinfo="{ &quot;type&quot;: &quot;SchoolText&quot;, &quot;schoolTextTypeId&quot;: 303, &quot;schoolTextTypeName&quot;: &quot;ConfirmPasswordLabel&quot; }">Confirm password</span>
+                        </label>
+                        <div class="col-sm-9">
+                            <input type="password" class="form-control" id="ls-auth-forgot-reset-confirm" name="ls-auth-forgot-reset-confirm" autocomplete="off">
+                            <p id="lsAuthForgotResetConfirmReq" class="alert alert-danger hide" data-cmsinfo="{ &quot;type&quot;: &quot;SchoolText&quot;, &quot;schoolTextTypeId&quot;: 304, &quot;schoolTextTypeName&quot;: &quot;ConfirmPasswordValMsg&quot; }">Your confirmed password does not match</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="modal-footer">
+                <button id="ls-auth-forgot-reset-previous" class="btn btn-default" type="button" role="button">
+                    <span data-cmsinfo="{ &quot;type&quot;: &quot;SchoolText&quot;, &quot;schoolTextTypeId&quot;: 84, &quot;schoolTextTypeName&quot;: &quot;ButtonPrevious&quot; }">Previous</span>
+                </button>
+                <button id="ls-auth-forgot-reset-submit" class="btn btn-primary" type="button" role="button">
+                    <span data-cmsinfo="{ &quot;type&quot;: &quot;SchoolText&quot;, &quot;schoolTextTypeId&quot;: 313, &quot;schoolTextTypeName&quot;: &quot;SubmitButton&quot; }">Submit</span>
+                </button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="modal fade ls-auth no-rtf" id="ls-auth-wait" tabindex="-1" role="dialog" data-backdrop="false">
+    <div class="modal-dialog">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3>Processing</h3>
+            </div>
+            <div class="modal-body">
+                <p>Please wait one moment.</p>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="modal fade ls-auth no-rtf" id="ls-auth-load-transaction" tabindex="-1" role="dialog" data-backdrop="false">
+    <div class="modal-dialog">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3 data-cmsinfo="{ &quot;type&quot;: &quot;SchoolText&quot;, &quot;schoolTextTypeId&quot;: 318, &quot;schoolTextTypeName&quot;: &quot;TransactionNumberHeader&quot; }">
+	<p>Report ID</p>
+</h3>
+            </div>
+            <div class="modal-body">
+                <table class="table table-striped">
+                    <thead>
+                        <tr>
+                            <th>&nbsp;<div style="display:none;">test</div></th>
+                            <th>
+                                <span data-cmsinfo="{ &quot;type&quot;: &quot;SchoolText&quot;, &quot;schoolTextTypeId&quot;: 318, &quot;schoolTextTypeName&quot;: &quot;TransactionNumberHeader&quot; }"><p>Report ID</p></span>
+                            </th>
+                            <th>
+                                <span data-cmsinfo="{ &quot;type&quot;: &quot;SchoolText&quot;, &quot;schoolTextTypeId&quot;: 319, &quot;schoolTextTypeName&quot;: &quot;DateHeader&quot; }">Date</span>
+                            </th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    </tbody>
+                </table>
+                <p id="lsAuthLoadTransactionChoose" class="alert alert-danger hide" data-cmsinfo="{ &quot;type&quot;: &quot;SchoolText&quot;, &quot;schoolTextTypeId&quot;: 330, &quot;schoolTextTypeName&quot;: &quot;ChooseTransactionValMsg&quot; }">Please choose which session you would like to retrieve.</p>
+            </div>
+            <div class="modal-footer">
+                <button id="ls-auth-load-transaction-previous" class="btn btn-default" type="button" role="button">
+                    <span data-cmsinfo="{ &quot;type&quot;: &quot;SchoolText&quot;, &quot;schoolTextTypeId&quot;: 84, &quot;schoolTextTypeName&quot;: &quot;ButtonPrevious&quot; }">Previous</span>
+                </button>
+                <button id="ls-auth-load-transaction-submit" class="btn btn-primary" type="button" role="button">
+                    <span data-cmsinfo="{ &quot;type&quot;: &quot;SchoolText&quot;, &quot;schoolTextTypeId&quot;: 313, &quot;schoolTextTypeName&quot;: &quot;SubmitButton&quot; }">Submit</span>
+                </button>
+            </div>
+        </div>
+    </div>
+</div>
+
+
+            </div>
+        
+
+<script type="text/javascript">
+//<![CDATA[
+$(function () { $(".roundedDlg").wrapRoundedCorner(10, "transparent", "text_header"); $(".roundedDlgInner").wrapRoundedCorner(5, "text_header", "content_background"); });Sys.Application.add_init(function() {
+    $create(Rez.Survey.Survey, {"DisplayRuleDelegate":function() { return true; } ,"ValidationRuleDelegate":function() { return true; } ,"displayTrackingCode":null,"displayTrackingEnabled":false,"helpContainerName":"ctl00_ctl00_MainBody_MainBody_SurveyControl1_SurveyHelp","percentComplete":0,"ruleVariableDependencies":new Array(),"triggerVariableDependencies":new Array(),"triggers":function(sender, args) { return;},"userCommands":[]}, null, {"parentElement":"ctl00_ctl00_MainBody_MainBody_SurveyControl1"}, $get("ctl00_ctl00_MainBody_MainBody_SurveyControl1"));
+});
+Sys.Application.add_init(function() {
+    $create(Rez.Survey.Variable, {"variableId":312,"variableName":"xfbplwnrld"}, null, {"survey":"ctl00_ctl00_MainBody_MainBody_SurveyControl1"}, $get("ctl00_ctl00_MainBody_MainBody_SurveyControl1_var_xfbplwnrld"));
+});
+Sys.Application.add_init(function() {
+    $create(Rez.Survey.Container, {"DisplayRuleDelegate":function() { return (true); } ,"ValidationRuleDelegate":function() { var errors = new Array();return errors; },"displayTrackingCode":null,"displayTrackingEnabled":false,"ruleVariableDependencies":new Array(),"triggerVariableDependencies":new Array(),"triggers":function(sender, args) { return;},"userCommands":[]}, null, {"parentElement":"ctl00_ctl00_MainBody_MainBody_SurveyControl1"}, $get("ctl00_ctl00_MainBody_MainBody_SurveyControl1_minisurveyreference1#IntroPageMini"));
+});
+Sys.Application.add_init(function() {
+    $create(Rez.Survey.Element, {"DisplayRuleDelegate":function() { return (true); } ,"ValidationRuleDelegate":function() { var errors = new Array();return errors; },"displayTrackingCode":null,"displayTrackingEnabled":false,"ruleVariableDependencies":new Array(),"triggerVariableDependencies":new Array(),"triggers":function(sender, args) { return;},"userCommands":[]}, null, {"parentElement":"ctl00_ctl00_MainBody_MainBody_SurveyControl1_minisurveyreference1#IntroPageMini"}, $get("ctl00_ctl00_MainBody_MainBody_SurveyControl1_minisurveyreference1#emuqsobgefwrw"));
+});
+Sys.Application.add_init(function() {
+    $create(Rez.Survey.Question, {"DisplayRuleDelegate":function() { return (true); } ,"ValidationRuleDelegate":function() { var errors = new Array();if (!( s_getBoolVariableValue($find("ctl00_ctl00_MainBody_MainBody_SurveyControl1_var_xfbplwnrld").get_value(0))==true)) { Array.add(errors, "You must accept our Terms of Use to continue.");}return errors; },"displayTrackingCode":null,"displayTrackingEnabled":false,"help":{Title: "Terms of Use Acceptance", Body: "To protect the information you provide us, you must review and agree to our Terms of Service."},"isHidden":false,"ruleVariableDependencies":new Array(),"triggerVariableDependencies":new Array(),"triggers":function(sender, args) { return;},"userCommands":[],"variableNames":[{ name:"ctl00_ctl00_MainBody_MainBody_SurveyControl1_var_xfbplwnrld", index:null, id:312 }]}, null, {"parentElement":"ctl00_ctl00_MainBody_MainBody_SurveyControl1_minisurveyreference1#IntroPageMini"}, $get("ctl00_ctl00_MainBody_MainBody_SurveyControl1_minisurveyreference1#rknmeuqprnqg"));
+    $create(Rez.Survey.Field, {"FieldId":312,"FieldIndex":null}, null, {"parentQuestion":"ctl00_ctl00_MainBody_MainBody_SurveyControl1_minisurveyreference1#rknmeuqprnqg"}, $get("ctl00_ctl00_MainBody_MainBody_SurveyControl1_minisurveyreference1#rknmeuqprnqg_chk"));
+});
+//]]>
+</script>
+</form>
+        
+        <div class="modal fade" id="TermsOfUseDialog" tabindex="-1" role="dialog" aria-hidden="true">
+          <div class="modal-dialog">
+            <div class="modal-content">
+              <div class="modal-header">
+                <button type="button" class="close" data-dismiss="modal" aria-hidden="true">×</button>
+              </div>
+              <div class="modal-body">
+                <span data-cmsinfo="{ &quot;type&quot;: &quot;SchoolText&quot;, &quot;schoolTextTypeId&quot;: 183, &quot;schoolTextTypeName&quot;: &quot;TermsOfUse&quot; }"><p style="text-align: center;">NET PRICE CALCULATOR</p>
+<p style="text-align: center;">TERMS OF USE</p>
+<br><p>To protect the information you provide us, you must review and agree to our Terms of Service.</p><br>
+<p><strong>1.   ACKNOWLEDGMENT AND ACCEPTANCE OF TERMS OF SERVICE.</strong>  Your use of the Net Price Calculator is subject to the following Terms of Use ("Terms"). By accessing and using the Net Price Calculator, you agree to the terms and conditions of these Terms. If you are not willing to be bound by these terms, do not access and use the Net Price Calculator.</p>
+<p>Ashford University ("Institution") and/or its licensors may change these Terms from time to time. Upon any change in the Terms, Institution and/or its licensors will notify you by posting the changes as a start-up screen prior to your subsequent use of the Net Price Calculator. Your continued use of the Net Price Calculator constitutes an affirmative: (a) acknowledgement by you of the Terms and its modifications; and (b) agreement by you to abide and be bound by these Terms and their modifications. Institution reserves the right to modify the Net Price Calculator with or without notice to you. Unless explicitly stated otherwise, any new features that augment or enhance the current Net Price Calculator shall be subject to these Terms.</p>
+<p><strong>2.   LICENSE GRANT; RESTRICTIONS.</strong>   Institution provides you with a nonexclusive, nontransferable, right and license to access and use the Net Price Calculator solely for the purpose of determining your individual estimated net price of attending Institution. You may not (i) encumber, transfer, lease, time-share or use the Net Price Calculator in any service bureau arrangement; (ii) copy, distribute, adapt, create derivative works of, translate, or otherwise modify the Net Price Calculator, or (iii) decompile, disassemble, reverse assemble, or otherwise reverse engineer the Net Price Calculator. You are not authorized to use the Net Price Calculator for the purpose of ascertaining, or attempting to ascertain, Institution's financial aid methodologies.  You are not authorized to aggregate sample data or real data in an effort to optimize estimated financial aid scenarios.  You are not authorized to aggregate data with net price calculator data of other institutions for purposes of generating comparisons, other than for your personal use.  You are not authorized to sell any data generated by the Net Price Calculator.  Institution and its licensors retain all rights, title and interest in and to the Net Price Calculator, and any and all modifications thereof, including all copyright, copyright registrations, trade secrets, trademarks, goodwill and confidential and proprietary information related thereto. No rights are granted to you hereunder other than as expressly set forth herein.</p>
+<p><strong>3.   DISCLAIMER OF WARRANTIES; LIMITATION ON LIABILITY.</strong>  YOU EXPRESSLY AGREE THAT USE OF THE NET PRICE CALCULATOR IS AT YOUR SOLE RISK. THE NET PRICE CALCULATOR IS PROVIDED ON AN "AS IS" "AS AVAILABLE" BASIS. INSTITUTION AND ITS LICENSORS EXPRESSLY DISCLAIM ALL WARRANTIES OF ANY KIND, WHETHER EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE IMPLIED WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, TITLE AND NON-INFRINGEMENT AS WELL AS ALL WARRANTIES ARISING BY USAGE OF TRADE, COURSE OF DEALING OR COURSE OF PERFORMANCE. INSTITUTION AND ITS LICENSORS MAKES NO WARRANTY THAT THE NET PRICE CALCULATOR WILL MEET YOUR REQUIREMENTS, OR THAT YOUR USE OF THE NET PRICE CALCULATOR WILL BE UNINTERRUPTED, TIMELY, SECURE, OR ERROR FREE; NOR DOES Ashford University MAKE ANY WARRANTY AS TO THE RESULTS THAT MAY BE OBTAINED FROM THE USE OF THE NET PRICE CALCULATOR OR AS TO THE ACCURACY OR RELIABILITY OF ANY CONTENT OR ANY RESULTS OBTAINED THROUGH THE NET PRICE CALCULATOR OR THAT DEFECTS IN THE NET PRICE CALCULATOR WILL BE CORRECTED. YOU UNDERSTAND AND AGREE THAT ANY MATERIAL OR DATA DOWNLOADED OR OTHERWISE OBTAINED THROUGH THE USE OF THE NET PRICE CALCULATOR IS DONE AT YOUR OWN DISCRETION AND RISK AND THAT YOU WILL BE SOLELY RESPONSIBLE FOR ANY DAMAGE TO YOUR COMPUTER SYSTEM OR LOSS OF DATA THAT RESULTS FROM THE DOWNLOAD OR USE OF SUCH MATERIAL OR DATA. YOU ACKNOWLEDGE AND AGREE THAT THE NET PRICE CALCULATOR AND ANY INFORMATION MADE AVAILABLE TO YOU IS PROVIDED AS SELF-HELP TOOLS FOR INDEPENDENT USE AND ARE NOT INTENDED TO PROVIDE FINANCIAL ADVICE. INSTITUTION AND ITS LICENSORS CANNOT AND DO NOT GUARANTEE THEIR APPLICABILITY OR ACCURACY IN REGARDS TO INDIVIDUAL CIRCUMSTANCES. ALL EXAMPLES ARE HYPOTHETICAL AND ARE FOR ILLUSTRATIVE PURPOSES AND RESULT FROM VARIABLES AND INPUTS PROVIDED BY YOUR INSTITUTION AND ITS LICENSORS SHALL NOT BE LIABLE TO YOU FOR ANY DIRECT, INDIRECT, INCIDENTAL, CONSEQUENTIAL, SPECIAL, PUNITIVE OR EXEMPLARY DAMAGES IN CONNECTION WITH THESE TERMS OR THE NET PRICE CALCULATOR, HOWEVER CAUSED, UNDER ANY THEORY OF LIABILITY.</p>
+<p><strong>4.   DATA; PRIVACY POLICY.</strong>  You acknowledge and agree that any and all information submitted by you in connection with your use of the Net Price Calculator ("Data") shall be treated in accordance with Institution's privacy policy <a href="http://www.ashford.edu/" target="_blank">http://www.ashford.edu</a></p>
+<p><strong>5. MISCELLANEOUS.</strong> These Terms will be governed by the laws of the State of Iowa, without giving effect to any conflicts of laws principles. Both parties agree that the sole venue for actions related to the subject matter hereof shall be within the state of Iowa. Notwithstanding the foregoing, however, nothing in these Terms shall be deemed or construed as a waiver of any statutory or constitutional immunities to suit. These Terms shall inure to the benefit of both the Institution and its Licensors, which shall be express third party beneficiaries, and shall be enforceable by and for the benefit of each. If any provision of these Terms is, for any reason, held to be invalid or unenforceable, the other provisions of these Terms will remain enforceable and the invalid or unenforceable provision will be deemed modified so that it is valid and enforceable to the maximum extent permitted by law. Any waiver or failure to enforce any provision of these Terms on one occasion will not be deemed a waiver of any other provision or of such provision on any other occasion.</p></span>
+              </div>
+              <div class="modal-footer">
+                <button type="button" class="btn btn-default" data-dismiss="modal" role="button">Close</button>
+              </div>
+            </div>
+          </div>
+        </div>
+        
+        <div class="modal fade" id="ValueProposition" tabindex="-1" role="dialog" aria-hidden="true">
+          <div class="modal-dialog">
+            <div class="modal-content">
+              <div class="modal-header">
+                <button type="button" class="close" data-dismiss="modal" aria-hidden="true">×</button>
+              </div>
+              <div class="modal-body">
+                <span data-cmsinfo="{ &quot;type&quot;: &quot;SchoolText&quot;, &quot;schoolTextTypeId&quot;: 237, &quot;schoolTextTypeName&quot;: &quot;ValuePropositionContents&quot; }"></span>
+              </div>
+              <div class="modal-footer">
+                <button type="button" class="btn btn-default" data-dismiss="modal" role="button">Close</button>
+              </div>
+            </div>
+          </div>
+        </div>
+        
+         <div class="modal fade" id="ValueProposition2" tabindex="-1" role="dialog" aria-hidden="true">
+          <div class="modal-dialog">
+            <div class="modal-content">
+              <div class="modal-header">
+                <button type="button" class="close" data-dismiss="modal" aria-hidden="true">×</button>
+              </div>
+              <div class="modal-body">
+                <span data-cmsinfo="{ &quot;type&quot;: &quot;SchoolText&quot;, &quot;schoolTextTypeId&quot;: 570, &quot;schoolTextTypeName&quot;: &quot;ValuePropositionContents2&quot; }"></span>
+              </div>
+              <div class="modal-footer">
+                <button type="button" class="btn btn-default" data-dismiss="modal" role="button">Close</button>
+              </div>
+            </div>
+          </div>
+        </div>
+        
+        
+        <div class="modal fade no-rtf" id="AddlInfoWindowDlg" tabindex="-1" role="dialog" aria-hidden="true">
+          <div class="modal-dialog">
+            <div class="modal-content">
+              <div class="modal-header">
+                <button type="button" class="close" data-dismiss="modal" aria-hidden="true">×</button>
+              </div>
+              <div class="modal-body">
+                <span data-cmsinfo="{ &quot;type&quot;: &quot;SchoolText&quot;, &quot;schoolTextTypeId&quot;: 267, &quot;schoolTextTypeName&quot;: &quot;AddlInfoWindow&quot; }">Pop up window default text</span>
+              </div>
+              <div class="modal-footer">
+                <button type="button" class="btn btn-default" data-dismiss="modal" role="button">Close</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <input type="hidden" id="SurveyTransactionIDHidden" value="0" autocomplete="off">
+        
+        <script id="ctl00_ctl00_SchoolTextControl2" class="no-rtf" type="text/javascript" data-cmsinfo="{ &quot;type&quot;: &quot;SchoolText&quot;, &quot;schoolTextTypeId&quot;: 337, &quot;schoolTextTypeName&quot;: &quot;WebAnalyticsJS&quot; }">
+	</script><!-- Google Tag Manager (noscript) --> 
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-TD4RZ4" 
+height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript> 
+<!-- End Google Tag Manager (noscript) --><script> 
+</script>
+    
+   
+        <div id="global-modal" class="modal fade" tabindex="-1" role="dialog" aria-labelledby="global-modal" aria-hidden="true">
+            <div class="modal-dialog">
+                <div class="modal-content">
+                    <div class="modal-header">
+                        <button type="button" class="close" data-dismiss="modal" aria-hidden="true">×</button>
+                        <h3>Modal header</h3>
+                    </div>
+                    <div class="modal-body">
+                        <p>One fine body</p>
+                    </div>
+                    <div class="modal-footer">
+                
+                    </div>
+                </div>
+            </div>
+        </div>
+        <script type="text/javascript">
+            
+            function ShowBootstrapDialog(title, bodyHtml, commands, options) {
+                $("#global-modal .modal-header h3").html(title);
+                $("#global-modal .modal-body").html(bodyHtml);
+                $("#global-modal .modal-footer").empty();
+                if (options == null || options.showClose == null || options.showClose == true) {
+                    $("#global-modal .modal-header button").show();
+                }
+                else {
+                    $("#global-modal .modal-header button").hide();
+                }
+                if (commands != null && commands.length > 0) {
+                    for (var i = 0; i < commands.length; i++) {
+                        var btn = $("<button />").html(commands[i].html).addClass("btn").addClass("btn-" + (commands[i].style == null ? "default" : commands[i].style));
+                        btn.click(commands[i].action);
+                        $("#global-modal .modal-footer").append(btn);
+                    }
+                }
+                $("#global-modal").modal({ show: true });
+            }
+            
+            function HideBootstrapDialog() {
+                $("#global-modal").modal("hide");
+            }
+
+        </script>
+        
+        
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    
+
+<input type="hidden" id="schoolText-undefined-1" class="outputText" data-outputmodule="296" data-outputlabel="FinishDialogMessage" value="Please login to access your saved information. " autocomplete="off"><input type="hidden" id="schoolText-undefined-2" class="outputText" data-outputmodule="297" data-outputlabel="EmailAddressLabel" value="Email Address" autocomplete="off"><input type="hidden" id="schoolText-undefined-3" class="outputText" data-outputmodule="298" data-outputlabel="EmailRequireValMsg" value="Email address is required" autocomplete="off"><input type="hidden" id="schoolText-undefined-4" class="outputText" data-outputmodule="299" data-outputlabel="EmailValidFormatValMsg" value="Email address is not in a valid format" autocomplete="off"><input type="hidden" id="schoolText-undefined-5" class="outputText" data-outputmodule="300" data-outputlabel="PasswordLabel" value="Password" autocomplete="off"><input type="hidden" id="schoolText-undefined-6" class="outputText" data-outputmodule="301" data-outputlabel="PasswordRequiredValMsg" value="Password is required" autocomplete="off"><input type="hidden" id="schoolText-undefined-7" class="outputText" data-outputmodule="314" data-outputlabel="ForgotMyPasswordLink" value="I forgot my password" autocomplete="off"><input type="hidden" id="schoolText-undefined-8" class="outputText" data-outputmodule="315" data-outputlabel="ResponseDoesNotMatchMsg" value="The response you provided does not match our records." autocomplete="off"><input type="hidden" id="schoolText-undefined-9" class="outputText" data-outputmodule="310" data-outputlabel="CancelButton" value="Cancel" autocomplete="off"><input type="hidden" id="schoolText-undefined-10" class="outputText" data-outputmodule="313" data-outputlabel="SubmitButton" value="Submit" autocomplete="off"><input type="hidden" id="schoolText-undefined-11" class="outputText" data-outputmodule="322" data-outputlabel="SaveDialogMessage" value="Please&amp;#160;provide the following information to save your session." autocomplete="off"><input type="hidden" id="schoolText-undefined-12" class="outputText" data-outputmodule="297" data-outputlabel="EmailAddressLabel" value="Email Address" autocomplete="off"><input type="hidden" id="schoolText-undefined-13" class="outputText" data-outputmodule="298" data-outputlabel="EmailRequireValMsg" value="Email address is required" autocomplete="off"><input type="hidden" id="schoolText-undefined-14" class="outputText" data-outputmodule="299" data-outputlabel="EmailValidFormatValMsg" value="Email address is not in a valid format" autocomplete="off"><input type="hidden" id="schoolText-undefined-15" class="outputText" data-outputmodule="300" data-outputlabel="PasswordLabel" value="Password" autocomplete="off"><input type="hidden" id="schoolText-undefined-16" class="outputText" data-outputmodule="301" data-outputlabel="PasswordRequiredValMsg" value="Password is required" autocomplete="off"><input type="hidden" id="schoolText-undefined-17" class="outputText" data-outputmodule="314" data-outputlabel="ForgotMyPasswordLink" value="I forgot my password" autocomplete="off"><input type="hidden" id="schoolText-undefined-18" class="outputText" data-outputmodule="315" data-outputlabel="ResponseDoesNotMatchMsg" value="The response you provided does not match our records." autocomplete="off"><input type="hidden" id="schoolText-undefined-19" class="outputText" data-outputmodule="310" data-outputlabel="CancelButton" value="Cancel" autocomplete="off"><input type="hidden" id="schoolText-undefined-20" class="outputText" data-outputmodule="313" data-outputlabel="SubmitButton" value="Submit" autocomplete="off"><input type="hidden" id="schoolText-undefined-21" class="outputText" data-outputmodule="322" data-outputlabel="SaveDialogMessage" value="Please&amp;#160;provide the following information to save your session." autocomplete="off"><input type="hidden" id="schoolText-undefined-22" class="outputText" data-outputmodule="297" data-outputlabel="EmailAddressLabel" value="Email Address" autocomplete="off"><input type="hidden" id="schoolText-undefined-23" class="outputText" data-outputmodule="298" data-outputlabel="EmailRequireValMsg" value="Email address is required" autocomplete="off"><input type="hidden" id="schoolText-undefined-24" class="outputText" data-outputmodule="299" data-outputlabel="EmailValidFormatValMsg" value="Email address is not in a valid format" autocomplete="off"><input type="hidden" id="schoolText-undefined-25" class="outputText" data-outputmodule="309" data-outputlabel="EmailAlreadyExistsMsg" value="This email address already exists. Please provide a new email address or click on &amp;quot;I already have an account&amp;quot;." autocomplete="off"><input type="hidden" id="schoolText-undefined-26" class="outputText" data-outputmodule="326" data-outputlabel="UseExistingLoginLink" value="I already have an account." autocomplete="off"><input type="hidden" id="schoolText-undefined-27" class="outputText" data-outputmodule="300" data-outputlabel="PasswordLabel" value="Password" autocomplete="off"><input type="hidden" id="schoolText-undefined-28" class="outputText" data-outputmodule="301" data-outputlabel="PasswordRequiredValMsg" value="Password is required" autocomplete="off"><input type="hidden" id="schoolText-undefined-29" class="outputText" data-outputmodule="302" data-outputlabel="InsufficientPasswordLabel" value="Your password must be at least 5 characters and include at least one letter and&amp;#160;one number." autocomplete="off"><input type="hidden" id="schoolText-undefined-30" class="outputText" data-outputmodule="303" data-outputlabel="ConfirmPasswordLabel" value="Confirm password" autocomplete="off"><input type="hidden" id="schoolText-undefined-31" class="outputText" data-outputmodule="304" data-outputlabel="ConfirmPasswordValMsg" value="Your confirmed password does not match" autocomplete="off"><input type="hidden" id="schoolText-undefined-32" class="outputText" data-outputmodule="305" data-outputlabel="ChallengeQuestionLabel" value="Challenge Question" autocomplete="off"><input type="hidden" id="schoolText-undefined-33" class="outputText" data-outputmodule="306" data-outputlabel="ChallengeQuestionRequireValMsg" value="You must select a challenge question" autocomplete="off"><input type="hidden" id="schoolText-undefined-34" class="outputText" data-outputmodule="307" data-outputlabel="ChallengeAnswerLabel" value="Challenge Answer" autocomplete="off"><input type="hidden" id="schoolText-undefined-35" class="outputText" data-outputmodule="308" data-outputlabel="ChallengeAnswerRequiredValMsg" value="Challenge answer is required" autocomplete="off"><input type="hidden" id="schoolText-undefined-36" class="outputText" data-outputmodule="310" data-outputlabel="CancelButton" value="Cancel" autocomplete="off"><input type="hidden" id="schoolText-undefined-37" class="outputText" data-outputmodule="311" data-outputlabel="SaveAndExitButton" value="Save and Exit" autocomplete="off"><input type="hidden" id="schoolText-undefined-38" class="outputText" data-outputmodule="323" data-outputlabel="ForgotPasswordDialogMessage" value="Please provide your email address." autocomplete="off"><input type="hidden" id="schoolText-undefined-39" class="outputText" data-outputmodule="297" data-outputlabel="EmailAddressLabel" value="Email Address" autocomplete="off"><input type="hidden" id="schoolText-undefined-40" class="outputText" data-outputmodule="298" data-outputlabel="EmailRequireValMsg" value="Email address is required" autocomplete="off"><input type="hidden" id="schoolText-undefined-41" class="outputText" data-outputmodule="299" data-outputlabel="EmailValidFormatValMsg" value="Email address is not in a valid format" autocomplete="off"><input type="hidden" id="schoolText-undefined-42" class="outputText" data-outputmodule="316" data-outputlabel="ReviewContentMsg" value="We do not have a match for the information you provided. Please review and correct your information." autocomplete="off"><input type="hidden" id="schoolText-undefined-43" class="outputText" data-outputmodule="310" data-outputlabel="CancelButton" value="Cancel" autocomplete="off"><input type="hidden" id="schoolText-undefined-44" class="outputText" data-outputmodule="320" data-outputlabel="NextButton" value="Next" autocomplete="off"><input type="hidden" id="schoolText-undefined-45" class="outputText" data-outputmodule="324" data-outputlabel="ChallengeDialogMessage" value="Please answer the security challenge question below." autocomplete="off"><input type="hidden" id="schoolText-undefined-46" class="outputText" data-outputmodule="305" data-outputlabel="ChallengeQuestionLabel" value="Challenge Question" autocomplete="off"><input type="hidden" id="schoolText-undefined-47" class="outputText" data-outputmodule="307" data-outputlabel="ChallengeAnswerLabel" value="Challenge Answer" autocomplete="off"><input type="hidden" id="schoolText-undefined-48" class="outputText" data-outputmodule="308" data-outputlabel="ChallengeAnswerRequiredValMsg" value="Challenge answer is required" autocomplete="off"><input type="hidden" id="schoolText-undefined-49" class="outputText" data-outputmodule="315" data-outputlabel="ResponseDoesNotMatchMsg" value="The response you provided does not match our records." autocomplete="off"><input type="hidden" id="schoolText-undefined-50" class="outputText" data-outputmodule="84" data-outputlabel="ButtonPrevious" value="Previous" autocomplete="off"><input type="hidden" id="schoolText-undefined-51" class="outputText" data-outputmodule="320" data-outputlabel="NextButton" value="Next" autocomplete="off"><input type="hidden" id="schoolText-undefined-52" class="outputText" data-outputmodule="325" data-outputlabel="ResetPasswordDialogMessage" value="Please provide a new password. This will reset your current password." autocomplete="off"><input type="hidden" id="schoolText-undefined-53" class="outputText" data-outputmodule="300" data-outputlabel="PasswordLabel" value="Password" autocomplete="off"><input type="hidden" id="schoolText-undefined-54" class="outputText" data-outputmodule="301" data-outputlabel="PasswordRequiredValMsg" value="Password is required" autocomplete="off"><input type="hidden" id="schoolText-undefined-55" class="outputText" data-outputmodule="302" data-outputlabel="InsufficientPasswordLabel" value="Your password must be at least 5 characters and include at least one letter and&amp;#160;one number." autocomplete="off"><input type="hidden" id="schoolText-undefined-56" class="outputText" data-outputmodule="303" data-outputlabel="ConfirmPasswordLabel" value="Confirm password" autocomplete="off"><input type="hidden" id="schoolText-undefined-57" class="outputText" data-outputmodule="304" data-outputlabel="ConfirmPasswordValMsg" value="Your confirmed password does not match" autocomplete="off"><input type="hidden" id="schoolText-undefined-58" class="outputText" data-outputmodule="84" data-outputlabel="ButtonPrevious" value="Previous" autocomplete="off"><input type="hidden" id="schoolText-undefined-59" class="outputText" data-outputmodule="313" data-outputlabel="SubmitButton" value="Submit" autocomplete="off"><input type="hidden" id="schoolText-undefined-60" class="outputText" data-outputmodule="318" data-outputlabel="TransactionNumberHeader" value="&amp;lt;p&amp;gt;Report ID&amp;lt;/p&amp;gt;" autocomplete="off"><input type="hidden" id="schoolText-undefined-61" class="outputText" data-outputmodule="318" data-outputlabel="TransactionNumberHeader" value="&amp;lt;p&amp;gt;Report ID&amp;lt;/p&amp;gt;" autocomplete="off"><input type="hidden" id="schoolText-undefined-62" class="outputText" data-outputmodule="319" data-outputlabel="DateHeader" value="Date" autocomplete="off"><input type="hidden" id="schoolText-undefined-63" class="outputText" data-outputmodule="330" data-outputlabel="ChooseTransactionValMsg" value="Please choose which session you would like to retrieve." autocomplete="off"><input type="hidden" id="schoolText-undefined-64" class="outputText" data-outputmodule="84" data-outputlabel="ButtonPrevious" value="Previous" autocomplete="off"><input type="hidden" id="schoolText-undefined-65" class="outputText" data-outputmodule="313" data-outputlabel="SubmitButton" value="Submit" autocomplete="off"><input type="hidden" id="schoolText-undefined-66" class="outputText" data-outputmodule="183" data-outputlabel="TermsOfUse" value="&amp;lt;p style=&amp;quot;text-align: center;&amp;quot;&amp;gt;NET PRICE CALCULATOR&amp;lt;/p&amp;gt; &amp;lt;p style=&amp;quot;text-align: center;&amp;quot;&amp;gt;TERMS OF USE&amp;lt;/p&amp;gt; &amp;lt;br&amp;gt;&amp;lt;p&amp;gt;To protect the information you provide us, you must review and agree to our Terms of Service.&amp;lt;/p&amp;gt;&amp;lt;br&amp;gt; &amp;lt;p&amp;gt;&amp;lt;strong&amp;gt;1.   ACKNOWLEDGMENT AND ACCEPTANCE OF TERMS OF SERVICE.&amp;lt;/strong&amp;gt;  Your use of the Net Price Calculator is subject to the following Terms of Use (&amp;quot;Terms&amp;quot;). By accessing and using the Net Price Calculator, you agree to the terms and conditions of these Terms. If you are not willing to be bound by these terms, do not access and use the Net Price Calculator.&amp;lt;/p&amp;gt; &amp;lt;p&amp;gt;Ashford University (&amp;quot;Institution&amp;quot;) and/or its licensors may change these Terms from time to time. Upon any change in the Terms, Institution and/or its licensors will notify you by posting the changes as a start-up screen prior to your subsequent use of the Net Price Calculator. Your continued use of the Net Price Calculator constitutes an affirmative: (a) acknowledgement by you of the Terms and its modifications; and (b) agreement by you to abide and be bound by these Terms and their modifications. Institution reserves the right to modify the Net Price Calculator with or without notice to you. Unless explicitly stated otherwise, any new features that augment or enhance the current Net Price Calculator shall be subject to these Terms.&amp;lt;/p&amp;gt; &amp;lt;p&amp;gt;&amp;lt;strong&amp;gt;2.   LICENSE GRANT; RESTRICTIONS.&amp;lt;/strong&amp;gt;   Institution provides you with a nonexclusive, nontransferable, right and license to access and use the Net Price Calculator solely for the purpose of determining your individual estimated net price of attending Institution. You may not (i) encumber, transfer, lease, time-share or use the Net Price Calculator in any service bureau arrangement; (ii) copy, distribute, adapt, create derivative works of, translate, or otherwise modify the Net Price Calculator, or (iii) decompile, disassemble, reverse assemble, or otherwise reverse engineer the Net Price Calculator. You are not authorized to use the Net Price Calculator for the purpose of ascertaining, or attempting to ascertain, Institution&amp;#39;s financial aid methodologies.  You are not authorized to aggregate sample data or real data in an effort to optimize estimated financial aid scenarios.  You are not authorized to aggregate data with net price calculator data of other institutions for purposes of generating comparisons, other than for your personal use.  You are not authorized to sell any data generated by the Net Price Calculator.  Institution and its licensors retain all rights, title and interest in and to the Net Price Calculator, and any and all modifications thereof, including all copyright, copyright registrations, trade secrets, trademarks, goodwill and confidential and proprietary information related thereto. No rights are granted to you hereunder other than as expressly set forth herein.&amp;lt;/p&amp;gt; &amp;lt;p&amp;gt;&amp;lt;strong&amp;gt;3.   DISCLAIMER OF WARRANTIES; LIMITATION ON LIABILITY.&amp;lt;/strong&amp;gt;  YOU EXPRESSLY AGREE THAT USE OF THE NET PRICE CALCULATOR IS AT YOUR SOLE RISK. THE NET PRICE CALCULATOR IS PROVIDED ON AN &amp;quot;AS IS&amp;quot; &amp;quot;AS AVAILABLE&amp;quot; BASIS. INSTITUTION AND ITS LICENSORS EXPRESSLY DISCLAIM ALL WARRANTIES OF ANY KIND, WHETHER EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE IMPLIED WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, TITLE AND NON-INFRINGEMENT AS WELL AS ALL WARRANTIES ARISING BY USAGE OF TRADE, COURSE OF DEALING OR COURSE OF PERFORMANCE. INSTITUTION AND ITS LICENSORS MAKES NO WARRANTY THAT THE NET PRICE CALCULATOR WILL MEET YOUR REQUIREMENTS, OR THAT YOUR USE OF THE NET PRICE CALCULATOR WILL BE UNINTERRUPTED, TIMELY, SECURE, OR ERROR FREE; NOR DOES Ashford University MAKE ANY WARRANTY AS TO THE RESULTS THAT MAY BE OBTAINED FROM THE USE OF THE NET PRICE CALCULATOR OR AS TO THE ACCURACY OR RELIABILITY OF ANY CONTENT OR ANY RESULTS OBTAINED THROUGH THE NET PRICE CALCULATOR OR THAT DEFECTS IN THE NET PRICE CALCULATOR WILL BE CORRECTED. YOU UNDERSTAND AND AGREE THAT ANY MATERIAL OR DATA DOWNLOADED OR OTHERWISE OBTAINED THROUGH THE USE OF THE NET PRICE CALCULATOR IS DONE AT YOUR OWN DISCRETION AND RISK AND THAT YOU WILL BE SOLELY RESPONSIBLE FOR ANY DAMAGE TO YOUR COMPUTER SYSTEM OR LOSS OF DATA THAT RESULTS FROM THE DOWNLOAD OR USE OF SUCH MATERIAL OR DATA. YOU ACKNOWLEDGE AND AGREE THAT THE NET PRICE CALCULATOR AND ANY INFORMATION MADE AVAILABLE TO YOU IS PROVIDED AS SELF-HELP TOOLS FOR INDEPENDENT USE AND ARE NOT INTENDED TO PROVIDE FINANCIAL ADVICE. INSTITUTION AND ITS LICENSORS CANNOT AND DO NOT GUARANTEE THEIR APPLICABILITY OR ACCURACY IN REGARDS TO INDIVIDUAL CIRCUMSTANCES. ALL EXAMPLES ARE HYPOTHETICAL AND ARE FOR ILLUSTRATIVE PURPOSES AND RESULT FROM VARIABLES AND INPUTS PROVIDED BY YOUR INSTITUTION AND ITS LICENSORS SHALL NOT BE LIABLE TO YOU FOR ANY DIRECT, INDIRECT, INCIDENTAL, CONSEQUENTIAL, SPECIAL, PUNITIVE OR EXEMPLARY DAMAGES IN CONNECTION WITH THESE TERMS OR THE NET PRICE CALCULATOR, HOWEVER CAUSED, UNDER ANY THEORY OF LIABILITY.&amp;lt;/p&amp;gt; &amp;lt;p&amp;gt;&amp;lt;strong&amp;gt;4.   DATA; PRIVACY POLICY.&amp;lt;/strong&amp;gt;  You acknowledge and agree that any and all information submitted by you in connection with your use of the Net Price Calculator (&amp;quot;Data&amp;quot;) shall be treated in accordance with Institution&amp;#39;s privacy policy &amp;lt;a href=&amp;quot;http://www.ashford.edu&amp;quot; target=&amp;quot;_blank&amp;quot;&amp;gt;http://www.ashford.edu&amp;lt;/a&amp;gt;&amp;lt;/p&amp;gt; &amp;lt;p&amp;gt;&amp;lt;strong&amp;gt;5. MISCELLANEOUS.&amp;lt;/strong&amp;gt; These Terms will be governed by the laws of the State of Iowa, without giving effect to any conflicts of laws principles. Both parties agree that the sole venue for actions related to the subject matter hereof shall be within the state of Iowa. Notwithstanding the foregoing, however, nothing in these Terms shall be deemed or construed as a waiver of any statutory or constitutional immunities to suit. These Terms shall inure to the benefit of both the Institution and its Licensors, which shall be express third party beneficiaries, and shall be enforceable by and for the benefit of each. If any provision of these Terms is, for any reason, held to be invalid or unenforceable, the other provisions of these Terms will remain enforceable and the invalid or unenforceable provision will be deemed modified so that it is valid and enforceable to the maximum extent permitted by law. Any waiver or failure to enforce any provision of these Terms on one occasion will not be deemed a waiver of any other provision or of such provision on any other occasion.&amp;lt;/p&amp;gt;" autocomplete="off"><input type="hidden" id="schoolText-undefined-67" class="outputText" data-outputmodule="237" data-outputlabel="ValuePropositionContents" value="" autocomplete="off"><input type="hidden" id="schoolText-undefined-68" class="outputText" data-outputmodule="570" data-outputlabel="ValuePropositionContents2" value="" autocomplete="off"><input type="hidden" id="schoolText-undefined-69" class="outputText" data-outputmodule="267" data-outputlabel="AddlInfoWindow" value="Pop up window default text" autocomplete="off"><input type="hidden" id="schoolText-undefined-70" class="outputText" data-outputmodule="337" data-outputlabel="WebAnalyticsJS" value="&amp;lt;/script&amp;gt;&amp;lt;!-- Google Tag Manager (noscript) --&amp;gt;  &amp;lt;noscript&amp;gt;&amp;lt;iframe src=&amp;quot;https://www.googletagmanager.com/ns.html?id=GTM-TD4RZ4&amp;quot;  height=&amp;quot;0&amp;quot; width=&amp;quot;0&amp;quot; style=&amp;quot;display:none;visibility:hidden&amp;quot;&amp;gt;&amp;lt;/iframe&amp;gt;&amp;lt;/noscript&amp;gt;  &amp;lt;!-- End Google Tag Manager (noscript) --&amp;gt;&amp;lt;script&amp;gt; " autocomplete="off"></body></html>
