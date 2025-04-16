@@ -1,0 +1,105 @@
+diff --git a/fullcalendar_view.libraries.yml b/fullcalendar_view.libraries.yml
+index e0b71a6..371c9c8 100644
+--- a/fullcalendar_view.libraries.yml
++++ b/fullcalendar_view.libraries.yml
+@@ -6,10 +6,10 @@ libraries.moment:
+     name: MIT
+     url: https://raw.githubusercontent.com/moment/moment/develop/LICENSE
+     gpl-compatible: true
+-  cdn:
+-    https://unpkg.com/moment@2.29.4/min/moment.min.js
++  # cdn:
++  #   https://unpkg.com/moment@2.29.4/min/moment.min.js
+   js:
+-    /libraries/moment/2.29.4/moment.min.js: { minified: true }
++    /libraries/moment/min/moment.min.js: { minified: true }
+ 
+ libraries.rrule:
+   remote: https://github.com/jakubroztocil/rrule
+@@ -18,10 +18,10 @@ libraries.rrule:
+     name: python-dateutil
+     url: https://github.com/jakubroztocil/rrule/blob/master/LICENCE
+     gpl-compatible: true
+-  cdn:
+-    https://cdn.jsdelivr.net/npm/rrule@2.6.8/dist/es5/rrule.min.js
++  # cdn:
++  #   https://cdn.jsdelivr.net/npm/rrule@2.6.8/dist/es5/rrule.min.js
+   js:
+-    /libraries/rrule/2.6.8/rrule.min.js: { minified: true }
++    /libraries/fullcalendar/vendor/rrule.js: { minified: true }
+ 
+ libraries.fullcalendar-theme:
+   remote: https://fullcalendar.io/
+@@ -30,14 +30,12 @@ libraries.fullcalendar-theme:
+     name: MIT
+     url: https://github.com/fullcalendar/fullcalendar/blob/master/LICENSE.txt
+     gpl-compatible: true
+-  cdn:
+-    https://unpkg.com/@fullcalendar/
+   css:
+     component:
+-      /libraries/fullcalendar/core/main.min.css: { minified: true }
+-      /libraries/fullcalendar/daygrid/main.min.css: { minified: true }
+-      /libraries/fullcalendar/timegrid/main.min.css: { minified: true }
+-      /libraries/fullcalendar/list/main.min.css: { minified: true }
++      /libraries/fullcalendar/packages/core/main.min.css: { minified: true }
++      /libraries/fullcalendar/packages/daygrid/main.min.css: { minified: true }
++      /libraries/fullcalendar/packages/timegrid/main.min.css: { minified: true }
++      /libraries/fullcalendar/packages/list/main.min.css: { minified: true }
+ 
+ libraries.fullcalendar:
+   remote: https://fullcalendar.io/
+@@ -46,17 +44,17 @@ libraries.fullcalendar:
+     name: MIT
+     url: https://github.com/fullcalendar/fullcalendar/blob/master/LICENSE.txt
+     gpl-compatible: true
+-  cdn:
+-    https://unpkg.com/@fullcalendar/
++  # cdn:
++  #   https://unpkg.com/@fullcalendar/
+   js:
+-    /libraries/fullcalendar/core/main.min.js: { minified: true }
+-    /libraries/fullcalendar/core/locales-all.min.js: { minified: true }
+-    /libraries/fullcalendar/moment/main.min.js: {minified: true}
+-    /libraries/fullcalendar/daygrid/main.min.js: { minified: true }
+-    /libraries/fullcalendar/interaction/main.min.js: { minified: true } 
+-    /libraries/fullcalendar/timegrid/main.min.js: { minified: true }
+-    /libraries/fullcalendar/list/main.min.js: { minified: true }
+-    /libraries/fullcalendar/rrule/main.min.js: { minified: true }
++    /libraries/fullcalendar/packages/core/main.min.js: { minified: true }
++    /libraries/fullcalendar/packages/core/locales-all.min.js: { minified: true }
++    /libraries/fullcalendar/packages/moment/main.min.js: {minified: true}
++    /libraries/fullcalendar/packages/daygrid/main.min.js: { minified: true }
++    /libraries/fullcalendar/packages/interaction/main.min.js: { minified: true }
++    /libraries/fullcalendar/packages/timegrid/main.min.js: { minified: true }
++    /libraries/fullcalendar/packages/list/main.min.js: { minified: true }
++    /libraries/fullcalendar/packages/rrule/main.min.js: { minified: true }
+   dependencies:
+     - fullcalendar_view/libraries.fullcalendar-theme
+     - fullcalendar_view/libraries.moment
+@@ -69,17 +67,20 @@ libraries.jsframe:
+     name: MIT
+     url: https://github.com/riversun/JSFrame.js/blob/master/LICENSE
+     gpl-compatible: true
+-  cdn:
+-    https://cdn.jsdelivr.net/npm/jsframe.js@1.5.16/lib/jsframe.min.js
++  # cdn:
++  #   https://cdn.jsdelivr.net/npm/jsframe.js@1.5.16/lib/jsframe.min.js
+   js:
+-    /libraries/JSFrame/1.5.16/jsframe.min.js: { minified: true }
++    /libraries/jsframe/lib/jsframe.min.js: { minified: true }
+ 
+ # Feature libraries.
+ fullcalendar:
+   js:
++    /libraries/filesaver.js/dist/FileSaver.min.js: { minified: true }
++    /libraries/ics.js/ics.min.js: { minified: true }
++    /libraries/popperjs--core/dist/umd/popper.min.js: { minified: true }
+     js/fullcalendar_view.js: {}
+   dependencies:
+     - core/jquery
+     - core/drupalSettings
+     - core/drupal.dialog.ajax
+-    - fullcalendar_view/libraries.fullcalendar
++    - fullcalendar_view/libraries.fullcalendar
+\ No newline at end of file
