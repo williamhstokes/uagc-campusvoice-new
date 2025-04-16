@@ -1,0 +1,128 @@
+@use "../base/colors" as *;
+
+div[data-sitewide-alert] {
+  overflow: hidden;
+  transition: .3s;
+  .--sticky & {
+    max-height: 0 !important;
+  }
+}
+
+.sitewide-alert {
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  &.is-dismissible {
+    > span {
+      border-left: 1px solid $silver;
+      padding-left: 10px;
+    }
+  }
+  > span {
+    order: 1;
+    display: flex;
+    flex: 1;
+    align-items: center;
+    padding-left: 5px;
+    &, p {
+      font-family: "Fira Sans", Arial, sans-serif;
+      font-style: normal;
+      font-weight: 400;
+      font-size: 16px;
+      line-height: 24px;
+      margin-top: 0;
+      margin-bottom: 0;
+    }
+    a {
+      color: $azRed;
+      text-decoration: underline;
+    }
+  }
+  .field-cta {
+    order: 2;
+    margin-left: 10px;
+    font-weight: 500;
+    a {
+      color: $azRed;
+      &::after {
+        content: "";
+        display: inline-block;
+        vertical-align: middle;
+        width: 20px;
+        height: 20px;
+        background-image: url("data:image/svg+xml,%3Csvg width='20' height='20' viewBox='0 0 20 20' fill='none' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M4.16666 10H15.8333' stroke='%23AB0520' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cpath d='M10 4.16663L15.8333 9.99996L10 15.8333' stroke='%23AB0520' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E%0A");
+        margin-left: 10px;
+        margin-top: -2px;
+      }
+    }
+  }
+  .close {
+    order: 0;
+    width: 30px;
+    padding: 0 10px;
+    margin: 0;
+    margin-right: 5px;
+    float: none;
+    border-radius: 0;
+    background-color: transparent;
+    color: $azBlue;
+    font-family: sans-serif;
+    font-size: 24px;
+    font-weight: 200;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    span {
+      line-height: 24px;
+      font-size: 40px;
+      font-weight: 100;
+    }
+    &:hover {
+      background-color: transparent;
+      color: $azBlue;
+    }
+  }
+  &.alert-blue {
+    color: white;
+    background-color: $azBlue;
+    > span {
+      a {
+        color: $orange;
+        text-decoration: underline;
+      }
+    }
+    .close {
+      color: white;
+      &:hover {
+        color: white;
+      }
+    }
+    .field-cta {
+      a {
+        color: $orange;
+        &::after {
+          background-image: url("data:image/svg+xml,%3Csvg width='20' height='20' viewBox='0 0 20 20' fill='none' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M4.16666 10H15.8333' stroke='%23EF9600' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cpath d='M10 4.16663L15.8333 9.99996L10 15.8333' stroke='%23EF9600' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E%0A");
+        }
+      }
+    }
+  }
+  &.alert-gray {
+    background-color: $lighterGray;
+    > span {
+      a {
+        color: $azRed;
+        text-decoration: underline;
+      }
+    }
+
+  }
+  &.alert-white {
+    background-color: white;
+    > span {
+      a {
+        color: $azRed;
+        text-decoration: underline;
+      }
+    }
+  }
+}

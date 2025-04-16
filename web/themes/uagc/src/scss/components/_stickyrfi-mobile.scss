@@ -1,0 +1,347 @@
+@use "../base/colors" as *;
+@use "../base/mixins" as *;
+@use "../base/vars" as *;
+@use "sass:math";
+
+.stickyrfi-mobile {
+  position: fixed;
+  visibility: hidden;
+  z-index: 98;
+  bottom: 0;
+  width: 100%;
+  left: 0;
+  padding: {
+    top: 8px;
+    left: 16px;
+    bottom: 16px;
+    right: 16px;
+  }
+  background-color: $blue;
+
+  @media (min-width: $desktop-small) {
+    display: none !important;
+  }
+
+  &__header {
+    color: white;
+    display: block;
+    text-align: center;
+    @include rems(20px);
+    line-height: math.div(24, 20);
+    font-weight: 500;
+    margin: {
+      bottom: 8px;
+      top: 0;
+    }
+  }
+
+  .js-form-type-select {
+    width: 100%;
+
+    &:after {
+      background-image: url(../images/icons/arrow-down-red.svg);
+      background-size: 11px 11px;
+      border-radius: 8px;
+      width: 22px;
+    }
+  }
+
+  &__state {
+    color: $darkGray;
+    border-radius: 8px;
+    padding: {
+      top: 8px;
+      bottom: 8px;
+      left: 16px;
+    }
+    width: 100%;
+  }
+
+  @mixin req-info-btn {
+    line-height: 24px;
+    border-radius: 30px;
+    letter-spacing: normal;
+    font-weight: 500;
+    box-shadow: 0px 8px 16px rgba(0, 0, 0, .3);
+    background-color: $orange;
+    color: $azBlue;
+    background-image: url("data:image/svg+xml,%3Csvg width='32' height='32' viewBox='0 0 32 32' fill='none' xmlns='http://www.w3.org/2000/svg'%3E%3Crect width='32' height='32' rx='16' fill='%230C234B'/%3E%3Cpath d='M22 19L16 13L10 19' stroke='%23EF9600' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E%0A");
+    &:focus {
+      border-color: $orange;
+    }
+  }
+
+  @mixin req-info-btn-open {
+    line-height: 24px;
+    border-radius: 30px;
+    letter-spacing: normal;
+    font-weight: 500;
+    width: 100%;
+    background-color: $lighterGray;
+    color: $azBlue;
+    background-image: url("data:image/svg+xml,%3Csvg width='32' height='32' viewBox='0 0 32 32' fill='none' xmlns='http://www.w3.org/2000/svg'%3E%3Crect width='32' height='32' rx='16' fill='%230C234B'/%3E%3Cpath d='M10 13L16 19L22 13' stroke='white' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E%0A");
+    background-position: right 8px center;
+    background-repeat: no-repeat;
+    padding-left: 16px;
+    &:focus {
+      border-color: $lighterGray;
+    }
+  }
+
+  @mixin next-btn-open {
+    position: relative;
+    justify-content: flex-start;
+    &:after {
+      margin-left: auto;
+      margin-right: 0px;
+      position: absolute;
+      right: 12px;
+    }
+  }
+
+  @mixin submit-button {
+    background-color: $orange;
+    color: $azBlue;
+    display: block;
+    width: 100%;
+    line-height: 1;
+    padding: 8px 39px;
+    letter-spacing: normal;
+    font-weight: 500;
+    &:after {
+      vertical-align: middle;
+      content: " ";
+      display: inline-block;
+      background-image: url(../images/icons/arrow-right.svg);
+      margin: {
+        left: 12px;
+      }
+      height: 24px;
+      width: 24px;
+      background-position: 0 -1px;
+    }
+  }
+
+  @mixin submit-btn {
+    display: block;
+    width: 100%;
+    padding-left: 16px;
+    background-position: right 12px center;
+    background-repeat: no-repeat;
+    background-image: url("data:image/svg+xml,%3Csvg width='20' height='20' viewBox='0 0 20 20' fill='none' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M4.16666 10H15.8333' stroke='%230C234B' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cpath d='M10 4.16675L15.8333 10.0001L10 15.8334' stroke='%230C234B' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E%0A");
+  }
+
+  .form-twostep__header {
+    display: none;
+  }
+
+  &.--init-origin {
+    .stickyrfi-mobile-wrapper {
+      display: block;
+      .js-form-type-submit, .form-twostep {
+        display: none;
+      }
+    }
+  }
+  &.--orange {
+    background-color: $orange;
+    &.--init-origin-overlay .stickyrfi-mobile-wrapper {
+      &.--collapsed {
+        background-color: $orange;
+      }
+    }
+  }
+  &.--init-origin-overlay {
+    padding: 0;
+    background-color: transparent;
+    select, input, button {
+      text-align: left;
+      font-size: 16px;
+      font-family: 'Fira Sans', Arial, sans-serif;
+      font-style: normal;
+      font-weight: 500;
+      font-size: 16px;
+      line-height: 24px;
+    }
+    .form-twostep {
+      padding: 0;
+      background-color: transparent;
+      label {
+        display: none;
+      }
+      .validation-message label {
+        display: inline;
+        font-size: 16px;
+      }
+    }
+    .form-twostep__form {
+      padding-left: 0;
+      padding-right: 0;
+    }
+    .\--next-button.\--next-button.\--next-button {
+      @include next-btn-open;
+    }
+    input.webform-button--submit {
+      @include submit-btn;
+    }
+    .js-form-item {
+      margin-bottom: 16px;
+    }
+    .form-disclaimer {
+      margin-top: 24px;
+      p {
+        font-family: 'Fira Sans', Arial, sans-serif;
+        font-style: normal;
+        font-weight: 400;
+        font-size: 11px;
+        line-height: 16px;
+        text-align: left;
+      }
+    }
+    .webform-actions {
+      padding: 0;
+    }
+    .form-wrapper[data-drupal-selector=edit-interest-information],
+    .form-wrapper[data-drupal-selector=edit-contact-information] {
+      padding-top: 8px;
+    }
+    .stickyrfi-mobile-wrapper {
+      display: block;
+      background-color: white;
+      padding: 16px;
+      border-top-left-radius: 40px;
+      border-top-right-radius: 40px;
+      box-shadow: 0px 8px 16px rgba(0, 0, 0, .3);
+      display: block;
+      .js-form-type-submit, .form-twostep {
+        display: block;
+      }
+      .js-form-type-select, h3 {
+        display: none;
+      }
+      .collaps-btn {
+        @include req-info-btn-open;
+      }
+
+      &.--collapsed {
+        box-shadow: none;
+        background-color: $blue;
+        border-top-left-radius: 0;
+        border-top-right-radius: 0;
+        padding-top: 8px;
+        padding-left: 16px;
+        padding-bottom: 16px;
+        padding-right: 16px;
+        .js-form-type-submit, .form-twostep  {
+          display: none;
+        }
+        .js-form-type-select, h3 {
+          display: block;
+        }
+        .collaps-btn {
+          @include req-info-btn;
+        }
+      }
+    }
+
+  }
+
+  &.--init-cta {
+    background-color: $azBlue;
+    padding: 16px;
+    .submit-btn {
+      @include submit-button;
+    }
+    .stickyrfi-mobile-wrapper-cta {
+      display: block;
+    }
+    .stickyrfi-mobile-wrapper-two-step,
+    .stickyrfi-mobile-wrapper {
+      display: none;
+    }
+  }
+
+  &.--init-two-step {
+    padding: 0;
+    background-color: transparent;
+    .stickyrfi-mobile-wrapper-two-step {
+      padding: 16px;
+      border-top-left-radius: 40px;
+      border-top-right-radius: 40px;
+      box-shadow: 0px 8px 16px rgba(0, 0, 0, .3);
+      display: block;
+      label {
+        display: none;
+      }
+      .validation-message label {
+        display: inline;
+        font-size: 16px;
+      }
+      h2 {
+        display: none;
+      }
+      > button {
+        @include req-info-btn-open;
+      }
+      .\--next-button.\--next-button.\--next-button {
+        @include next-btn-open;
+      }
+      &.--collapsed {
+        background-color: transparent;
+        box-shadow: none;
+        .form-twostep__wrapper {
+          display: none;
+        }
+        > button {
+          @include req-info-btn;
+        }
+      }
+
+      select, input, button {
+        text-align: left;
+        font-size: 16px;
+        font-family: 'Fira Sans', Arial, sans-serif;
+        font-style: normal;
+        font-weight: 500;
+        font-size: 16px;
+        line-height: 24px;
+      }
+      input.webform-button--submit {
+        @include submit-btn;
+      }
+      .js-form-item {
+        margin-bottom: 16px;
+      }
+      .form-disclaimer {
+        margin-top: 24px;
+        p {
+          font-family: 'Fira Sans', Arial, sans-serif;
+          font-style: normal;
+          font-weight: 400;
+          font-size: 11px;
+          line-height: 16px;
+          text-align: left;
+        }
+      }
+      .form-twostep__form,
+      .webform-actions {
+        padding: 0;
+      }
+      .form-wrapper[data-drupal-selector=edit-interest-information],
+      .form-wrapper[data-drupal-selector=edit-contact-information] {
+        padding-top: 8px;
+      }
+      background-color: white;
+    }
+    .stickyrfi-mobile-wrapper-cta,
+    .stickyrfi-mobile-wrapper {
+      display: none;
+    }
+
+  }
+
+  .stickyrfi-mobile-wrapper-cta,
+  .stickyrfi-mobile-wrapper-two-step {
+    display: none;
+  }
+}

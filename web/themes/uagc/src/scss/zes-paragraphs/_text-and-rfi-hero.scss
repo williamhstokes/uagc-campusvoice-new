@@ -1,0 +1,334 @@
+@use "../base/fonts";
+@import "../base/colors";
+@import "../base/vars";
+
+.banner-flex-container.wizzywig.paragraph--text-and-rfi-hero {
+  margin: 0 !important;
+
+  .banner-left-flex {
+    padding: 80px 112px 80px 0;
+
+    .cvs-img {
+      margin: 0;
+    }
+
+    @media (max-width: 1279px) {
+      padding-right: 40px;
+    }
+
+    @media (max-width: $bp--mobile) {
+      .ls-txt {
+        padding: 0;
+      }
+    }
+
+    p {
+      font-size: 1.25rem;
+      line-height: 1.2;
+      margin-bottom: 24px;
+    }
+
+    .cta-container {
+      display: flex;
+      flex-wrap: wrap;
+
+      p {
+
+        &:not(:last-child) {
+          margin-right: 20px;
+        }
+
+        a {
+          align-items: center;
+          display: flex !important;
+          gap: 12px;
+          width: fit-content;
+        }
+      }
+
+      @media (max-width: 900px) {
+        p {
+
+          a {
+            margin: 0 auto !important;
+          }
+        }
+      }
+
+      @media (max-width: $bp--desktop) {
+        justify-content: center;
+
+        p {
+          flex-basis: 100%;
+
+          &:last-child {
+            margin-bottom: 0;
+          }
+
+          &:not(:last-child) {
+            margin-right: 0;
+          }
+        }
+      }
+
+      .ls-btn, .ls-btn-secondary {
+        @extend %arrow-to-right;
+      }
+
+      .ls-btn-secondary {
+        @extend %button-secondary-azblue;
+        font-size: 1rem;
+        display: inline-block;
+        font-weight: 500;
+        line-height: 1.5;
+        padding: 7px 24px;
+        position: relative;
+      }
+    }
+  }
+
+  .banner-right-flex {
+    background-color: $azBlue;
+
+    .outer-box {
+
+      .inner-box {
+        padding: 80px 0 80px 112px;
+
+        .inner-box-t {
+          border-radius: 16px;
+          min-width: 287px;
+
+          @media (max-width: $bp--mobile) {
+            width: initial;
+          }
+        }
+
+        .banner-header p {
+          font-weight: 500 !important;
+          font-size: 28px !important;
+          line-height: 40px !important;
+          color: $azBlue !important;
+          text-align: center !important;
+          margin-bottom: 16px !important;
+        }
+
+        @media (max-width: 1279px) {
+          padding-left: 40px;
+        }
+      }
+    }
+  }
+
+  .form-onestep {
+    background-color: transparent;
+    padding: 0;
+
+    .form-onestep__form {
+      padding: 0;
+
+      form {
+        justify-content: center;
+
+        .form-wrapper {
+          padding: 0;
+          width: 100%;
+
+          .form-item {
+            flex-basis: 100%;
+            max-width: initial;
+            width: 100%;
+
+            &:not(:last-child) {
+              margin-bottom: 15px;
+            }
+          }
+        }
+      }
+
+      .webform-actions {
+        margin-top: 0;
+
+        .--next-button {
+          margin: 0;
+        }
+      }
+    }
+  }
+}
+
+.banner-flex-container.paragraph--text-and-rfi-hero {
+  padding: 0 112px;
+
+  @media (min-width: 900px) {
+    background: linear-gradient(to right, white 50%, $azBlue 50%);
+  }
+
+  @media (max-width: 1279px) {
+    padding: 0 72px;
+  }
+
+  @media (max-width: 899px) {
+    padding: 0;
+  }
+
+  .paragraph--text-and-rfi-hero__wrapper {
+    display: flex;
+    flex-direction: row;
+    margin: 0 auto;
+    max-width: 1440px;
+
+    @media (max-width: 899px) {
+      flex-direction: column;
+    }
+
+    .banner-left-flex {
+      flex: 50%;
+
+      @media (max-width: 899px) {
+        padding: 40px 24px;
+
+        .img-container {
+          flex-direction: column;
+          align-items: center;
+        }
+        .ls-header {
+          text-align: center;
+        }
+        .ls-header:before {
+          margin-left: auto;
+        }
+        .ls-txt {
+
+          @media (max-width: 900px) {
+            text-align: center;
+          }
+
+          p {
+            text-align: center;
+          }
+        }
+      }
+
+      .cvs-img {
+        margin: 0;
+      }
+
+      p {
+        font-size: 1.25rem;
+        line-height: 1.2;
+        margin-bottom: 24px;
+      }
+
+      .ls-btn {
+        &:after {
+          content: "\2192";
+          font-size: 1.2rem;
+          line-height: 0;
+          position: relative;
+          top: 1px;
+        }
+      }
+    }
+
+    .banner-right-flex {
+      flex: 50%;
+
+      .outer-box {
+        display: flex;
+        justify-content: center;
+        flex-direction: column;
+        height: 100%;
+        word-break: break-word;
+
+        .inner-box {
+
+          @media (max-width: 899px) {
+            padding: 40px 24px;
+          }
+        }
+
+        .inner-box-t {
+          background-color: white;
+          display: flex;
+          flex-direction: column;
+          align-items: center;
+          padding: 32px;
+
+          .hero-with-countdown__dollar {
+            width: 157px;
+          }
+        }
+
+        .rs-header {
+          color: $azBlue;
+          font-weight: 500;
+          font-size: 32px;
+          line-height: 1.2em;
+          padding-top: 24px;
+          padding-bottom: 16px;
+          margin: 0;
+          display: flex;
+          align-items: center;
+          text-align: center;
+
+          &::before,
+          &::after {
+            content: "";
+            border-top: 2px solid $azBlue;
+            width: 3rem;
+            margin: 0 1rem;
+          }
+        }
+
+        .dollar-amount {
+          font-weight: bold;
+          font-size: 82px;
+          line-height: 82px;
+          color: $azRed;
+          margin: 0;
+        }
+
+        .banner-header p {
+          font-weight: 500;
+          font-size: 28px;
+          line-height: 40px;
+          color: $azBlue;
+          text-align: center;
+          margin-bottom: 16px;
+
+          a {
+            color: $azRed;
+
+            &:hover {
+              text-decoration: underline;
+            }
+          }
+        }
+      }
+
+      @media (max-width: $tablet-large) {
+        .outer-box {
+          .rs-header {
+            font-size: 28px;
+          }
+
+          .dollar-amount {
+            font-size: 56px;
+            line-height: 56px;
+          }
+
+          .banner-header p {
+            font-size: 24px;
+            line-height: 32px;
+          }
+
+          .smalltext {
+            font-size: 14px !important;
+            line-height: 11px !important;
+          }
+        }
+      }
+    }
+  }
+}

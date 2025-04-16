@@ -1,0 +1,67 @@
+{%
+  set paragraph_classes = [
+    'banner-flex-container',
+    'wizzywig',
+    'paragraph--text-and-rfi-hero'
+  ]
+%}
+
+<div {{ attributes.addClass(paragraph_classes) }}>
+  <div class="paragraph--text-and-rfi-hero__wrapper">
+    <div class="banner-left-flex">
+      <div class="img-container">
+        {% if field_image_1 is not empty %}
+          <div>
+            <img class="cvs-img" src="{{ file_url(field_image_1) }}" alt="{{ field_image_1_alt }}"/>
+          </div>
+        {% endif %}
+        {% if field_image_2 is not empty %}
+          <div>
+            <img class="cvs-img" src="{{ file_url(field_image_2) }}" alt="{{ field_image_2_alt }}"/>
+          </div>
+        {% endif %}
+      </div>
+      <div class="ls-txt">
+        <h2 class="ls-header">{{ content.field_heading_html }}</h2>
+        {% if paragraph.field_information.0.value is not empty %}
+          {{ content.field_information }}
+        {% endif %}
+        <div class="cta-container">
+          {% if paragraph.field_cta_link.0.title is not empty %}
+            <p>
+              <a href="{{ paragraph.field_cta_link.0.uri }}" class="ls-btn">
+                {{ paragraph.field_cta_link.0.title }}
+              </a>
+            </p>
+          {% endif %}
+          {% if paragraph.field_cta.0.title is not empty %}
+            <p>
+              <a data-is-modal="{{paragraph.field_rfi_in_modal.value}}" href="{{ paragraph.field_cta.0.uri }}" class="ls-btn-secondary">
+                {{ paragraph.field_cta.0.title }}
+              </a>
+            </p>
+          {% endif %}
+        </div>
+      </div>
+    </div>
+    <div class="banner-right-flex">
+      <div class="outer-box">
+        <div class="inner-box">
+          <div class="inner-box-t">
+            <div>
+              <div class="banner-header">{{ content.field_headline_html }}</div>
+            </div>
+            <div class="form-onestep js-form-onestep" data-containerid="{{ node.bundle ~ node.getCreatedTime() | clean_class }}">
+              <div class="form-onestep__wrapper">
+                <div class="form-onestep__form one-step-webform"
+                     data-containerid="{{ node.bundle ~ node.getCreatedTime() | clean_class }}">
+                  {{ drupal_entity('webform', 'lead_flow_cta', check_access=false) }}
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>

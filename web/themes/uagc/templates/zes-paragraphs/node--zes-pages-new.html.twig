@@ -1,0 +1,69 @@
+{{ attach_library('uagc/zes') }}
+{{ attach_library('uagc/lead-form-logic') }}
+{{ attach_library('uagc/lead-form-cta-logic') }}
+
+{%
+  set classes = [
+    'node',
+    'node--type-' ~ node.bundle|clean_class,
+    node.isPromoted() ? 'node--promoted',
+    node.isSticky() ? 'node--sticky',
+    not node.isPublished() ? 'node--unpublished',
+    view_mode ? 'node--display-mode-' ~ view_mode|clean_class,
+  ]
+%}
+
+{% if ( node.field_dynamic_phone_numbers | length > 0) %}
+  <script>
+    var phoneList = {};
+
+    {% for item in node.field_dynamic_phone_numbers %}
+      {% if item.entity.field_phone_key %}
+        phoneList['{{ item.entity.field_phone_key.value }}']= '{{ item.entity.field_phone_value.value }}'
+      {% endif %}
+    {% endfor %}
+
+    var queryString = window.location.search;
+    if (queryString != '') {
+      var phoneElement = document.querySelector('.site-header__cta-link.--phone');
+      if (phoneElement) {
+        queryString = queryString.substring(1);
+        var queryParams = queryString.split('&');
+        var qParams = {};
+        for (var i = 0; i< queryParams.length; i++){
+          var temp = queryParams[i].split("=");
+          qParams[temp[0]] = temp[1];
+        }
+        var newNumber = phoneList[qParams.utm_phone];
+        if (newNumber) {
+          phoneElement.innerText = newNumber;
+          phoneElement.href = "tel:"+newNumber;
+        }
+      }
+    }
+  </script>
+{% endif %}
+
+{% if node.field_hide_modal_form.value == '1' %}
+  <script type="text/javascript">
+    window.uagc_hide_modal = true;
+  </script>
+{% endif %}
+
+<script type="text/javascript">
+  window.ashfordlfs = window.ashfordlfs || {};
+  window.ashfordlfs.{{ node.bundle ~ node.getCreatedTime() | clean_class }} = window.ashfordlfs.{{ node.bundle ~ node.getCreatedTime() | clean_class }} || {};
+
+  {% if node.field_clientdocumentid.value != '' %}
+    window.ashfordlfs.{{ node.bundle ~ node.getCreatedTime() | clean_class }}.clientdocumentid = '{{ node.field_clientdocumentid.value }}';
+  {% endif %}
+
+  {% if node.field_revisionid.value != '' %}
+    window.ashfordlfs.{{ node.bundle ~ node.getCreatedTime() | clean_class }}.revisionid = '{{ node.field_revisionid.value }}';
+  {% endif %}
+</script>
+
+<article{{ attributes.addClass(classes) }}>
+  {{ content.field_feature_spaces_paragraphs }}
+  {{ content.field_paragraphs }}
+</article>

@@ -1,0 +1,59 @@
+{{ attach_library('uagc/events-two-column-cards') }}
+
+{% set hideShowMorebtn = '' %}
+{% set paragraph_classes = ['events-two-column events-two-column-tags'] %}
+
+<div {{ attributes.addClass(paragraph_classes) }}>
+    <div class="events-two-column__wrapper">
+        <div class="events-two-column__red-line"></div>
+        <div class="events-two-column__heading">
+          <h2>{{ content.field_navy_red_heading }}</h2>
+          {% if content.field_cta.0['#title'] != "" %}
+          <a href="{{content.field_cta.0['#url']}}" class="cta-button">{{content.field_cta.0['#title']}}</a>
+          {% endif %}
+        </div>
+
+
+        <div class="events-two-column__container_new">
+          {{view}}
+            {# {% for row in view.result %}
+            {% set node = row._entity %}
+              {% if loop.length <= paragraph.field_initial_items.value %}
+                  {% set hideShowMorebtn = ' --hide-show-more' %}
+              {% endif %}
+              {% if loop.index > paragraph.field_initial_items.value %}
+                  <a class="events-two-column__link --hide" href="{{ node.field_cta.0.url }}">
+              {% else %}
+                  <a class="events-two-column__link" href="{{ node.field_cta.0.url }}">
+              {% endif %}
+
+              <div class="events-two-column__content">
+                  <h3 class="events-two-column__title">{{ node.title.0.value }}</h3>
+                  <div class="events-two-column__copy">{{ node.body.0.value|striptags('<p>,<u>,<strong>,<b>,<em>,<i>,<s>,<sup>,<sub>,<ul>,<ol>,<li>,<h1>,<h2>,<h3>,<h4>,<h5>')|raw }}</div>
+
+                  <div class="events-two-column__cta-container">
+                      <div class="events-two-column__date-container">
+                          <p class="events-two-column__date">{{node.field_date.0.date|date('F j g:i A T')}}</p>
+                      </div>
+                      <div class="events-two-column__cta">
+                          <div class="events-two-column__cta-text">Learn More</div>
+                          <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                              <path d="M4.1665 10H15.8332" stroke="#AB0520" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                              <path d="M10 4.16675L15.8333 10.0001L10 15.8334" stroke="#AB0520" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                          </svg>
+                      </div>
+                  </div>
+              </div>
+            </a>
+            {% endfor %} #}
+            <div class="events-two-column__view-more">
+                <a href="javascript:void(0)" id="js-show-more-ajax">
+                    <span class="events-two-column__view-more-text">View More</span>
+                    <svg width="13" height="8" viewBox="0 0 13 8" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M1.5 1.5L6.5 6.5L11.5 1.5" stroke="#0C234B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                </a>
+            </div>
+        </div>
+    </div>
+</div>

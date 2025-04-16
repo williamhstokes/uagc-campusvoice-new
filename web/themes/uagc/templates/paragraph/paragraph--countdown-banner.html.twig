@@ -1,0 +1,66 @@
+<div {{attributes.addClass('countdown-banner-wrapper no-bg')}}>
+  <div class="banner-flex-container countdown-banner">
+    <div class="banner-left-flex">
+      <div class="img-container">
+        <div>
+          <img class="cvs-img" src="{{ file_url(field_image_1) }}" alt="{{ field_image_1_alt }}" />
+        </div>
+        <div>
+          <img class="cvs-img" src="{{ file_url(field_image_2) }}" alt="{{ field_image_2_alt }}" />
+        </div>
+      </div>
+      <div class="ls-txt">
+        <h2 class="ls-header">{{paragraph.field_heading.0.value|token_replace}}</h2>
+        {% if paragraph.field_subheading.0.value is not empty %}
+          <h2 class="ls-header-sub">{{paragraph.field_subheading.0.value|token_replace}}</h2>
+        {% endif %}
+        {% if paragraph.field_information.0.value is not empty %}
+          <div class="ls-txt-info">{{content.field_information}}</div>
+        {% endif %}
+        {% if paragraph.field_cta_link.0.title is not empty %}
+          <p>
+            {% for item in paragraph.field_cta_link %}
+            {% set url_link = (item.uri == 'internal:#program-link' ? drupal_token('custom:program-link') : item.uri) %}
+              <a data-is-modal="{{paragraph.field_rfi_in_modal.value}}" href="{{url_link}}" class="{{ item.options.color ? 'ls-btn-outline' : 'ls-btn' }}">
+                {{item.title}}
+              </a>
+            {% endfor %}
+          </p>
+        {% endif %}
+      </div>
+    </div>
+    <div class="banner-right-flex d-none">
+      <div class="outer-box">
+        <div class="inner-box">
+          <div class="inner-box-t">
+            <div class="hero-with-countdown__dollar {{ paragraph.field_block_icon.0.value ? paragraph.field_block_icon.0.value : 'icon-dollar' }}"></div>
+            <p class="rs-header">{{paragraph.field_pre_header_top.0.value}}</p>
+            <p class="dollar-amount {{paragraph.field_use_degree_start_date.value ? 'replace-start-date' : '' }}">{{paragraph.field_header_text.0.value}}</p>
+          </div>
+          {% for item in countdown_text_and_dates %}
+          <div style="display: none;" date-countdown-item="date-countdown-item" data-tz="{{item['#tz']}}" data-date="{{ item['#use_degree_date'] ? drupal_token('custom:program-start') : item['#date']}}" class="inner-box-b">
+            <div>
+              <div class="banner-header">{{item['#text']}}</div>
+            </div>
+            <div id="clockdiv">
+              <div class="banner-days">
+                <span id="days">{{field_date_days}}</span>
+                <span class="smalltext">Days</span>
+              </div>
+              <div class="banner-hours">
+                <span id="hours">{{field_date_hours}}</span>
+                <span class="smalltext">Hours</span>
+              </div>
+              <div class="banner-minutes">
+                <span id="minutes">{{field_date_minutes}}</span>
+                <span class="smalltext">Minutes</span>
+              </div>
+            </div>
+          </div>
+          {% endfor %}
+        </div>
+      </div>
+    </div>
+  </div>
+
+</div>

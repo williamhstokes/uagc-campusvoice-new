@@ -1,0 +1,101 @@
+.page--node-type-commencement-page {
+  .admin-edit-tabs {
+    > li {
+      display: inline-block;
+      padding: 10px;
+
+      &:hover {
+        text-decoration: underline;
+      }
+    }
+  }
+
+  main.main {
+    max-width: 1920px;
+    margin-left: auto;
+    margin-right: auto;
+  }
+}
+
+.commencement {
+  &__heading {
+    width: 100%;
+    max-width: 1099px;
+    display: none;
+    padding-left: 10px;
+    padding-right: 10px;
+    margin: {
+      left: auto;
+      right: auto;
+      bottom: 40px;
+      top: 0px;
+    }
+
+    &__heading {
+      width: 100%;
+      max-width: 1099px;
+      display: none;
+      padding-left: 10px;
+      padding-right: 10px;
+      margin: {
+        left: auto;
+        right: auto;
+        bottom: 40px;
+        top: 0px;
+      }
+
+      @media (min-width: $bp--mobile) {
+        padding-left: 0px;
+        padding-right: 0px;
+      }
+
+      @media (min-width: 500px) {
+        display: flex;
+      }
+    }
+
+    @media (min-width: 500px) {
+      display: flex;
+    }
+  }
+
+  &__heading-mobile {
+    display: flex;
+    width: 100%;
+    max-width: 500px;
+    padding-left: 10px;
+    padding-right: 10px;
+    margin: {
+      left: auto;
+      right: auto;
+      bottom: 40px;
+      top: 0px;
+    }
+
+    @media (min-width: 500px) {
+      display: none;
+    }
+  }
+
+  &__body {
+    display: flex;
+    flex-direction: column-reverse;
+    width: 100%;
+    max-width: 1099px;
+    margin: 0px;
+    border: none;
+    background-color: #FFFFFF;
+
+    @media (min-width: $bp--mobile) {
+      flex-direction: column;
+      margin: 20px auto 50px;
+    }
+  }
+}
+
+.node--type-commencement-page {
+  &.--graduation-background {
+    background-image: url(../images/bg/confetti-background-white.svg);
+    background-position: center center;
+  }
+}

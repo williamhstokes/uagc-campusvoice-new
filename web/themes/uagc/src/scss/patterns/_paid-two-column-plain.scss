@@ -1,0 +1,331 @@
+@use "../base/colors" as *;
+@use "../base/mixins" as *;
+@use "../base/typographyMixins" as *;
+@use "../base/vars" as *;
+
+.paid-two-column-plain {
+  @include globalGuttersPaid;
+  width: 100%;
+  position: relative;
+  @media (min-width: $desktop-small) {
+    margin: {
+      left: 0;
+      right: 0;
+    }
+  }
+  @media (min-width: $desktop-medium-large) {
+    &:not(.columns__left &) {
+      &:not(.--center-content &) {
+        width: 100%;
+        padding: {
+          left: 0;
+          right: 0;
+        }
+      }
+    }
+  }
+
+  &.--center-header {
+    > .paid-two-column-plain__red-line {
+      &::after {
+        left: 50%;
+        transform: translateX(-50%);
+      }
+    }
+    > .paid-two-column-plain__heading {
+      text-align: center;
+    }
+  }
+
+  &__red-line {
+    max-width: 1000px;
+    margin: {
+      bottom: 24px;
+      left: auto;
+      right: auto;
+    }
+
+    @media (min-width: $desktop-small) {
+      max-width: 1440px;
+      margin: {
+        left: auto;
+        right: auto;
+      }
+    }
+
+    &::after {
+      content: "";
+      border-top: 2px solid $azRed;
+      width: 80px;
+      position: absolute;
+    }
+
+    .--center-content & {
+      &::after {
+        left: 50%;
+        transform: translate(-50%, -50%);
+      }
+    }
+
+    .--extend-width & {
+      max-width: unset;
+      @media (min-width: $desktop-small) {
+        max-width: 1440px;
+      }
+    }
+  }
+
+  &.\--grey-background {
+    background-color: $lighterGray;
+  }
+
+  &__heading {
+    color: $azBlue;
+    font-weight: 500;
+    text-align: left;
+    max-width: 1000px;
+    margin: {
+      left: auto;
+      right: auto;
+      bottom: 24px;
+    }
+    @media (min-width: $desktop-small) {
+      max-width: 1440px;
+      margin: {
+        left: auto;
+        right: auto;
+      }
+    }
+
+    span {
+      padding: {
+        left: 6px;
+      }
+
+      &:first-child {
+        padding: {
+          left: 0;
+        }
+      }
+    }
+
+    .--navy-heading,
+    .--red-heading {
+      @include rems(28px);
+      line-height: 1.14;
+
+      @media (min-width: $tablet) {
+        @include rems(36px);
+        line-height: 1.33;
+      }
+    }
+
+    .--red-heading {
+      color: $azRed;
+    }
+
+    .--center-content & {
+      text-align: center;
+    }
+
+    .--extend-width & {
+      max-width: unset;
+      @media (min-width: $desktop-small) {
+        max-width: 1440px;
+      }
+    }
+  }
+
+  //Styling for wysiwyg
+  &__wysiwyg {
+    max-width: 1000px;
+    text-align: left;
+    margin: {
+      left: auto;
+      right: auto;
+      bottom: 24px;
+    }
+    @media (min-width: $desktop-small) {
+      &:not(.--center-content &) {
+        max-width: 1440px;
+        margin: {
+          left: auto;
+          right: auto;
+        }
+      }
+    }
+
+    .--center-content & {
+      text-align: center;
+    }
+
+    p {
+      @include textMedium;
+      color: $black;
+
+      @media (min-width: $tablet) {
+        @include textXMedium;
+      }
+    }
+
+    p:last-of-type {
+      margin-bottom: 0;
+    }
+
+    li {
+      @include textXMedium;
+    }
+
+    .--extend-width & {
+      max-width: unset;
+      @media (min-width: $desktop-medium-large) {
+        &:not(.columns__left &) {
+          &:not(.--center-content &) {
+            max-width: 1440px;
+          }
+        }
+      }
+    }
+  }
+
+  &__two-column-container {
+    @media (min-width: $desktop-medium-large) {
+      &:not(.columns__left &) {
+        &:not(.--center-content &) {
+          max-width: 1440px;
+          margin-left: auto;
+          margin-right: auto;
+        }
+      }
+    }
+    .paid-two-column {
+      margin: {
+        bottom: 24px;
+      }
+
+      @media (min-width: $tablet) {
+        margin: {
+          bottom: 40px;
+        }
+      }
+
+      &:last-child {
+        margin: {
+          bottom: 0;
+        }
+      }
+    }
+  }
+
+  &__cta-container {
+    text-align: left;
+    @media (min-width: $desktop-medium-large) {
+      &:not(.columns__left &) {
+        &:not(.--center-content &) {
+          max-width: 1440px;
+          margin: {
+            left: auto;
+            right: auto;
+          }
+        }
+      }
+    }
+
+    .--center-content & {
+      text-align: center;
+    }
+
+    .--extend-width & {
+      max-width: unset;
+      @media (min-width: $desktop-medium-large) {
+        &:not(.columns__left &) {
+          &:not(.--center-content &) {
+            max-width: 1440px;
+          }
+        }
+      }
+    }
+  }
+
+  &__cta {
+    display: block;
+    text-decoration: none;
+    background: transparent;
+    height: unset;
+    padding: {
+      left: 24px;
+      right: 24px;
+    }
+
+    @media (min-width: $tablet) {
+      display: inline-block;
+    }
+
+    //this modifier class is added when the two column plain pattern is used below the text banner. This adds spacing for the cta
+    .--extend-width & {
+      margin: {
+        bottom: 24px;
+      }
+      @media (min-width: $tablet) {
+        margin: {
+          bottom: 40px;
+        }
+      }
+    }
+  }
+
+  &__learn-more-container {
+    @media (min-width: $desktop-medium-large) {
+      &:not(.columns__left &) {
+        &:not(.--center-content &) {
+          max-width: 1440px;
+          margin: {
+            left: auto;
+            right: auto;
+          }
+        }
+      }
+    }
+  }
+
+  &__learn-more-cta {
+    display: inline-block;
+    text-align: center;
+    text-decoration: none;
+    background-color: $azBlue;
+    color: white;
+    margin: {
+      top: 24px;
+    }
+    transition: transform 0.25s ease-in-out, color 0.25s ease-in-out;
+
+    &:hover {
+      background-color: transparent;
+      color: $azBlue;
+    }
+  }
+}
+
+.buttons-wrapper {
+  margin: 40px auto;
+}
+
+.module-btns {
+  min-width: 180px;
+}
+
+a.with-arrow-right {
+  white-space: nowrap;
+  &::after {
+    display: inline-block;
+    content: '';
+    width: 20px;
+    height: 20px;
+    background-image: url("data:image/svg+xml,%3Csvg width='20' height='20' viewBox='0 0 20 20' fill='none' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M4.1665 10H15.8332' stroke='%23AB0520' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3C/path%3E%3Cpath d='M10 4.16675L15.8333 10.0001L10 15.8334' stroke='%23AB0520' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3C/path%3E%3C/svg%3E");
+    background-repeat: no-repeat no-repeat;
+    background-position: center center;
+    background-size: cover;
+    vertical-align: bottom;
+    margin-left: 2px;
+  }
+}

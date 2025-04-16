@@ -1,0 +1,13 @@
+.page--node-type-zes-pages-new {
+  @import "site-header";
+  // fix zes-pages-new styles
+  .site-header {
+    padding-top: 0;
+    &__nav {
+      top: 0;
+    }
+    &__logo {
+      z-index: 101;
+    }
+  }
+}

@@ -1,0 +1,28 @@
+{%
+  set paragraph_classes = [
+    'hero-no-image',
+    paragraph.field_display_grey_background.0.value == 1 ? '--use-grey-background' : '',
+    paragraph.field_add_bottom_spacer.0.value == 1 ? '--use-bottom-padding' : '',
+  ]
+%}
+
+<div {{ attributes.addClass(paragraph_classes) }}>
+   <div class="hero-no-image__red-box">
+        {% if paragraph.field_pre_header.0.value is not empty %}
+            <div class="hero-no-image__pre-header">
+                {{paragraph.field_pre_header.0.value}}
+            </div>
+        {% endif %}
+        <h1 class="hero-no-image__header">{{paragraph.field_heading.0.value}}</h1>
+        {% if paragraph.field_subheading.0.value is not empty %}
+            <div class="hero-no-image__sub-header">
+                {{paragraph.field_subheading.0.value}}
+            </div>
+        {% endif %}
+        {% if paragraph.field_cta_link.0.title is not empty %}
+            <a data-is-modal="{{paragraph.field_rfi_in_modal.value}}" href="{{paragraph.field_cta_link.0.uri}}" class="hero-no-image__cta-link button--blue">
+                {{paragraph.field_cta_link.0.title}}
+            </a>
+        {% endif %}
+    </div>
+</div>

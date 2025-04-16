@@ -1,0 +1,375 @@
+.modal {
+  display: none;
+  position: fixed;
+  z-index: 100;
+  padding-top: 100px;
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 100%;
+  overflow: auto;
+  background-color: rgba(0, 0, 0, 0.5);
+}
+
+/* Modal Content */
+.modal-content {
+  border-radius: 16px;
+  position: relative;
+  background-color: #fff;
+  margin: 0 auto;
+  padding: 40px;
+  max-width: 945px;
+  margin-top: 10vh !important;
+}
+
+/* The Close Button */
+.close {
+  color: red;
+  position: absolute;
+  top: 150px;
+  right: 25px;
+  font-size: 35px;
+  font-weight: bold;
+}
+
+.close:hover,
+.close:focus {
+  color: #999;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.mySlides {
+  display: none;
+}
+
+.cursor {
+  cursor: pointer;
+}
+
+/* Next & previous buttons */
+.prev,
+.next {
+  cursor: pointer;
+  position: absolute;
+  top: 50%;
+  width: auto;
+  padding: 16px;
+  margin-top: -50px;
+  font-size: 20px;
+  transition: 0.6s ease;
+  border-radius: 0 3px 3px 0;
+  user-select: none;
+  -webkit-user-select: none;
+  text-decoration: none !important;
+}
+
+/* Position the "previous button" to the left */
+.prev {
+  left: 0;
+}
+
+/* Position the "next button" to the right */
+.next {
+  right: 0;
+  border-radius: 3px 0 0 3px;
+}
+
+/* Number text (1/3 etc) */
+.numbertext {
+  color: #f2f2f2;
+  font-size: 12px;
+  padding: 8px 12px;
+  position: absolute;
+  top: 0;
+}
+
+.caption-container {
+  text-align: center;
+  background-color: black;
+  padding: 2px 16px;
+  color: white;
+}
+
+.demo {
+  opacity: 0.6;
+}
+
+.active,
+.demo:hover {
+  opacity: 1;
+}
+
+img.hover-shadow {
+  transition: 0.3s;
+}
+
+.hover-shadow:hover {
+  box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
+}
+
+.modal-close {
+  position: absolute;
+  right: 24px;
+  top: 24px;
+  width: 20px;
+  cursor: pointer;
+  z-index: 100;
+}
+
+.modal-close path {
+  transition: stroke 0.25s ease;
+  stroke: #111;
+}
+
+.modal-inner {
+  display: flex;
+  flex-direction: row;
+}
+
+.modal-img {
+  padding: 24px;
+  flex-basis: 50%;
+}
+
+.modal-text {
+  padding: 24px;
+  flex-basis: 50%;
+}
+
+span.modal-header {
+  font-size: 40px;
+  font-weight: 500;
+  color: #0c234b;
+}
+
+/* carousel CSS */
+#cCarousel {
+  position: relative;
+  max-width: none;
+  margin: auto;
+}
+
+#cCarousel .arrow {
+  position: absolute;
+  top: 47%;
+  display: flex;
+  width: 35px;
+  height: 35px;
+  justify-content: center;
+  align-items: center;
+  border-radius: 50%;
+  z-index: 1;
+  font-size: 26px;
+  color: white;
+  background: #fff;
+  cursor: pointer;
+}
+
+#cCarousel #prev {
+  left: 10px;
+  transform: rotate(-90deg);
+}
+
+#cCarousel #next {
+  right: 10px;
+  transform: rotate(90deg);
+}
+
+#carousel-vp {
+  height: 400px;
+  display: flex;
+  align-items: center;
+  position: relative;
+  overflow: hidden;
+  margin: auto;
+}
+
+#cCarousel #cCarousel-inner {
+  display: flex;
+  position: absolute;
+  transition: 0.3s ease-in-out;
+  gap: 10px;
+  left: 0px;
+}
+
+.cCarousel-item {
+  position: relative;
+  width: 225px;
+  height: 225px;
+  border: 2px solid white;
+  border-radius: 15px;
+  overflow: hidden;
+  display: flex;
+  --tw-bg-opacity: 1;
+  background-color: rgb(0 0 0/var(--tw-bg-opacity));
+}
+
+@media (min-width: 768px) {
+  .cCarousel-item {
+    flex-direction: column;
+  }
+}
+.cCarousel-item img {
+  width: 100%;
+  object-fit: cover;
+  min-height: 246px;
+  color: white;
+  -webkit-mask-image: linear-gradient(to top, rgba(0, 0, 0, 0.02) 0%, rgb(0, 0, 0) 24%);
+}
+
+.cCarousel-item .infos {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-around;
+  background: white;
+  color: black;
+}
+
+.cCarousel-item .infos button {
+  background: #222;
+  padding: 10px 30px;
+  border-radius: 15px;
+  color: white;
+  font-size: 1rem;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.l-arrow, .r-arrow {
+  color: #ab0520;
+  font-size: 30px;
+  position: absolute;
+  top: 10px;
+  right: 10px;
+}
+
+@media (max-width: 767px) {
+  .l-arrow, .r-arrow {
+    top: 5px;
+  }
+}
+/* last card styling */
+.inner-card {
+  display: flex;
+  flex-direction: column;
+  text-align: center;
+}
+
+#ccarousel-learn-more {
+  background-color: #d0d0ce;
+  padding: 24px;
+  display: flex;
+}
+
+.r-line {
+  content: "";
+  border-top: 2px solid #ab0520;
+  width: 115px;
+  transform: translate(0);
+  margin: auto;
+  font-size: 0;
+}
+
+.inner-card-header, .inner-card-content {
+  padding: 8px;
+}
+
+.inner-card-button {
+  padding: 0;
+}
+
+#ccarousel-learn-more > div > div.inner-card-button > a {
+  text-decoration: none;
+  color: #fff;
+  display: block;
+}
+
+.last-card-txt {
+  font-size: 13px;
+}
+
+.modal-header-container {
+  border-bottom: solid #d0d0ce;
+  padding-bottom: 16px;
+}
+
+.modal-name {
+  color: #0c234b;
+  font-weight: 600 !important;
+  font-size: 32px !important;
+}
+
+.last-c-card:hover {
+  cursor: pointer;
+}
+
+#myModalTwo-learn-more > div > div.inner-card-button > a {
+  text-decoration: none;
+  color: #fff;
+}
+
+@media (max-width: 767px) {
+  .modal-inner {
+    flex-direction: column;
+  }
+}
+@media (max-width: 767px) {
+  .cCarousel-item {
+    width: 250px;
+  }
+}
+@media (max-width: 767px) {
+  #ccarousel-learn-more > div > div.inner-card-button > a {
+    display: block;
+  }
+}
+.block-header {
+  color: #0c234b;
+  font-size: 2.25rem;
+  line-height: 1.33;
+  font-weight: 500;
+  text-align: center;
+  margin-top: 24px;
+}
+
+.inner-card-header-modal {
+  font-size: 32px;
+  font-weight: 600;
+  color: #0c234b;
+}
+
+.round-img {
+  border-radius: 15px;
+}
+
+.carousel-container-large {
+  max-width: 1440px;
+  margin: auto;
+}
+
+@media (min-width: 1280px) and (max-width: 1663px) {
+  .carousel-container-large {
+    padding-left: 112px;
+    padding-right: 112px;
+  }
+}
+@media (min-width: 768px) and (max-width: 1279px) {
+  .carousel-container-large {
+    padding-left: 72px;
+    padding-right: 72px;
+  }
+}
+.abs-plus {
+  position: absolute;
+  bottom: 5px;
+  right: 15px;
+  font-size: 32px;
+  color: #fff;
+  cursor: pointer;
+  z-index: 100;
+}
+
+/*# sourceMappingURL=/themes/uagc/dist/student-testimonial.css.map */

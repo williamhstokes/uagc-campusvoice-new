@@ -1,0 +1,135 @@
+{{ attach_library('uagc/main') }}
+{{ attach_library('uagc/paid') }}
+
+{# article element can be switch out for section element if its a listing page #}
+{%
+  set classes = [
+    'site-layout__article',
+    node.getType,
+    node.field_show_rfi_sidebar.value ? '--with-sidebar' : '',
+  ]
+%}
+
+<script type="text/javascript">
+
+  {% if node.field_show_rfi_sidebar.value %}document.querySelector('body').classList.add('--with-sidebar');{% endif %}
+  window.ashfordlfs = window.ashfordlfs || {};
+  window.ashfordlfs.{{ node.bundle ~ node.getCreatedTime() | clean_class }} = window.ashfordlfs.{{ node.bundle ~ node.getCreatedTime() | clean_class }} || {};
+
+  {% if node.field_clientdocumentid.value != '' %}
+    window.ashfordlfs.{{ node.bundle ~ node.getCreatedTime() | clean_class }}.clientdocumentid = '{{ node.field_clientdocumentid.value }}';
+  {% endif %}
+
+  {% if node.field_revisionid.value != '' %}
+    window.ashfordlfs.{{ node.bundle ~ node.getCreatedTime() | clean_class }}.revisionid = '{{ node.field_revisionid.value }}';
+  {% endif %}
+
+  {% if node.field_form_id_class	.value != '' %}
+    window.ashfordlfs.{{ node.bundle ~ node.getCreatedTime() | clean_class }}.formidclass = '{{ node.field_form_id_class	.value }}';
+  {% endif %}
+
+  window.ashfordlfs.{{ node.bundle ~ node.getCreatedTime() | clean_class }}.degrees = [
+    {% if node.field_degrees is not empty %}
+    {% for key, item in node.field_degrees|filter((value, key) => key|first != '#') %}
+    '{{item.entity.title.value}}',
+    {% endfor %}
+    {% endif %}
+  ];
+
+  window.ashfordlfs.{{ node.bundle ~ node.getCreatedTime() | clean_class }}.interests = [
+    {% if node.field_interests is not empty %}
+    {% for key, item in node.field_interests|filter((value, key) => key|first != '#') %}
+      '{{item.entity.name.value | raw}}',
+    {% endfor %}
+    {% endif %}
+  ];
+</script>
+
+<article {{ attributes.addClass(classes) }}>
+  {{ title_suffix }}
+  <header class="site-layout__article-header">
+    {{ content.field_header_paragraphs }}
+  </header>
+  <div class="site-layout__article-content {% if node.field_show_rfi_sidebar.value %}columns__left{% endif %}">
+    {% for i in content.field_paragraphs['#items']|keys %}
+      {{ content.field_paragraphs[i] }}
+    {% endfor %}
+  </div>
+  {% if node.field_show_rfi_sidebar.value %}
+  <div class="columns__right show-hide-sticky show-all-inputs">
+    <div class="paid-twostep sidebar-form {{greyBackgroundClass}} {{whiteBackgroundClass}} js-paid-twostep" data-containerid="{{ node.bundle ~ node.getCreatedTime() | clean_class }}">
+      <div class="paid-twostep__wrapper">
+        <h2 class="paid-twostep__header">{{ (paragraph.field_navy_red_heading is empty) ? 'Request More Information' : content.field_navy_red_heading }}<!--a href="#"  aria-expanded="false" aria-controls="paid-twostep__form"></a--></h2>
+        <div class="paid-twostep__status">
+          <div class="paid-twostep__status-steps --old">
+            <span class="paid-twostep__status-label">Step 1 of 2</span>
+            <div class="paid-twostep__status-bar"></div>
+          </div>
+          <div class="paid-twostep__status-steps --new">
+            <div class="step step-1 active">
+              <span class="paid-twostep__status-label">1. Your Interest</span>
+              <div class="paid-twostep__status-bar"></div>
+            </div>
+            <div class="step step-2">
+              <span class="paid-twostep__status-label">2. About you</span>
+              <div class="paid-twostep__status-bar"></div>
+            </div>
+          </div>
+        </div>
+        <div id="paid-twostep__form" class="paid-twostep__form two-step-webform" data-containerid="{{ node.bundle ~ node.getCreatedTime() | clean_class}}">
+          {{ drupal_entity('webform', 'lead_flow_system', check_access=false) }}
+        </div>
+      </div>
+    </div>
+  </div>
+  {% endif %}
+  {% if content.field_footer_paragraphs['#items']|length %}
+  <div class="footer">
+    {% for i in content.field_footer_paragraphs['#items']|keys %}
+      {{ content.field_footer_paragraphs[i] }}
+    {% endfor %}
+  </div>
+  {% else %}
+  {# <div class="footer">
+    {%
+      set paragraph_classes = [
+        'form-one-step-module',
+        '--init-as-two-step',
+        '--init-as-two-step',
+        'new-form-design show-all-inputs',
+        'footer-form-step-module',
+      ]
+    %}
+    {% set paragraph_attributes = create_attribute() %}
+    <div {{ paragraph_attributes.addClass(paragraph_classes) }} >
+      <div class="paid-twostep js-paid-twostep --midpage-rfi" data-containerid="{{ node.bundle ~ node.getCreatedTime() | clean_class }}">
+        <div class="paid-twostep__wrapper">
+          <h2 class="paid-twostep__header">{{ (paragraph.field_navy_red_heading is empty) ? 'Questions? Request More Information' : content.field_navy_red_heading }}</h2>
+          <div class="paid-twostep__status">
+            <div class="paid-twostep__status-steps --old">
+              <span class="paid-twostep__status-label">Step 1 of 2</span>
+              <div class="paid-twostep__status-bar"></div>
+            </div>
+            <div class="paid-twostep__status-steps --new">
+              <div class="step step-1 active">
+                <span class="paid-twostep__status-label">1. Your Interest</span>
+                <div class="paid-twostep__status-bar"></div>
+              </div>
+              <div class="step step-2">
+                <span class="paid-twostep__status-label">2. About you</span>
+                <div class="paid-twostep__status-bar"></div>
+              </div>
+            </div>
+          </div>
+          <div class="paid-twostep__form two-step-webform" data-containerid="{{ node.bundle ~ node.getCreatedTime() | clean_class}}">
+            {{ drupal_entity('webform', 'lead_flow_system', check_access=false) }}
+          </div>
+        </div>
+      </div>
+    </div>
+    {% for i in content.field_footer_paragraphs['#items']|keys %}
+      {{ content.field_footer_paragraphs[i] }}
+    {% endfor %}
+  </div> #}
+  {% endif %}
+</article>

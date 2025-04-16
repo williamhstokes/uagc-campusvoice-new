@@ -1,0 +1,17 @@
+{{ attach_library('uagc/two-step-paid-rfi') }}
+{{ attach_library('uagc/sticky-header-rfi-forms') }}
+<div class="header-sticky-rfi-forms {{ header_sticky_rfi_form }}">
+  {# <div class="stickyrfi-desktop header-one-step-sticky-rfi-form">
+    <p class="stickyrfi-desktop__header">{{ 'Request Information About Our Degrees'|t }}</p>
+    <div class="stickyrfi-desktop__form">{{ drupal_entity('webform', 'lead_flow_cta', check_access=false) }}</div>
+  </div> #}
+
+  <div class="paid-rfi js-paid-rfi header-two-steps-sticky-rfi-form">
+    <div class="paid-rfi__wrapper">
+      <h2 class="paid-rfi__header">{{ node.field_form_header.value is not empty ? node.field_form_header.value : 'Request Information About Our Degrees'|t }}</h2>
+      <div class="paid-rfi__form two-step-webform two-step-sticky-rfi" data-containerid="{{ node.bundle ~ node.getCreatedTime() | clean_class}}">
+        {{ drupal_entity('webform', 'lead_flow_system', check_access=false) }}
+      </div>
+    </div>
+  </div>
+</div>

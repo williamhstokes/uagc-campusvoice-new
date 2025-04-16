@@ -1,0 +1,26 @@
+{%
+  set paragraph_classes = [
+    'site-layout__article-content-section',
+  ]
+%}
+
+<div {{ attributes.addClass(paragraph_classes) }}>
+    <div class="blog-listing__main-wrapper">
+        <div class="blog-listing__main-header">
+            <div class="blog-listing__red-bar"></div>
+            {% if paragraph.field_display_blog_category.0.value == 1 %}
+                <div class="blog-listing__main-header-text"></div>
+            {% else %}
+                <div class="blog-listing__main-header-text">Read More From Our Forward Thinking Blog</div>
+            {% endif  %}
+        </div>
+        <div class="blog-listing-wrapper blog-listing listing-view">
+          <div class="exposed-filters views-element-container">
+
+          </div>
+          <div class="view-block">
+              {{ drupal_view('blog_listing', 'block_1') }}
+          </div>
+        </div>
+    </div>
+</div>

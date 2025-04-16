@@ -1,0 +1,11 @@
+{%
+  set paragraph_classes = [
+    'section',
+    'section--feature-space',
+    content.field_feature_space_gradient.0['#markup'] == 'blue'  ? 'is-blue' : ''
+  ]
+%}
+
+<section {{ attributes.addClass(paragraph_classes) }}>
+  <h1 class="section__header">{{ content.field_short_title }}</h1>
+</section>

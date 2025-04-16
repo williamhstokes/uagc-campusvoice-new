@@ -1,0 +1,10 @@
+{% if content.field_parent_link %}
+  <ul class="parent-links">
+    <li>
+{{content.field_parent_link}}
+{% if content.field_nested_link %}
+          {{content.field_nested_link }}
+      {% endif %}
+ </li>
+  </ul>
+{% endif %}

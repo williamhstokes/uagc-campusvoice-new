@@ -1,0 +1,679 @@
+// @use "../base/colors" as *;
+
+@mixin --max-width {
+  max-width: 1440px;
+  margin: {
+    left: auto;
+    right: auto;
+  }
+}
+
+@mixin --remove-padding {
+  padding-left: 0 !important;
+  padding-right: 0 !important;
+  padding-top: 0 !important;
+  padding-bottom: 0 !important;
+}
+
+@mixin --remove-padding-left-right {
+  padding-left: 0 !important;
+  padding-right: 0 !important;
+}
+
+@mixin --remove-padding-left {
+  padding-left: 0 !important;
+}
+
+@mixin --remove-padding-right {
+  padding-right: 0 !important;
+}
+
+@mixin --remove-padding-top-bottom {
+  padding-top: 0 !important;
+  padding-bottom: 0 !important;
+}
+
+@mixin --remove-padding-top {
+  padding-top: 0 !important;
+}
+
+@mixin --remove-padding-bottom {
+  padding-bottom: 0 !important;
+}
+
+$padding_classes: (
+  '--remove-padding',
+  '--remove-padding-left-right',
+  '--remove-padding-left',
+  '--remove-padding-right',
+  '--remove-padding-top-bottom',
+  '--remove-padding-top',
+  '--remove-padding-bottom',
+);
+@mixin padding-fn($name) {
+  @if $name == '--remove-padding-left-right' {
+    @include --remove-padding-left-right();
+  }
+  @if $name == '--remove-padding-left' {
+    @include --remove-padding-left();
+  }
+  @if $name == '--remove-padding-right' {
+    @include --remove-padding-right();
+  }
+  @if $name == '--remove-padding-top-bottom' {
+    @include --remove-padding-top-bottom();
+  }
+  @if $name == '--remove-padding-top' {
+    @include --remove-padding-top();
+  }
+  @if $name == '--remove-padding-bottom' {
+    @include --remove-padding-bottom();
+  }
+  @if $name == '--remove-padding' {
+    @include --remove-padding();
+  }
+}
+
+@mixin --bg-gray {
+  background-color: $lighterGray;
+}
+@mixin --bg-white {
+  background-color: $white;
+}
+
+.paragraph {
+  &--accordion_faq {
+    &.--bg-gray, &.--bg-white {
+      .accordion-faq {
+        background-color: unset !important;
+      }
+    }
+    &.--bg-gray {
+      @include --bg-gray();
+    }
+    &.--bg-white {
+      @include --bg-white();
+    }
+    @each $padding_class in $padding_classes {
+      &.#{$padding_class} {
+        .accordion-faq {
+          @include padding-fn($padding_class);
+        }
+      }
+    }
+
+
+  }
+  &--blog_listing {
+    &.--bg-gray {
+      @include --bg-gray();
+      .grid-filter__dropdown-wrapper {
+        @include --bg-gray();
+      }
+    }
+    &.--bg-white {
+      @include --bg-white();
+      .grid-filter__dropdown-wrapper {
+        @include --bg-white();
+      }
+    }
+    @each $padding_class in $padding_classes {
+      &.#{$padding_class} {
+        .blog-listing__main-wrapper {
+          @include padding-fn($padding_class);
+        }
+      }
+    }
+
+  }
+  &--ccpa_webform,
+  &--commencement_2_column_content,
+  &--commencement_hero,
+  &--two_column_image_cta,
+  &--commencement_large_content,
+  &--commencement_learn_more,
+  &--commencement_live_feed,
+  &--commencement_tile_grid,
+  &--commencement_video,
+  &--completion_journey_,
+  &--cta_with_side_content,
+  &--zes_partner_divider,
+  &--degree_comparison,
+  &--degree_finder,
+  &--icon_text_block,
+  &--degree_list_sidebar,
+  &--events_two_column_cards,
+  &--faculty_biography,
+  &--faculty_grid,
+  &--faculty_members_layout,
+  &--featured_posts,
+  &--find_your_path,
+  &--blog_tools,
+  &--accreditation_logos,
+  &--advisor_form_cta_two_step,
+  &--benefits_grid,
+  &--degrees_by_interest,
+  &--three_column_text_block,
+  &--signature_tool,
+  &--stats_banner,
+  &--success_stories_grid,
+  &--success_stories_video_section,
+  &--text_and_rfi_hero,
+  &--tuition_and_fees,
+  &--zes_two_column_tabs,
+  &--video,
+  &--wysiwyg_paragraph,
+  &--wysiwyg_zes,
+  &--zes_basic_content,
+  &--zes_funnel_squares,
+  &--zes_medium_form_header,
+  &--skinny_links,
+  &--sticky_form_header,
+  &--testimonial_columns,
+  &--disclaimer_footnotes,
+  &--paid_cards,
+  &--hero_no_image,
+  &--image_card_layout,
+  &--paid_three_degree_cards,
+  &--paid_accreditation,
+  &--paid_center_text_block_with_logo,
+  &--paid_headline_text,
+  &--paid_hero_space,
+  &--paid_reasons_to_choose_uagc,
+  &--paid_two_column_plain,
+  &--press_releases,
+  &--reasons_to_choose_uagc,
+  &--related_articles,
+  &--partner_display,
+  &--paid_text_banner,
+  &--icon_grid,
+  &--image_link_blocks,
+  &--offset_header_content_block,
+  &--testimonial_with_picture,
+  &--commencement_live_feed,
+  &--quote_with_image
+  {
+    &.--bg-gray {
+      @include --bg-gray();
+    }
+    &.--bg-white {
+      @include --bg-white();
+    }
+    @each $padding_class in $padding_classes {
+      &.#{$padding_class} {
+        @include padding-fn($padding_class);
+      }
+    }
+  }
+  &--wysiwyg_zes {
+    @each $padding_class in $padding_classes {
+      &.#{$padding_class} {
+        .section--wysiwyg__wrapper {
+          @include padding-fn($padding_class);
+        }
+      }
+    }
+  }
+  &--zes_two_column_tabs {
+    @each $padding_class in $padding_classes {
+      &.#{$padding_class} {
+        .zes-two-column-tabs {
+          @include padding-fn($padding_class);
+        }
+      }
+    }
+  }
+  &--press_releases {
+    @each $padding_class in $padding_classes {
+      &.#{$padding_class} {
+        .press-release {
+          @include padding-fn($padding_class);
+        }
+      }
+    }
+  }
+  &--partner_display {
+    @each $padding_class in $padding_classes {
+      &.#{$padding_class} {
+        .partner-display {
+          @include padding-fn($padding_class);
+        }
+      }
+    }
+  }
+  &--paid_accreditation {
+    @each $padding_class in $padding_classes {
+      &.#{$padding_class} {
+        .site-footer__top {
+          @include padding-fn($padding_class);
+        }
+      }
+    }
+  }
+  &--find_your_path {
+    @each $padding_class in $padding_classes {
+      &.#{$padding_class} {
+        .vertical-path {
+          @include padding-fn($padding_class);
+        }
+      }
+    }
+  }
+  &--commencement_large_content {
+    @each $padding_class in $padding_classes {
+      &.#{$padding_class} {
+        .largecontent {
+          @include padding-fn($padding_class);
+        }
+      }
+    }
+  }
+  &--commencement_2_column_content {
+    @each $padding_class in $padding_classes {
+      &.#{$padding_class} {
+        .section--type-commencement-2-column-content {
+          @include padding-fn($padding_class);
+        }
+      }
+    }
+  }
+  &--commencement_video {
+    @each $padding_class in $padding_classes {
+      &.#{$padding_class} {
+        .commencement-video__wrapper {
+          @include padding-fn($padding_class);
+        }
+      }
+    }
+  }
+  &--completion_journey_ {
+    @each $padding_class in $padding_classes {
+      &.#{$padding_class} {
+        .completion-journey {
+          @include padding-fn($padding_class);
+        }
+      }
+    }
+  }
+  &--cta_with_side_content {
+    @each $padding_class in $padding_classes {
+      &.#{$padding_class} {
+        .cta-side-content__container {
+          @include padding-fn($padding_class);
+        }
+      }
+    }
+  }
+  &--degrees_by_interest {
+    @each $padding_class in $padding_classes {
+      &.#{$padding_class} {
+        .degree-by-interest {
+          @include padding-fn($padding_class);
+        }
+      }
+    }
+  }
+  &--degree_finder {
+    @each $padding_class in $padding_classes {
+      &.#{$padding_class} {
+        #degree-finder > div {
+          @include padding-fn($padding_class);
+        }
+      }
+    }
+  }
+  &--events_two_column_cards {
+    @each $padding_class in $padding_classes {
+      &.#{$padding_class} {
+        .events-two-column__wrapper {
+          @include padding-fn($padding_class);
+        }
+      }
+    }
+  }
+  &--blog_tools {
+    width: 100%;
+
+    @each $padding_class in $padding_classes {
+      &.#{$padding_class} {
+        .blog-tools {
+          @include padding-fn($padding_class);
+        }
+      }
+    }
+  }
+  &--success_stories_grid {
+    @each $padding_class in $padding_classes {
+      &.#{$padding_class} {
+        .success-stories-grid {
+          @include padding-fn($padding_class);
+        }
+      }
+    }
+    &.--bg-gray {
+      .grid-filter__dropdown-wrapper.--js-desktop-open {
+        background-color: $lighterGray;
+      }
+    }
+  }
+  &--tuition_and_fees {
+    &.--bg-gray {
+      .tuitionandfees__table {
+        background: $white
+      }
+    }
+  }
+  &--floating_image_text {
+    &.--bg-gray {
+      .floating-image-text__text-container {
+        @include --bg-gray();
+      }
+    }
+    &.--bg-white {
+      .floating-image-text__text-container {
+        @include --bg-white();
+      }
+    }
+    @each $padding_class in $padding_classes {
+      &.#{$padding_class} {
+        @include padding-fn($padding_class);
+      }
+    }
+    @each $padding_class in $padding_classes {
+      &.#{$padding_class} {
+        .floating-image-text__text-container {
+          @include padding-fn($padding_class);
+        }
+      }
+    }
+  }
+  &--paid_floating_image_text {
+    &.--bg-gray {
+      .paid-floating-image-text__text-container {
+        &:not(.--hide-image .paid-floating-image-text__text-container:not(.columns__left .paid-floating-image-text__text-container))::before {
+          background-color: $lighterGray !important;
+        }
+        @include --bg-gray();
+      }
+    }
+    &.--bg-white {
+      .paid-floating-image-text__text-container {
+        &:not(.--hide-image .paid-floating-image-text__text-container:not(.columns__left .paid-floating-image-text__text-container))::before {
+          background-color: $white !important;
+        }
+        @include --bg-white();
+      }
+    }
+    @each $padding_class in $padding_classes {
+      &.#{$padding_class} {
+        @include padding-fn($padding_class);
+      }
+    }
+    @each $padding_class in $padding_classes {
+      &.#{$padding_class} {
+        .paid-floating-image-text__text-container {
+          @include padding-fn($padding_class);
+        }
+      }
+    }
+
+  }
+  &--featured_posts {
+    @each $padding_class in $padding_classes {
+      &.#{$padding_class} {
+        .featured-articles {
+          @include padding-fn($padding_class);
+        }
+      }
+    }
+  }
+  &--featured_posts,
+  &--signature_tool {
+    width: 100%;
+    margin: {
+      left: auto;
+      right: auto;
+    }
+  }
+  &--signature_tool {
+    @each $padding_class in $padding_classes {
+      &.#{$padding_class} {
+        .signature-tool {
+          @include padding-fn($padding_class);
+        }
+      }
+    }
+  }
+  &--three_column_text_block {
+    width: 100%;
+    margin: {
+      left: auto;
+      right: auto;
+    }
+    @each $padding_class in $padding_classes {
+      &.#{$padding_class} {
+        .column-text-block {
+          @include padding-fn($padding_class);
+        }
+      }
+    }
+  }
+  &--faculty_grid {
+    @each $padding_class in $padding_classes {
+      &.#{$padding_class} {
+        .faculty-grid__main-wrapper {
+          @include padding-fn($padding_class);
+        }
+      }
+    }
+  }
+  &--stats_banner {
+    @each $padding_class in $padding_classes {
+      &.#{$padding_class} {
+        .stats_banner {
+          @include padding-fn($padding_class);
+        }
+      }
+    }
+  }
+  &--degree_list_sidebar {
+    width: 100%;
+    &.--bg-gray {
+      .grid-filter__dropdown-wrapper.--js-desktop-open {
+        background-color: $lighterGray;
+      }
+    }
+    @each $padding_class in $padding_classes {
+      &.#{$padding_class} {
+        .degree-list-sidebar__main-wrapper {
+          @include padding-fn($padding_class);
+        }
+      }
+    }
+  }
+  &--icon_text_block {
+    @each $padding_class in $padding_classes {
+      &.#{$padding_class} {
+        .icon-text-block__inner-wrapper {
+          @include padding-fn($padding_class);
+        }
+      }
+    }
+  }
+  &--zes_partner_divider {
+    @each $padding_class in $padding_classes {
+      &.#{$padding_class} {
+        .partner-divider__wrapper {
+          @include padding-fn($padding_class);
+        }
+      }
+    }
+  }
+  &--commencement_video {
+    overflow: hidden;
+  }
+  &--commencement_learn_more {
+    &.--bg-white,
+    &.--bg-gray {
+      .commencement-learn-more__content-heading,
+      .commencement-learn-more__content-text {
+        color: $azBlue;
+      }
+    }
+
+  }
+  &--text_and_rfi_hero,
+  &--countdown_banner {
+    &.--bg-gray {
+      @media (min-width: 900px) {
+        background: linear-gradient(to right, $lighterGray 50%, $azBlue 50%);
+      }
+    }
+  }
+  &--countdown_banner {
+    @each $padding_class in $padding_classes {
+      &.#{$padding_class} {
+        @include padding-fn($padding_class);
+      }
+    }
+  }
+
+  &--rfi_two_step_for_edu_pages {
+    &.--bg-gray {
+      @include --bg-gray();
+
+    }
+    &.--bg-white {
+      @include --bg-white();
+    }
+    &.--remove-padding {
+      .form-twostep__wrapper {
+        max-width: none;
+      }
+    }
+    @each $padding_class in $padding_classes {
+      &.#{$padding_class} {
+        .form-twostep__wrapper {
+          max-width: none;
+          @include padding-fn($padding_class);
+        }
+      }
+    }
+  }
+  &--rfi_one_step_for_edu_pages {
+    &.--bg-gray {
+      .paid-twostep {
+        @include --bg-gray();
+      }
+    }
+    &.--bg-white {
+      .paid-twostep {
+        @include --bg-white();
+      }
+    }
+    @each $padding_class in $padding_classes {
+      &.#{$padding_class} {
+        .paid-twostep {
+          max-width: none;
+          @include padding-fn($padding_class);
+        }
+      }
+    }
+  }
+
+  &--rfi_one_step_for_edu_pages,
+  &--paid_2_step {
+    &.--bg-gray {
+      @include --bg-gray();
+    }
+    &.--bg-white {
+      @include --bg-white();
+    }
+    &.--remove-padding {
+      .paid-twostep__wrapper {
+        max-width: none;
+      }
+    }
+    @each $padding_class in $padding_classes {
+      &.#{$padding_class} {
+        .paid-twostep__wrapper {
+          max-width: none;
+          @include padding-fn($padding_class);
+        }
+      }
+    }
+  }
+  &--paid_center_text_block_with_logo {
+    @each $padding_class in $padding_classes {
+      &.#{$padding_class} {
+        .center-text-block__wrapper {
+          @include padding-fn($padding_class);
+        }
+      }
+    }
+  }
+  &--paid_hero_space {
+
+    @media (min-width: 1280px) {
+      &.--bg-gray {
+        &::after {
+          @include --bg-gray();
+        }
+      }
+      &.--bg-white {
+        &::after {
+          @include --bg-white();
+        }
+      }
+
+    }
+  }
+  &--quote_slider {
+    &.--bg-gray {
+      .quote-slider {
+        @include --bg-gray();
+      }
+    }
+    &.--bg-white {
+      .quote-slider {
+        @include --bg-white();
+      }
+    }
+    @each $padding_class in $padding_classes {
+      &.#{$padding_class} {
+        @include padding-fn($padding_class);
+      }
+    }
+    @each $padding_class in $padding_classes {
+      &.#{$padding_class} {
+        .quote-slider {
+          @include padding-fn($padding_class);
+        }
+      }
+    }
+  }
+  &--paid_testimonials {
+    &.--bg-gray {
+      .quote-slider {
+        @include --bg-gray();
+      }
+    }
+    &.--bg-white {
+      .quote-slider {
+        @include --bg-white();
+      }
+    }
+    @each $padding_class in $padding_classes {
+      &.#{$padding_class} {
+        .quote-slider {
+          @include padding-fn($padding_class);
+        }
+        .quote-slider__container {
+          @include padding-fn($padding_class);
+        }
+      }
+    }
+
+  }
+
+}

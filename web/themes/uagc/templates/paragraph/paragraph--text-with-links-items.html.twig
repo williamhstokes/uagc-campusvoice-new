@@ -1,0 +1,66 @@
+<div class="paragraph--paid_two_column_plain paid-two-column-plain">
+  {% set entity = paragraph %}
+  <h2 class="paid-two-column-plain__heading">
+    {% for fn_prgf in entity.field_navy_red_heading %}
+      {% set fn_prgf_entity = fn_prgf.entity %}
+      <span class="{{ fn_prgf_entity.bundle() == 'red_heading' ? '--red-heading' : '--navy-heading' }}">{{fn_prgf_entity.field_heading.value}}</span>
+    {% endfor %}
+  </h2>
+  <div class="paid-two-column-plain__wysiwyg wizzywig">
+    {{  entity.field_body_content.value | check_markup( entity.field_body_content.format) }}
+  </div>
+  {% if entity.field_link_items | length %}
+  {% if entity.field_links_style.value == 'primary' %}
+  <div class="column-text-block__wrapper buttons-wrapper">
+  {% endif %}
+  {% if entity.field_links_style.value == 'secondary' %}
+  <div class="column-text-block__wrapper buttons-wrapper">
+  {% endif %}
+  {% if entity.field_links_style.value == 'image-with-links' %}
+  <div class="icon-text-block__icon-block-grid icons-wrapper">
+  {% endif %}
+  {% if entity.field_links_style.value == 'image-with-description' %}
+  <div class="icon-text-block__icon-block-grid icons-wrapper">
+  {% endif %}
+
+    {% for fl_prgf in entity.field_link_items %}
+
+      {% set fl_entity = fl_prgf.entity %}
+      {% if entity.field_links_style.value == 'primary' %}
+        <div class="column-text-block__container --columns-4">
+          <div class="column-text-block__cta-container">
+            <a class="column-text-block__cta button--blue module-btns" {% if fl_entity.field_open_in_new_tab.value %}target="_blank"{% endif %} href="{{ fl_entity.field_link.uri == "internal:#" ? '#' : fl_entity.field_link.0.url }}">
+              <span class="link-title">{{ fl_entity.field_title.value }}</span>
+            </a>
+          </div>
+        </div>
+      {% endif %}
+      {% if entity.field_links_style.value == 'secondary' %}
+        <div class="column-text-block__container --columns-4">
+          <div class="column-text-block__cta-container">
+            <a class="column-text-block__cta button module-btns" {% if fl_entity.field_open_in_new_tab.value %}target="_blank"{% endif %} href="{{ fl_entity.field_link.uri == "internal:#" ? '#' : fl_entity.field_link.0.url }}">
+              <span class="link-title">{{ fl_entity.field_title.value }}</span>
+            </a>
+          </div>
+        </div>
+      {% endif %}
+      {% if entity.field_links_style.value == 'image-with-links' %}
+        <a class="icon-text-block__icon-block" aria-label="{{ fl_entity.field_title.value }}" {% if fl_entity.field_open_in_new_tab.value %}target="_blank"{% endif %} href="{{ fl_entity.field_link.uri == "internal:#" ? '#' : fl_entity.field_link.0.url }}">
+          <div class="icon-text-block__icon">
+            {% if fl_entity.field_svg.entity.field_media_file_1.entity.uri.0.value %}<span class="link-svg"><img class="" src="{{file_url(fl_entity.field_svg.entity.field_media_file_1.entity.uri.0.value)}}" alt="" width="auto" height="56"/></span>{% endif %}
+          </div>
+          <div class="icon-text-block__icon-text" ><span class="link-title">{{ fl_entity.field_title.value }}</span></div>
+        </a>
+      {% endif %}
+      {% if entity.field_links_style.value == 'image-with-description' %}
+        <div class="icon-text-block__icon-block">
+          <div class="icon-text-block__icon">
+            {% if fl_entity.field_svg.entity.field_media_file_1.entity.uri.0.value %}<span class="link-svg"><img class="" src="{{file_url(fl_entity.field_svg.entity.field_media_file_1.entity.uri.0.value)}}" alt="" width="auto" height="56"/></span>{% endif %}
+          </div>
+          <div class="icon-text-block__icon-text" ><span class="link-title">{{ fl_entity.field_title.value }}</span></div>
+        </div>
+      {% endif %}
+    {% endfor %}
+  </div>
+  {% endif %}
+</div>

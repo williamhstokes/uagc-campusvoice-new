@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <!-- Keep the viewport meta tag for proper responsiveness on mobile -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Processing Your Request | UAGC</title>
+    <style>
+        :root {
+            --primary: #0c234b;
+            --secondary: #ef9600;
+            --accent: #ef9600;
+            --text: #f8f9fa;
+            --error: #ab0520;
+        }
+
+        body {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            margin: 0;
+            background: linear-gradient(135deg, var(--primary), #1e3a8a);
+            font-family: 'Fira Sans', sans-serif;
+            color: var(--text);
+            padding: 1rem;
+        }
+
+        .processing-container {
+            width: 100%;
+            max-width: 600px;
+            padding: 2rem;
+            background: rgba(255, 255, 255, 0.04);
+            border-radius: 16px;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            box-shadow: 0 4px 24px rgba(0, 0, 0, 0.1);
+        }
+
+        @supports (backdrop-filter: blur(12px)) {
+            .processing-container {
+                backdrop-filter: blur(12px);
+                background: rgba(255, 255, 255, 0.08);
+            }
+        }
+
+        .logo img {
+            width: min(100%, 240px);
+            margin: 0 auto 2rem;
+            display: block;
+            animation: logoBounce 2s infinite;
+        }
+
+        @keyframes logoBounce {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-8px); }
+        }
+
+        .progress-bar {
+            height: 10px;
+            background: rgba(255, 255, 255, 0.1);
+            border-radius: 3px;
+            margin: 2rem 0;
+            overflow: hidden;
+        }
+
+        .progress-fill {
+            width: 0%;
+            height: 100%;
+            background: linear-gradient(90deg, var(--secondary), var(--accent));
+            transition: width 0.4s ease;
+            position: relative;
+            will-change: width;
+        }
+
+        .progress-fill::after {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: -100%;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(90deg,
+                transparent,
+                rgba(255, 255, 255, 0.2),
+                transparent);
+            animation: progressShine 2s infinite;
+        }
+
+        @keyframes progressShine {
+            100% { left: 100%; }
+        }
+
+        .progress-meta {
+            display: flex;
+            justify-content: space-between;
+            margin: 1rem 0;
+            font-size: 0.9rem;
+            color: rgba(255, 255, 255, 0.8);
+        }
+
+        .step-container {
+            background: rgba(255, 255, 255, 0.05);
+            border-radius: 12px;
+            padding: 1.5rem;
+            margin-top: 2rem;
+            min-height: 120px;
+            position: relative;
+        }
+
+        .processing-step {
+            display: flex;
+            align-items: center;
+            gap: 1.5rem;
+            padding: 1rem;
+            opacity: 0;
+            position: absolute;
+            width: calc(100% - 3rem);
+            transition: opacity 0.5s ease;
+            will-change: transform, opacity;
+        }
+
+        .processing-step.active {
+            opacity: 1;
+            position: relative;
+        }
+
+        .step-icon {
+            width: 40px;
+            height: 40px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            position: relative;
+            flex-shrink: 0;
+        }
+
+        .loading-circle {
+            width: 24px;
+            height: 24px;
+            border: 3px solid rgba(255, 255, 255, 0.2);
+            border-top-color: var(--accent);
+            border-radius: 50%;
+            animation: spin 1s linear infinite;
+        }
+
+        .checkmark {
+            display: none;
+            width: 24px;
+            height: 24px;
+        }
+
+        .completed .loading-circle {
+            display: none;
+        }
+
+        .completed .checkmark {
+            display: block;
+            animation: checkPop 0.4s ease;
+        }
+
+        .step-content {
+            flex-grow: 1;
+        }
+
+        .step-content h2 {
+            margin: 0 0 0.25rem 0;
+            font-size: 1.7rem;
+        }
+
+        .step-content p {
+            margin: 0;
+            font-size: 1.1rem;
+            color: #ef9600;
+        }
+
+        /* Error State */
+        .error-state {
+            display: none;
+            background: rgba(244, 67, 54, 0.1);
+            border: 1px solid var(--error);
+            padding: 1rem;
+            border-radius: 8px;
+            margin-top: 1.5rem;
+            animation: slideIn 0.4s ease-out;
+            text-align: center;
+        }
+
+        .error-icon {
+            font-size: 2rem;
+            margin-bottom: 1rem;
+        }
+
+        #retry-btn {
+            background: var(--accent);
+            border: none;
+            padding: 0.5rem 1.5rem;
+            border-radius: 4px;
+            cursor: pointer;
+            margin-top: 1rem;
+            color: var(--primary);
+            font-weight: 600;
+        }
+
+        @keyframes spin {
+            to { transform: rotate(360deg); }
+        }
+
+        @keyframes checkPop {
+            0% { transform: scale(0); }
+            90% { transform: scale(1.1); }
+            100% { transform: scale(1); }
+        }
+
+        @keyframes slideIn {
+            from { transform: translateY(20px); opacity: 0; }
+            to { transform: translateY(0); opacity: 1; }
+        }
+
+        /* 
+           -- Responsive Adjustments for Smaller Screens --
+           Only changing font sizes & container widths in media queries.
+        */
+        @media (max-width: 768px) {
+            .processing-container {
+                max-width: 90%;
+            }
+            .progress-meta {
+                font-size: 0.85rem;
+            }
+            /* Slightly reduce step-content headlines at tablet size */
+            .step-content h2 {
+                font-size: 1.6rem;
+            }
+            .step-content p {
+                font-size: 1.05rem;
+            }
+        }
+
+        @media (max-width: 600px) {
+            /* More reduction for narrower devices */
+            .step-content h2 {
+                font-size: 1.5rem;
+            }
+            .step-content p {
+                font-size: 1rem;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .processing-container {
+                padding: 1rem;
+            }
+            .step-icon {
+                width: 32px;
+                height: 32px;
+            }
+            /* Even smaller headings on very small screens */
+            .step-content h2 {
+                font-size: 1.1rem;
+            }
+            .step-content p {
+                font-size: 0.7rem;
+            }
+            .progress-meta {
+                flex-direction: column;
+                gap: 0.5rem;
+                text-align: center;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="processing-container">
+        <div class="logo">
+            <img src="https://www.uagc.edu/sites/default/files/UAGC_Main_Horizontal_RGB_Reversed.png" 
+                 alt="UAGC Logo"
+                 aria-hidden="true">
+        </div>
+
+        <div class="progress-bar" 
+             role="progressbar" 
+             aria-valuenow="0" 
+             aria-valuemin="0" 
+             aria-valuemax="100">
+            <div class="progress-fill" id="progress-fill"></div>
+        </div>
+
+        <div class="progress-meta">
+            <span class="percentage" id="percentage">0%</span>
+            <span class="time-remaining" id="time-remaining">Estimated time: 15s</span>
+        </div>
+
+        <div class="step-container">
+            <div class="processing-step active" 
+                 role="status" 
+                 aria-live="polite"
+                 data-step="1">
+                <div class="step-icon">
+                    <div class="loading-circle"></div>
+                    <svg class="checkmark" viewBox="0 0 24 24" fill="var(--accent)">
+                        <path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/>
+                    </svg>
+                </div>
+                <div class="step-content">
+                    <h2>Request Received</h2>
+                    <p>Verifying submission details</p>
+                </div>
+            </div>
+
+            <div class="processing-step" 
+                 role="status" 
+                 aria-live="polite"
+                 data-step="2">
+                <div class="step-icon">
+                    <div class="loading-circle"></div>
+                    <svg class="checkmark" viewBox="0 0 24 24" fill="var(--accent)">
+                        <path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/>
+                    </svg>
+                </div>
+                <div class="step-content">
+                    <h2>Processing Data</h2>
+                    <p>Analyzing your information</p>
+                </div>
+            </div>
+
+            <div class="processing-step" 
+                 role="status" 
+                 aria-live="polite"
+                 data-step="3">
+                <div class="step-icon">
+                    <div class="loading-circle"></div>
+                    <svg class="checkmark" viewBox="0 0 24 24" fill="var(--accent)">
+                        <path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/>
+                    </svg>
+                </div>
+                <div class="step-content">
+                    <h2>Finalizing</h2>
+                    <p>Finalizing your request...</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="error-state" id="error-state">
+            <div class="error-icon">⚠️</div>
+            <p>Oops! Something went wrong.</p>
+            <button id="retry-btn">Try Again</button>
+        </div>
+    </div>
+
+    <script>
+        
+    </script>
+</body>
+</html>

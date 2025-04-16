@@ -1,0 +1,110 @@
+
+{%
+  set paragraph_classes = [
+    'center-text-block',
+    paragraph.field_display_grey_background.value == 1 ? '--grey-background' : '',
+    paragraph.field_dark_blue_background.value == 1 ? '--dark-blue-background' : '',
+    paragraph.field_full_form_rfi.value == 1 ? '--full-form-rfi' : '',
+  ]
+%}
+
+<div {{ attributes.addClass(paragraph_classes) }} data-containerid="{{ node.bundle ~ node.getCreatedTime() | clean_class}}">
+    <div class="request-information-inline center-text-block__wrapper">
+      {% if paragraph.field_logo_upload is not empty %}
+          <div class="center-text-block__logo-container">
+              {{ content.field_logo_upload }}
+          </div>
+      {% endif %}
+      <div class="request-information-full-wrapper">
+        <div>
+          {{drupal_entity('webform', 'lead_flow_system', check_access=false)}}
+          <div class="rfi-form-wrapper">
+            {% if content.field_navy_red_heading['#items'].value %}
+            <h2 class="center-text-block__heading">{{ content.field_navy_red_heading }}</h2>
+            {% endif %}
+            <div class="center-text-block__red-line"></div>
+            <div class="information-wrapper">
+              <div class="section-label">Where are you located?</div>
+              <div class="state-wrapper"></div>
+              <div class="section-label">Are you looking for a specific degree?</div>
+              <div class="two-col">
+                <div class="college-wrapper"></div>
+                <div class="degree-wrapper"></div>
+              </div>
+              <div class="help-text">Don’t worry if you’re not sure. Just select “Undecided” and we’ll figure it out later.</div>
+              <div class="registerednurse-wrapper"></div>
+            </div>
+            <div class="contact-wrapper">
+              <div class="section-label">Your contact info</div>
+              <div class="section-p">So one of our enrollment advisors can get in touch and answer all your questions.</div>
+              <div class="two-col">
+                <div class="first-name-wrapper"></div>
+                <div class="last-name-wrapper"></div>
+                <div class="email-wrapper"></div>
+                <div class="phone-wrapper"></div>
+              </div>
+            </div>
+            <div class="action-wrapper"></div>
+            <div class="disclaimer-wrapper">
+              <div class="form-disclaimer">
+                <p>By submitting this form, I consent to receive calls, texts, and emails from UAGC using the contact information provided, including mobile numbers, which may be sent with prerecorded or automated technology. Message and data rates may apply. Consent is not a condition of purchase and I may opt-out at any time. Degree programs may not be available in all U.S. states or foreign countries.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      {% if content.field_content['#items'].value %}
+            <div class="center-text-block__content {{ paragraph.field_reduce_font_size.value == 1 ? '--reduce-font' : '' }}">
+                {{ content.field_content.0 }}
+            </div>
+        {% endif %}
+
+        {% if content.field_cta['#items'].value or content.field_cta_link['#items'].value %}
+            <div class="center-text-block__cta-container">
+                {% if content.field_cta_link['#items'].value %}
+                    {% if content.field_cta['#items'].value %}
+                        <span class="center-text-block__cta-divider"></span>
+                    {% endif %}
+                    <a href="{{paragraph.field_cta_link.0.url}}" class="center-text-block__secondary-cta button--blue">{{paragraph.field_cta_link.0.title}}</a>
+                {% endif %}
+            </div>
+        {% endif %}
+    </div>
+    <div class="original-block__wrapper center-text-block__wrapper">
+        <div class="center-text-block__red-line"></div>
+
+        {% if paragraph.field_logo_upload is not empty %}
+            <div class="center-text-block__logo-container">
+                {{ content.field_logo_upload }}
+            </div>
+        {% endif %}
+        {% if content.field_navy_red_heading['#items'].value %}
+            <h2 class="center-text-block__heading">{{ content.field_navy_red_heading }}</h2>
+        {% endif %}
+
+        {% if content.field_content['#items'].value %}
+            <div class="center-text-block__content {{ paragraph.field_reduce_font_size.value == 1 ? '--reduce-font' : '' }}">
+                {{ content.field_content.0 }}
+            </div>
+        {% endif %}
+
+        {% if content.field_cta['#items'].value or content.field_cta_link['#items'].value %}
+            <div class="center-text-block__cta-container">
+                {% if content.field_cta['#items'].value %}
+                    {% if content.field_cta['#items'].uri == 'internal:#' %}
+                        <a href="#" data-is-modal="{{paragraph.field_rfi_in_modal.value}}" class="center-text-block__cta button--blue">{{paragraph.field_cta.0.title}}</a>
+                    {% else %}
+                        <a href="{{paragraph.field_cta.0.url}}" class="center-text-block__cta button--blue">{{paragraph.field_cta.0.title}}</a>
+                    {% endif %}
+                {% endif %}
+
+                {% if content.field_cta_link['#items'].value %}
+                    {% if content.field_cta['#items'].value %}
+                        <span class="center-text-block__cta-divider"></span>
+                    {% endif %}
+                    <a href="{{paragraph.field_cta_link.0.url}}" class="center-text-block__secondary-cta button--blue">{{paragraph.field_cta_link.0.title}}</a>
+                {% endif %}
+            </div>
+        {% endif %}
+    </div>
+</div>

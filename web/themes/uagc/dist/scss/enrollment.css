@@ -1,0 +1,3684 @@
+@charset "UTF-8";
+ul {
+  margin: 0;
+}
+
+/* cyrillic-ext */
+@font-face {
+  font-family: "UAGC-Montserrat";
+  font-style: italic;
+  font-weight: 100;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/montserrat/v15/JTUOjIg1_i6t8kCHKm459WxZqh7p29NNpQ.woff2) format("woff2");
+  unicode-range: U+0460-052F, U+1C80-1C88, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
+}
+/* cyrillic */
+@font-face {
+  font-family: "UAGC-Montserrat";
+  font-style: italic;
+  font-weight: 100;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/montserrat/v15/JTUOjIg1_i6t8kCHKm459WxZqh7g29NNpQ.woff2) format("woff2");
+  unicode-range: U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+/* vietnamese */
+@font-face {
+  font-family: "UAGC-Montserrat";
+  font-style: italic;
+  font-weight: 100;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/montserrat/v15/JTUOjIg1_i6t8kCHKm459WxZqh7r29NNpQ.woff2) format("woff2");
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+1EA0-1EF9, U+20AB;
+}
+/* latin-ext */
+@font-face {
+  font-family: "UAGC-Montserrat";
+  font-style: italic;
+  font-weight: 100;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/montserrat/v15/JTUOjIg1_i6t8kCHKm459WxZqh7q29NNpQ.woff2) format("woff2");
+  unicode-range: U+0100-024F, U+0259, U+1E00-1EFF, U+2020, U+20A0-20AB, U+20AD-20CF, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: "UAGC-Montserrat";
+  font-style: italic;
+  font-weight: 100;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/montserrat/v15/JTUOjIg1_i6t8kCHKm459WxZqh7k29M.woff2) format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+2074, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* cyrillic-ext */
+@font-face {
+  font-family: "UAGC-Montserrat";
+  font-style: italic;
+  font-weight: 200;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/montserrat/v15/JTUPjIg1_i6t8kCHKm459WxZBg_z8fZwnCo.woff2) format("woff2");
+  unicode-range: U+0460-052F, U+1C80-1C88, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
+}
+/* cyrillic */
+@font-face {
+  font-family: "UAGC-Montserrat";
+  font-style: italic;
+  font-weight: 200;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/montserrat/v15/JTUPjIg1_i6t8kCHKm459WxZBg_z-PZwnCo.woff2) format("woff2");
+  unicode-range: U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+/* vietnamese */
+@font-face {
+  font-family: "UAGC-Montserrat";
+  font-style: italic;
+  font-weight: 200;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/montserrat/v15/JTUPjIg1_i6t8kCHKm459WxZBg_z8_ZwnCo.woff2) format("woff2");
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+1EA0-1EF9, U+20AB;
+}
+/* latin-ext */
+@font-face {
+  font-family: "UAGC-Montserrat";
+  font-style: italic;
+  font-weight: 200;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/montserrat/v15/JTUPjIg1_i6t8kCHKm459WxZBg_z8vZwnCo.woff2) format("woff2");
+  unicode-range: U+0100-024F, U+0259, U+1E00-1EFF, U+2020, U+20A0-20AB, U+20AD-20CF, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: "UAGC-Montserrat";
+  font-style: italic;
+  font-weight: 200;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/montserrat/v15/JTUPjIg1_i6t8kCHKm459WxZBg_z_PZw.woff2) format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+2074, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* cyrillic-ext */
+@font-face {
+  font-family: "UAGC-Montserrat";
+  font-style: italic;
+  font-weight: 300;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/montserrat/v15/JTUPjIg1_i6t8kCHKm459WxZYgzz8fZwnCo.woff2) format("woff2");
+  unicode-range: U+0460-052F, U+1C80-1C88, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
+}
+/* cyrillic */
+@font-face {
+  font-family: "UAGC-Montserrat";
+  font-style: italic;
+  font-weight: 300;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/montserrat/v15/JTUPjIg1_i6t8kCHKm459WxZYgzz-PZwnCo.woff2) format("woff2");
+  unicode-range: U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+/* vietnamese */
+@font-face {
+  font-family: "UAGC-Montserrat";
+  font-style: italic;
+  font-weight: 300;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/montserrat/v15/JTUPjIg1_i6t8kCHKm459WxZYgzz8_ZwnCo.woff2) format("woff2");
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+1EA0-1EF9, U+20AB;
+}
+/* latin-ext */
+@font-face {
+  font-family: "UAGC-Montserrat";
+  font-style: italic;
+  font-weight: 300;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/montserrat/v15/JTUPjIg1_i6t8kCHKm459WxZYgzz8vZwnCo.woff2) format("woff2");
+  unicode-range: U+0100-024F, U+0259, U+1E00-1EFF, U+2020, U+20A0-20AB, U+20AD-20CF, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: "UAGC-Montserrat";
+  font-style: italic;
+  font-weight: 300;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/montserrat/v15/JTUPjIg1_i6t8kCHKm459WxZYgzz_PZw.woff2) format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+2074, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* cyrillic-ext */
+@font-face {
+  font-family: "UAGC-Montserrat";
+  font-style: italic;
+  font-weight: 400;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/montserrat/v15/JTUQjIg1_i6t8kCHKm459WxRxC7mw9c.woff2) format("woff2");
+  unicode-range: U+0460-052F, U+1C80-1C88, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
+}
+/* cyrillic */
+@font-face {
+  font-family: "UAGC-Montserrat";
+  font-style: italic;
+  font-weight: 400;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/montserrat/v15/JTUQjIg1_i6t8kCHKm459WxRzS7mw9c.woff2) format("woff2");
+  unicode-range: U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+/* vietnamese */
+@font-face {
+  font-family: "UAGC-Montserrat";
+  font-style: italic;
+  font-weight: 400;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/montserrat/v15/JTUQjIg1_i6t8kCHKm459WxRxi7mw9c.woff2) format("woff2");
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+1EA0-1EF9, U+20AB;
+}
+/* latin-ext */
+@font-face {
+  font-family: "UAGC-Montserrat";
+  font-style: italic;
+  font-weight: 400;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/montserrat/v15/JTUQjIg1_i6t8kCHKm459WxRxy7mw9c.woff2) format("woff2");
+  unicode-range: U+0100-024F, U+0259, U+1E00-1EFF, U+2020, U+20A0-20AB, U+20AD-20CF, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: "UAGC-Montserrat";
+  font-style: italic;
+  font-weight: 400;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/montserrat/v15/JTUQjIg1_i6t8kCHKm459WxRyS7m.woff2) format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+2074, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* cyrillic-ext */
+@font-face {
+  font-family: "UAGC-Montserrat";
+  font-style: italic;
+  font-weight: 500;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/montserrat/v15/JTUPjIg1_i6t8kCHKm459WxZOg3z8fZwnCo.woff2) format("woff2");
+  unicode-range: U+0460-052F, U+1C80-1C88, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
+}
+/* cyrillic */
+@font-face {
+  font-family: "UAGC-Montserrat";
+  font-style: italic;
+  font-weight: 500;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/montserrat/v15/JTUPjIg1_i6t8kCHKm459WxZOg3z-PZwnCo.woff2) format("woff2");
+  unicode-range: U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+/* vietnamese */
+@font-face {
+  font-family: "UAGC-Montserrat";
+  font-style: italic;
+  font-weight: 500;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/montserrat/v15/JTUPjIg1_i6t8kCHKm459WxZOg3z8_ZwnCo.woff2) format("woff2");
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+1EA0-1EF9, U+20AB;
+}
+/* latin-ext */
+@font-face {
+  font-family: "UAGC-Montserrat";
+  font-style: italic;
+  font-weight: 500;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/montserrat/v15/JTUPjIg1_i6t8kCHKm459WxZOg3z8vZwnCo.woff2) format("woff2");
+  unicode-range: U+0100-024F, U+0259, U+1E00-1EFF, U+2020, U+20A0-20AB, U+20AD-20CF, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: "UAGC-Montserrat";
+  font-style: italic;
+  font-weight: 500;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/montserrat/v15/JTUPjIg1_i6t8kCHKm459WxZOg3z_PZw.woff2) format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+2074, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* cyrillic-ext */
+@font-face {
+  font-family: "UAGC-Montserrat";
+  font-style: italic;
+  font-weight: 600;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/montserrat/v15/JTUPjIg1_i6t8kCHKm459WxZFgrz8fZwnCo.woff2) format("woff2");
+  unicode-range: U+0460-052F, U+1C80-1C88, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
+}
+/* cyrillic */
+@font-face {
+  font-family: "UAGC-Montserrat";
+  font-style: italic;
+  font-weight: 600;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/montserrat/v15/JTUPjIg1_i6t8kCHKm459WxZFgrz-PZwnCo.woff2) format("woff2");
+  unicode-range: U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+/* vietnamese */
+@font-face {
+  font-family: "UAGC-Montserrat";
+  font-style: italic;
+  font-weight: 600;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/montserrat/v15/JTUPjIg1_i6t8kCHKm459WxZFgrz8_ZwnCo.woff2) format("woff2");
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+1EA0-1EF9, U+20AB;
+}
+/* latin-ext */
+@font-face {
+  font-family: "UAGC-Montserrat";
+  font-style: italic;
+  font-weight: 600;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/montserrat/v15/JTUPjIg1_i6t8kCHKm459WxZFgrz8vZwnCo.woff2) format("woff2");
+  unicode-range: U+0100-024F, U+0259, U+1E00-1EFF, U+2020, U+20A0-20AB, U+20AD-20CF, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: "UAGC-Montserrat";
+  font-style: italic;
+  font-weight: 600;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/montserrat/v15/JTUPjIg1_i6t8kCHKm459WxZFgrz_PZw.woff2) format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+2074, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* cyrillic-ext */
+@font-face {
+  font-family: "UAGC-Montserrat";
+  font-style: italic;
+  font-weight: 700;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/montserrat/v15/JTUPjIg1_i6t8kCHKm459WxZcgvz8fZwnCo.woff2) format("woff2");
+  unicode-range: U+0460-052F, U+1C80-1C88, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
+}
+/* cyrillic */
+@font-face {
+  font-family: "UAGC-Montserrat";
+  font-style: italic;
+  font-weight: 700;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/montserrat/v15/JTUPjIg1_i6t8kCHKm459WxZcgvz-PZwnCo.woff2) format("woff2");
+  unicode-range: U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+/* vietnamese */
+@font-face {
+  font-family: "UAGC-Montserrat";
+  font-style: italic;
+  font-weight: 700;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/montserrat/v15/JTUPjIg1_i6t8kCHKm459WxZcgvz8_ZwnCo.woff2) format("woff2");
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+1EA0-1EF9, U+20AB;
+}
+/* latin-ext */
+@font-face {
+  font-family: "UAGC-Montserrat";
+  font-style: italic;
+  font-weight: 700;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/montserrat/v15/JTUPjIg1_i6t8kCHKm459WxZcgvz8vZwnCo.woff2) format("woff2");
+  unicode-range: U+0100-024F, U+0259, U+1E00-1EFF, U+2020, U+20A0-20AB, U+20AD-20CF, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: "UAGC-Montserrat";
+  font-style: italic;
+  font-weight: 700;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/montserrat/v15/JTUPjIg1_i6t8kCHKm459WxZcgvz_PZw.woff2) format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+2074, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* cyrillic-ext */
+@font-face {
+  font-family: "UAGC-Montserrat";
+  font-style: italic;
+  font-weight: 800;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/montserrat/v15/JTUPjIg1_i6t8kCHKm459WxZbgjz8fZwnCo.woff2) format("woff2");
+  unicode-range: U+0460-052F, U+1C80-1C88, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
+}
+/* cyrillic */
+@font-face {
+  font-family: "UAGC-Montserrat";
+  font-style: italic;
+  font-weight: 800;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/montserrat/v15/JTUPjIg1_i6t8kCHKm459WxZbgjz-PZwnCo.woff2) format("woff2");
+  unicode-range: U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+/* vietnamese */
+@font-face {
+  font-family: "UAGC-Montserrat";
+  font-style: italic;
+  font-weight: 800;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/montserrat/v15/JTUPjIg1_i6t8kCHKm459WxZbgjz8_ZwnCo.woff2) format("woff2");
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+1EA0-1EF9, U+20AB;
+}
+/* latin-ext */
+@font-face {
+  font-family: "UAGC-Montserrat";
+  font-style: italic;
+  font-weight: 800;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/montserrat/v15/JTUPjIg1_i6t8kCHKm459WxZbgjz8vZwnCo.woff2) format("woff2");
+  unicode-range: U+0100-024F, U+0259, U+1E00-1EFF, U+2020, U+20A0-20AB, U+20AD-20CF, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: "UAGC-Montserrat";
+  font-style: italic;
+  font-weight: 800;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/montserrat/v15/JTUPjIg1_i6t8kCHKm459WxZbgjz_PZw.woff2) format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+2074, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* cyrillic-ext */
+@font-face {
+  font-family: "UAGC-Montserrat";
+  font-style: italic;
+  font-weight: 900;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/montserrat/v15/JTUPjIg1_i6t8kCHKm459WxZSgnz8fZwnCo.woff2) format("woff2");
+  unicode-range: U+0460-052F, U+1C80-1C88, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
+}
+/* cyrillic */
+@font-face {
+  font-family: "UAGC-Montserrat";
+  font-style: italic;
+  font-weight: 900;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/montserrat/v15/JTUPjIg1_i6t8kCHKm459WxZSgnz-PZwnCo.woff2) format("woff2");
+  unicode-range: U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+/* vietnamese */
+@font-face {
+  font-family: "UAGC-Montserrat";
+  font-style: italic;
+  font-weight: 900;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/montserrat/v15/JTUPjIg1_i6t8kCHKm459WxZSgnz8_ZwnCo.woff2) format("woff2");
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+1EA0-1EF9, U+20AB;
+}
+/* latin-ext */
+@font-face {
+  font-family: "UAGC-Montserrat";
+  font-style: italic;
+  font-weight: 900;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/montserrat/v15/JTUPjIg1_i6t8kCHKm459WxZSgnz8vZwnCo.woff2) format("woff2");
+  unicode-range: U+0100-024F, U+0259, U+1E00-1EFF, U+2020, U+20A0-20AB, U+20AD-20CF, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: "UAGC-Montserrat";
+  font-style: italic;
+  font-weight: 900;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/montserrat/v15/JTUPjIg1_i6t8kCHKm459WxZSgnz_PZw.woff2) format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+2074, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* cyrillic-ext */
+@font-face {
+  font-family: "UAGC-Montserrat";
+  font-style: normal;
+  font-weight: 100;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/montserrat/v15/JTUQjIg1_i6t8kCHKm45_QpRxC7mw9c.woff2) format("woff2");
+  unicode-range: U+0460-052F, U+1C80-1C88, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
+}
+/* cyrillic */
+@font-face {
+  font-family: "UAGC-Montserrat";
+  font-style: normal;
+  font-weight: 100;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/montserrat/v15/JTUQjIg1_i6t8kCHKm45_QpRzS7mw9c.woff2) format("woff2");
+  unicode-range: U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+/* vietnamese */
+@font-face {
+  font-family: "UAGC-Montserrat";
+  font-style: normal;
+  font-weight: 100;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/montserrat/v15/JTUQjIg1_i6t8kCHKm45_QpRxi7mw9c.woff2) format("woff2");
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+1EA0-1EF9, U+20AB;
+}
+/* latin-ext */
+@font-face {
+  font-family: "UAGC-Montserrat";
+  font-style: normal;
+  font-weight: 100;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/montserrat/v15/JTUQjIg1_i6t8kCHKm45_QpRxy7mw9c.woff2) format("woff2");
+  unicode-range: U+0100-024F, U+0259, U+1E00-1EFF, U+2020, U+20A0-20AB, U+20AD-20CF, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: "UAGC-Montserrat";
+  font-style: normal;
+  font-weight: 100;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/montserrat/v15/JTUQjIg1_i6t8kCHKm45_QpRyS7m.woff2) format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+2074, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* cyrillic-ext */
+@font-face {
+  font-family: "UAGC-Montserrat";
+  font-style: normal;
+  font-weight: 200;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/montserrat/v15/JTURjIg1_i6t8kCHKm45_aZA3gTD_u50.woff2) format("woff2");
+  unicode-range: U+0460-052F, U+1C80-1C88, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
+}
+/* cyrillic */
+@font-face {
+  font-family: "UAGC-Montserrat";
+  font-style: normal;
+  font-weight: 200;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/montserrat/v15/JTURjIg1_i6t8kCHKm45_aZA3g3D_u50.woff2) format("woff2");
+  unicode-range: U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+/* vietnamese */
+@font-face {
+  font-family: "UAGC-Montserrat";
+  font-style: normal;
+  font-weight: 200;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/montserrat/v15/JTURjIg1_i6t8kCHKm45_aZA3gbD_u50.woff2) format("woff2");
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+1EA0-1EF9, U+20AB;
+}
+/* latin-ext */
+@font-face {
+  font-family: "UAGC-Montserrat";
+  font-style: normal;
+  font-weight: 200;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/montserrat/v15/JTURjIg1_i6t8kCHKm45_aZA3gfD_u50.woff2) format("woff2");
+  unicode-range: U+0100-024F, U+0259, U+1E00-1EFF, U+2020, U+20A0-20AB, U+20AD-20CF, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: "UAGC-Montserrat";
+  font-style: normal;
+  font-weight: 200;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/montserrat/v15/JTURjIg1_i6t8kCHKm45_aZA3gnD_g.woff2) format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+2074, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* cyrillic-ext */
+@font-face {
+  font-family: "UAGC-Montserrat";
+  font-style: normal;
+  font-weight: 300;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/montserrat/v15/JTURjIg1_i6t8kCHKm45_cJD3gTD_u50.woff2) format("woff2");
+  unicode-range: U+0460-052F, U+1C80-1C88, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
+}
+/* cyrillic */
+@font-face {
+  font-family: "UAGC-Montserrat";
+  font-style: normal;
+  font-weight: 300;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/montserrat/v15/JTURjIg1_i6t8kCHKm45_cJD3g3D_u50.woff2) format("woff2");
+  unicode-range: U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+/* vietnamese */
+@font-face {
+  font-family: "UAGC-Montserrat";
+  font-style: normal;
+  font-weight: 300;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/montserrat/v15/JTURjIg1_i6t8kCHKm45_cJD3gbD_u50.woff2) format("woff2");
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+1EA0-1EF9, U+20AB;
+}
+/* latin-ext */
+@font-face {
+  font-family: "UAGC-Montserrat";
+  font-style: normal;
+  font-weight: 300;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/montserrat/v15/JTURjIg1_i6t8kCHKm45_cJD3gfD_u50.woff2) format("woff2");
+  unicode-range: U+0100-024F, U+0259, U+1E00-1EFF, U+2020, U+20A0-20AB, U+20AD-20CF, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: "UAGC-Montserrat";
+  font-style: normal;
+  font-weight: 300;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/montserrat/v15/JTURjIg1_i6t8kCHKm45_cJD3gnD_g.woff2) format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+2074, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* cyrillic-ext */
+@font-face {
+  font-family: "UAGC-Montserrat";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/montserrat/v15/JTUSjIg1_i6t8kCHKm459WRhyzbi.woff2) format("woff2");
+  unicode-range: U+0460-052F, U+1C80-1C88, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
+}
+/* cyrillic */
+@font-face {
+  font-family: "UAGC-Montserrat";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/montserrat/v15/JTUSjIg1_i6t8kCHKm459W1hyzbi.woff2) format("woff2");
+  unicode-range: U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+/* vietnamese */
+@font-face {
+  font-family: "UAGC-Montserrat";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/montserrat/v15/JTUSjIg1_i6t8kCHKm459WZhyzbi.woff2) format("woff2");
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+1EA0-1EF9, U+20AB;
+}
+/* latin-ext */
+@font-face {
+  font-family: "UAGC-Montserrat";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/montserrat/v15/JTUSjIg1_i6t8kCHKm459Wdhyzbi.woff2) format("woff2");
+  unicode-range: U+0100-024F, U+0259, U+1E00-1EFF, U+2020, U+20A0-20AB, U+20AD-20CF, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: "UAGC-Montserrat";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/montserrat/v15/JTUSjIg1_i6t8kCHKm459Wlhyw.woff2) format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+2074, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* cyrillic-ext */
+@font-face {
+  font-family: "UAGC-Montserrat";
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/montserrat/v15/JTURjIg1_i6t8kCHKm45_ZpC3gTD_u50.woff2) format("woff2");
+  unicode-range: U+0460-052F, U+1C80-1C88, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
+}
+/* cyrillic */
+@font-face {
+  font-family: "UAGC-Montserrat";
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/montserrat/v15/JTURjIg1_i6t8kCHKm45_ZpC3g3D_u50.woff2) format("woff2");
+  unicode-range: U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+/* vietnamese */
+@font-face {
+  font-family: "UAGC-Montserrat";
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/montserrat/v15/JTURjIg1_i6t8kCHKm45_ZpC3gbD_u50.woff2) format("woff2");
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+1EA0-1EF9, U+20AB;
+}
+/* latin-ext */
+@font-face {
+  font-family: "UAGC-Montserrat";
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/montserrat/v15/JTURjIg1_i6t8kCHKm45_ZpC3gfD_u50.woff2) format("woff2");
+  unicode-range: U+0100-024F, U+0259, U+1E00-1EFF, U+2020, U+20A0-20AB, U+20AD-20CF, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: "UAGC-Montserrat";
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/montserrat/v15/JTURjIg1_i6t8kCHKm45_ZpC3gnD_g.woff2) format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+2074, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* cyrillic-ext */
+@font-face {
+  font-family: "UAGC-Montserrat";
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/montserrat/v15/JTURjIg1_i6t8kCHKm45_bZF3gTD_u50.woff2) format("woff2");
+  unicode-range: U+0460-052F, U+1C80-1C88, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
+}
+/* cyrillic */
+@font-face {
+  font-family: "UAGC-Montserrat";
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/montserrat/v15/JTURjIg1_i6t8kCHKm45_bZF3g3D_u50.woff2) format("woff2");
+  unicode-range: U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+/* vietnamese */
+@font-face {
+  font-family: "UAGC-Montserrat";
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/montserrat/v15/JTURjIg1_i6t8kCHKm45_bZF3gbD_u50.woff2) format("woff2");
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+1EA0-1EF9, U+20AB;
+}
+/* latin-ext */
+@font-face {
+  font-family: "UAGC-Montserrat";
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/montserrat/v15/JTURjIg1_i6t8kCHKm45_bZF3gfD_u50.woff2) format("woff2");
+  unicode-range: U+0100-024F, U+0259, U+1E00-1EFF, U+2020, U+20A0-20AB, U+20AD-20CF, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: "UAGC-Montserrat";
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/montserrat/v15/JTURjIg1_i6t8kCHKm45_bZF3gnD_g.woff2) format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+2074, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* cyrillic-ext */
+@font-face {
+  font-family: "UAGC-Montserrat";
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/montserrat/v15/JTURjIg1_i6t8kCHKm45_dJE3gTD_u50.woff2) format("woff2");
+  unicode-range: U+0460-052F, U+1C80-1C88, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
+}
+/* cyrillic */
+@font-face {
+  font-family: "UAGC-Montserrat";
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/montserrat/v15/JTURjIg1_i6t8kCHKm45_dJE3g3D_u50.woff2) format("woff2");
+  unicode-range: U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+/* vietnamese */
+@font-face {
+  font-family: "UAGC-Montserrat";
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/montserrat/v15/JTURjIg1_i6t8kCHKm45_dJE3gbD_u50.woff2) format("woff2");
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+1EA0-1EF9, U+20AB;
+}
+/* latin-ext */
+@font-face {
+  font-family: "UAGC-Montserrat";
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/montserrat/v15/JTURjIg1_i6t8kCHKm45_dJE3gfD_u50.woff2) format("woff2");
+  unicode-range: U+0100-024F, U+0259, U+1E00-1EFF, U+2020, U+20A0-20AB, U+20AD-20CF, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: "UAGC-Montserrat";
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/montserrat/v15/JTURjIg1_i6t8kCHKm45_dJE3gnD_g.woff2) format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+2074, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* cyrillic-ext */
+@font-face {
+  font-family: "UAGC-Montserrat";
+  font-style: normal;
+  font-weight: 800;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/montserrat/v15/JTURjIg1_i6t8kCHKm45_c5H3gTD_u50.woff2) format("woff2");
+  unicode-range: U+0460-052F, U+1C80-1C88, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
+}
+/* cyrillic */
+@font-face {
+  font-family: "UAGC-Montserrat";
+  font-style: normal;
+  font-weight: 800;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/montserrat/v15/JTURjIg1_i6t8kCHKm45_c5H3g3D_u50.woff2) format("woff2");
+  unicode-range: U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+/* vietnamese */
+@font-face {
+  font-family: "UAGC-Montserrat";
+  font-style: normal;
+  font-weight: 800;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/montserrat/v15/JTURjIg1_i6t8kCHKm45_c5H3gbD_u50.woff2) format("woff2");
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+1EA0-1EF9, U+20AB;
+}
+/* latin-ext */
+@font-face {
+  font-family: "UAGC-Montserrat";
+  font-style: normal;
+  font-weight: 800;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/montserrat/v15/JTURjIg1_i6t8kCHKm45_c5H3gfD_u50.woff2) format("woff2");
+  unicode-range: U+0100-024F, U+0259, U+1E00-1EFF, U+2020, U+20A0-20AB, U+20AD-20CF, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: "UAGC-Montserrat";
+  font-style: normal;
+  font-weight: 800;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/montserrat/v15/JTURjIg1_i6t8kCHKm45_c5H3gnD_g.woff2) format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+2074, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* cyrillic-ext */
+@font-face {
+  font-family: "UAGC-Montserrat";
+  font-style: normal;
+  font-weight: 900;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/montserrat/v15/JTURjIg1_i6t8kCHKm45_epG3gTD_u50.woff2) format("woff2");
+  unicode-range: U+0460-052F, U+1C80-1C88, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
+}
+/* cyrillic */
+@font-face {
+  font-family: "UAGC-Montserrat";
+  font-style: normal;
+  font-weight: 900;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/montserrat/v15/JTURjIg1_i6t8kCHKm45_epG3g3D_u50.woff2) format("woff2");
+  unicode-range: U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+/* vietnamese */
+@font-face {
+  font-family: "UAGC-Montserrat";
+  font-style: normal;
+  font-weight: 900;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/montserrat/v15/JTURjIg1_i6t8kCHKm45_epG3gbD_u50.woff2) format("woff2");
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+1EA0-1EF9, U+20AB;
+}
+/* latin-ext */
+@font-face {
+  font-family: "UAGC-Montserrat";
+  font-style: normal;
+  font-weight: 900;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/montserrat/v15/JTURjIg1_i6t8kCHKm45_epG3gfD_u50.woff2) format("woff2");
+  unicode-range: U+0100-024F, U+0259, U+1E00-1EFF, U+2020, U+20A0-20AB, U+20AD-20CF, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: "UAGC-Montserrat";
+  font-style: normal;
+  font-weight: 900;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/montserrat/v15/JTURjIg1_i6t8kCHKm45_epG3gnD_g.woff2) format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+2074, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+html {
+  font-family: "UAGC-Montserrat", sans-serif;
+  font-size: 1.125rem;
+  line-height: 1.35;
+  letter-spacing: -0.1px;
+}
+
+.ui-widget,
+input,
+select,
+button {
+  font-family: "UAGC-Montserrat", sans-serif;
+  font-size: 1.125rem;
+  line-height: 1.35;
+  letter-spacing: -0.1px;
+}
+
+@font-face {
+  font-family: "chaticon";
+  src: url("/themes/uagc/dist/chat-icon.65306fdc.ttf");
+  font-weight: normal;
+  font-display: block;
+  font-style: normal;
+}
+.footer {
+  background-color: #D6D2C4;
+  padding-top: 0px;
+  padding-left: 15px;
+  padding-bottom: 0px;
+  padding-right: 15px;
+}
+@media (min-width: 320px) {
+  .footer {
+    padding-top: 0px;
+    padding-left: 32px;
+    padding-bottom: 85px;
+    padding-right: 32px;
+  }
+}
+@media (min-width: 1025px) {
+  .footer {
+    padding-bottom: 0px;
+  }
+}
+.footer__arizonalink {
+  text-align: center;
+  font-size: 0.875rem;
+  margin-bottom: 10px;
+}
+@media (min-width: 960px) {
+  .footer__arizonalink {
+    text-align: right;
+  }
+}
+.footer__arizonalink a {
+  text-decoration: underline;
+}
+.footer--paid {
+  padding: 20px 0 32px;
+  width: 100%;
+  font-size: 0.75rem;
+  color: #666;
+}
+.--old-paid-nav .footer--paid {
+  font-size: 0.8125rem;
+}
+@media (min-width: 1025px) {
+  .footer--paid {
+    padding: 10px 0;
+  }
+}
+.footer--paid-inner {
+  display: block;
+  margin: 0 auto;
+  max-width: 1050px;
+  text-align: left;
+  width: 100%;
+}
+.--old-paid-nav .footer--paid-inner {
+  line-height: 1.3;
+}
+.footer--paid-inner-link {
+  text-decoration: underline;
+}
+.footer--not-paid {
+  padding: 40px 0 20px 0;
+}
+@media (min-width: 700px) {
+  .footer--not-paid {
+    padding: 50px 0;
+  }
+}
+@media (min-width: 700px) {
+  .footer nav {
+    display: inline-block;
+  }
+}
+.footer.\--hidden {
+  display: none;
+}
+@media (min-width: 960px) {
+  .footer .footer-accreditation__content {
+    padding-left: 16px;
+  }
+}
+@media (min-width: 960px) {
+  .footer .footer-accreditation__logo {
+    float: left;
+  }
+}
+@media (min-width: 960px) {
+  .footer .footer-accreditation__title {
+    border-right: solid 1px #cccccc;
+  }
+}
+.footer .footer-accreditation p {
+  border-left: 0;
+}
+
+.footer__wrapper {
+  text-align: center;
+}
+@media (min-width: 960px) {
+  .footer__wrapper {
+    text-align: left;
+  }
+}
+.footer__wrapper .footer__cta-button {
+  padding-bottom: 16px;
+}
+@media (min-width: 700px) {
+  .footer__wrapper .footer__cta-button {
+    display: inline-block;
+    padding-right: 15px;
+    text-align: right;
+    width: 160px;
+  }
+}
+.footer__wrapper .footer__cta-button a {
+  color: white;
+}
+.footer__wrapper nav {
+  display: block;
+  margin-top: 0;
+  margin-left: 30px;
+  margin-bottom: 30px;
+  margin-right: 17px;
+}
+@media (min-width: 700px) {
+  .footer__wrapper nav {
+    display: inline-block;
+  }
+}
+.footer__wrapper .footer__social-links {
+  display: block;
+}
+@media (min-width: 960px) {
+  .footer__wrapper .footer__social-links {
+    float: right;
+  }
+}
+
+.nondiscrimination-policy {
+  border-bottom: 1px solid #98A4AE;
+  padding-bottom: 30px;
+  margin: 0 0 20px 0;
+}
+@media (min-width: 700px) {
+  .nondiscrimination-policy {
+    margin-top: 32px;
+    margin-left: 0px;
+    margin-bottom: 32px;
+    margin-right: 0;
+  }
+}
+.nondiscrimination-policy a {
+  text-decoration: underline;
+}
+.nondiscrimination-policy h4 {
+  border-top: 1px solid #ccc;
+  margin-top: 15px;
+  padding-top: 15px;
+  text-transform: none;
+  width: 100%;
+}
+@media (min-width: 700px) {
+  .nondiscrimination-policy h4 {
+    border-top: none;
+    display: table-cell;
+    margin-top: 0;
+    padding-left: 16px;
+    padding-top: 0;
+    text-align: right;
+    text-transform: uppercase;
+    vertical-align: top;
+    width: 200px;
+  }
+}
+.nondiscrimination-policy .footer__title {
+  color: #0c234B;
+  font-weight: bold;
+  width: 200px;
+  padding-left: 0px;
+  text-transform: uppercase;
+  font-size: 0.875rem;
+}
+.nondiscrimination-policy p {
+  font-size: 0.875rem;
+  font-weight: 400;
+  line-height: 1.71;
+  color: #3D494C;
+}
+@media (min-width: 1025px) {
+  .nondiscrimination-policy p {
+    display: table-cell;
+    font-size: 1rem;
+    padding-left: 16px;
+  }
+}
+
+@font-face {
+  font-family: "icomoon";
+  src: url("/themes/uagc/dist/icomoon.f4584dc3.eot?rlq131");
+  src: url("/themes/uagc/dist/icomoon.f4584dc3.eot?rlq131#iefix") format("embedded-opentype"), url("/themes/uagc/dist/icomoon.28d2e065.ttf?rlq131") format("truetype"), url("/themes/uagc/dist/icomoon.b87a53b4.woff?rlq131") format("woff"), url("/themes/uagc/dist/icomoon.def60902.svg?rlq131#icomoon") format("svg");
+  font-weight: normal;
+  font-style: normal;
+  font-display: block;
+}
+.icon-arrow:before, .icon-magnifyGlass:before, .icon-carrot:before {
+  /* use !important to prevent issues with browser extensions that change fonts */
+  font-family: "icomoon" !important;
+  speak: never;
+  font-style: normal;
+  font-weight: normal;
+  font-variant: normal;
+  text-transform: none;
+  line-height: 1;
+  position: absolute;
+  /* Better Font Rendering =========== */
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.icon-carrot:before {
+  content: "\e900";
+}
+
+.icon-magnifyGlass:before {
+  content: "\e901";
+}
+
+.icon-arrow:before {
+  content: "\e902";
+}
+
+.layout-constrain {
+  margin-left: auto;
+  margin-right: auto;
+  max-width: 1920px;
+  width: 100%;
+}
+
+.layout-constrain--narrow {
+  margin-left: auto;
+  margin-right: auto;
+  max-width: 1440px;
+  padding-left: 20px;
+  padding-right: 20px;
+  width: 100%;
+}
+.layout-constrain--narrow .layout-constrain--narrow {
+  padding-left: 0;
+  padding-right: 0;
+}
+
+ul {
+  margin: 0;
+}
+
+/* cyrillic-ext */
+@font-face {
+  font-family: "UAGC-Montserrat";
+  font-style: italic;
+  font-weight: 100;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/montserrat/v15/JTUOjIg1_i6t8kCHKm459WxZqh7p29NNpQ.woff2) format("woff2");
+  unicode-range: U+0460-052F, U+1C80-1C88, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
+}
+/* cyrillic */
+@font-face {
+  font-family: "UAGC-Montserrat";
+  font-style: italic;
+  font-weight: 100;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/montserrat/v15/JTUOjIg1_i6t8kCHKm459WxZqh7g29NNpQ.woff2) format("woff2");
+  unicode-range: U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+/* vietnamese */
+@font-face {
+  font-family: "UAGC-Montserrat";
+  font-style: italic;
+  font-weight: 100;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/montserrat/v15/JTUOjIg1_i6t8kCHKm459WxZqh7r29NNpQ.woff2) format("woff2");
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+1EA0-1EF9, U+20AB;
+}
+/* latin-ext */
+@font-face {
+  font-family: "UAGC-Montserrat";
+  font-style: italic;
+  font-weight: 100;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/montserrat/v15/JTUOjIg1_i6t8kCHKm459WxZqh7q29NNpQ.woff2) format("woff2");
+  unicode-range: U+0100-024F, U+0259, U+1E00-1EFF, U+2020, U+20A0-20AB, U+20AD-20CF, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: "UAGC-Montserrat";
+  font-style: italic;
+  font-weight: 100;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/montserrat/v15/JTUOjIg1_i6t8kCHKm459WxZqh7k29M.woff2) format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+2074, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* cyrillic-ext */
+@font-face {
+  font-family: "UAGC-Montserrat";
+  font-style: italic;
+  font-weight: 200;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/montserrat/v15/JTUPjIg1_i6t8kCHKm459WxZBg_z8fZwnCo.woff2) format("woff2");
+  unicode-range: U+0460-052F, U+1C80-1C88, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
+}
+/* cyrillic */
+@font-face {
+  font-family: "UAGC-Montserrat";
+  font-style: italic;
+  font-weight: 200;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/montserrat/v15/JTUPjIg1_i6t8kCHKm459WxZBg_z-PZwnCo.woff2) format("woff2");
+  unicode-range: U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+/* vietnamese */
+@font-face {
+  font-family: "UAGC-Montserrat";
+  font-style: italic;
+  font-weight: 200;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/montserrat/v15/JTUPjIg1_i6t8kCHKm459WxZBg_z8_ZwnCo.woff2) format("woff2");
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+1EA0-1EF9, U+20AB;
+}
+/* latin-ext */
+@font-face {
+  font-family: "UAGC-Montserrat";
+  font-style: italic;
+  font-weight: 200;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/montserrat/v15/JTUPjIg1_i6t8kCHKm459WxZBg_z8vZwnCo.woff2) format("woff2");
+  unicode-range: U+0100-024F, U+0259, U+1E00-1EFF, U+2020, U+20A0-20AB, U+20AD-20CF, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: "UAGC-Montserrat";
+  font-style: italic;
+  font-weight: 200;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/montserrat/v15/JTUPjIg1_i6t8kCHKm459WxZBg_z_PZw.woff2) format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+2074, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* cyrillic-ext */
+@font-face {
+  font-family: "UAGC-Montserrat";
+  font-style: italic;
+  font-weight: 300;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/montserrat/v15/JTUPjIg1_i6t8kCHKm459WxZYgzz8fZwnCo.woff2) format("woff2");
+  unicode-range: U+0460-052F, U+1C80-1C88, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
+}
+/* cyrillic */
+@font-face {
+  font-family: "UAGC-Montserrat";
+  font-style: italic;
+  font-weight: 300;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/montserrat/v15/JTUPjIg1_i6t8kCHKm459WxZYgzz-PZwnCo.woff2) format("woff2");
+  unicode-range: U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+/* vietnamese */
+@font-face {
+  font-family: "UAGC-Montserrat";
+  font-style: italic;
+  font-weight: 300;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/montserrat/v15/JTUPjIg1_i6t8kCHKm459WxZYgzz8_ZwnCo.woff2) format("woff2");
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+1EA0-1EF9, U+20AB;
+}
+/* latin-ext */
+@font-face {
+  font-family: "UAGC-Montserrat";
+  font-style: italic;
+  font-weight: 300;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/montserrat/v15/JTUPjIg1_i6t8kCHKm459WxZYgzz8vZwnCo.woff2) format("woff2");
+  unicode-range: U+0100-024F, U+0259, U+1E00-1EFF, U+2020, U+20A0-20AB, U+20AD-20CF, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: "UAGC-Montserrat";
+  font-style: italic;
+  font-weight: 300;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/montserrat/v15/JTUPjIg1_i6t8kCHKm459WxZYgzz_PZw.woff2) format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+2074, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* cyrillic-ext */
+@font-face {
+  font-family: "UAGC-Montserrat";
+  font-style: italic;
+  font-weight: 400;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/montserrat/v15/JTUQjIg1_i6t8kCHKm459WxRxC7mw9c.woff2) format("woff2");
+  unicode-range: U+0460-052F, U+1C80-1C88, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
+}
+/* cyrillic */
+@font-face {
+  font-family: "UAGC-Montserrat";
+  font-style: italic;
+  font-weight: 400;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/montserrat/v15/JTUQjIg1_i6t8kCHKm459WxRzS7mw9c.woff2) format("woff2");
+  unicode-range: U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+/* vietnamese */
+@font-face {
+  font-family: "UAGC-Montserrat";
+  font-style: italic;
+  font-weight: 400;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/montserrat/v15/JTUQjIg1_i6t8kCHKm459WxRxi7mw9c.woff2) format("woff2");
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+1EA0-1EF9, U+20AB;
+}
+/* latin-ext */
+@font-face {
+  font-family: "UAGC-Montserrat";
+  font-style: italic;
+  font-weight: 400;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/montserrat/v15/JTUQjIg1_i6t8kCHKm459WxRxy7mw9c.woff2) format("woff2");
+  unicode-range: U+0100-024F, U+0259, U+1E00-1EFF, U+2020, U+20A0-20AB, U+20AD-20CF, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: "UAGC-Montserrat";
+  font-style: italic;
+  font-weight: 400;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/montserrat/v15/JTUQjIg1_i6t8kCHKm459WxRyS7m.woff2) format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+2074, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* cyrillic-ext */
+@font-face {
+  font-family: "UAGC-Montserrat";
+  font-style: italic;
+  font-weight: 500;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/montserrat/v15/JTUPjIg1_i6t8kCHKm459WxZOg3z8fZwnCo.woff2) format("woff2");
+  unicode-range: U+0460-052F, U+1C80-1C88, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
+}
+/* cyrillic */
+@font-face {
+  font-family: "UAGC-Montserrat";
+  font-style: italic;
+  font-weight: 500;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/montserrat/v15/JTUPjIg1_i6t8kCHKm459WxZOg3z-PZwnCo.woff2) format("woff2");
+  unicode-range: U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+/* vietnamese */
+@font-face {
+  font-family: "UAGC-Montserrat";
+  font-style: italic;
+  font-weight: 500;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/montserrat/v15/JTUPjIg1_i6t8kCHKm459WxZOg3z8_ZwnCo.woff2) format("woff2");
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+1EA0-1EF9, U+20AB;
+}
+/* latin-ext */
+@font-face {
+  font-family: "UAGC-Montserrat";
+  font-style: italic;
+  font-weight: 500;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/montserrat/v15/JTUPjIg1_i6t8kCHKm459WxZOg3z8vZwnCo.woff2) format("woff2");
+  unicode-range: U+0100-024F, U+0259, U+1E00-1EFF, U+2020, U+20A0-20AB, U+20AD-20CF, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: "UAGC-Montserrat";
+  font-style: italic;
+  font-weight: 500;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/montserrat/v15/JTUPjIg1_i6t8kCHKm459WxZOg3z_PZw.woff2) format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+2074, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* cyrillic-ext */
+@font-face {
+  font-family: "UAGC-Montserrat";
+  font-style: italic;
+  font-weight: 600;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/montserrat/v15/JTUPjIg1_i6t8kCHKm459WxZFgrz8fZwnCo.woff2) format("woff2");
+  unicode-range: U+0460-052F, U+1C80-1C88, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
+}
+/* cyrillic */
+@font-face {
+  font-family: "UAGC-Montserrat";
+  font-style: italic;
+  font-weight: 600;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/montserrat/v15/JTUPjIg1_i6t8kCHKm459WxZFgrz-PZwnCo.woff2) format("woff2");
+  unicode-range: U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+/* vietnamese */
+@font-face {
+  font-family: "UAGC-Montserrat";
+  font-style: italic;
+  font-weight: 600;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/montserrat/v15/JTUPjIg1_i6t8kCHKm459WxZFgrz8_ZwnCo.woff2) format("woff2");
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+1EA0-1EF9, U+20AB;
+}
+/* latin-ext */
+@font-face {
+  font-family: "UAGC-Montserrat";
+  font-style: italic;
+  font-weight: 600;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/montserrat/v15/JTUPjIg1_i6t8kCHKm459WxZFgrz8vZwnCo.woff2) format("woff2");
+  unicode-range: U+0100-024F, U+0259, U+1E00-1EFF, U+2020, U+20A0-20AB, U+20AD-20CF, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: "UAGC-Montserrat";
+  font-style: italic;
+  font-weight: 600;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/montserrat/v15/JTUPjIg1_i6t8kCHKm459WxZFgrz_PZw.woff2) format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+2074, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* cyrillic-ext */
+@font-face {
+  font-family: "UAGC-Montserrat";
+  font-style: italic;
+  font-weight: 700;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/montserrat/v15/JTUPjIg1_i6t8kCHKm459WxZcgvz8fZwnCo.woff2) format("woff2");
+  unicode-range: U+0460-052F, U+1C80-1C88, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
+}
+/* cyrillic */
+@font-face {
+  font-family: "UAGC-Montserrat";
+  font-style: italic;
+  font-weight: 700;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/montserrat/v15/JTUPjIg1_i6t8kCHKm459WxZcgvz-PZwnCo.woff2) format("woff2");
+  unicode-range: U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+/* vietnamese */
+@font-face {
+  font-family: "UAGC-Montserrat";
+  font-style: italic;
+  font-weight: 700;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/montserrat/v15/JTUPjIg1_i6t8kCHKm459WxZcgvz8_ZwnCo.woff2) format("woff2");
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+1EA0-1EF9, U+20AB;
+}
+/* latin-ext */
+@font-face {
+  font-family: "UAGC-Montserrat";
+  font-style: italic;
+  font-weight: 700;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/montserrat/v15/JTUPjIg1_i6t8kCHKm459WxZcgvz8vZwnCo.woff2) format("woff2");
+  unicode-range: U+0100-024F, U+0259, U+1E00-1EFF, U+2020, U+20A0-20AB, U+20AD-20CF, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: "UAGC-Montserrat";
+  font-style: italic;
+  font-weight: 700;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/montserrat/v15/JTUPjIg1_i6t8kCHKm459WxZcgvz_PZw.woff2) format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+2074, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* cyrillic-ext */
+@font-face {
+  font-family: "UAGC-Montserrat";
+  font-style: italic;
+  font-weight: 800;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/montserrat/v15/JTUPjIg1_i6t8kCHKm459WxZbgjz8fZwnCo.woff2) format("woff2");
+  unicode-range: U+0460-052F, U+1C80-1C88, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
+}
+/* cyrillic */
+@font-face {
+  font-family: "UAGC-Montserrat";
+  font-style: italic;
+  font-weight: 800;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/montserrat/v15/JTUPjIg1_i6t8kCHKm459WxZbgjz-PZwnCo.woff2) format("woff2");
+  unicode-range: U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+/* vietnamese */
+@font-face {
+  font-family: "UAGC-Montserrat";
+  font-style: italic;
+  font-weight: 800;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/montserrat/v15/JTUPjIg1_i6t8kCHKm459WxZbgjz8_ZwnCo.woff2) format("woff2");
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+1EA0-1EF9, U+20AB;
+}
+/* latin-ext */
+@font-face {
+  font-family: "UAGC-Montserrat";
+  font-style: italic;
+  font-weight: 800;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/montserrat/v15/JTUPjIg1_i6t8kCHKm459WxZbgjz8vZwnCo.woff2) format("woff2");
+  unicode-range: U+0100-024F, U+0259, U+1E00-1EFF, U+2020, U+20A0-20AB, U+20AD-20CF, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: "UAGC-Montserrat";
+  font-style: italic;
+  font-weight: 800;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/montserrat/v15/JTUPjIg1_i6t8kCHKm459WxZbgjz_PZw.woff2) format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+2074, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* cyrillic-ext */
+@font-face {
+  font-family: "UAGC-Montserrat";
+  font-style: italic;
+  font-weight: 900;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/montserrat/v15/JTUPjIg1_i6t8kCHKm459WxZSgnz8fZwnCo.woff2) format("woff2");
+  unicode-range: U+0460-052F, U+1C80-1C88, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
+}
+/* cyrillic */
+@font-face {
+  font-family: "UAGC-Montserrat";
+  font-style: italic;
+  font-weight: 900;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/montserrat/v15/JTUPjIg1_i6t8kCHKm459WxZSgnz-PZwnCo.woff2) format("woff2");
+  unicode-range: U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+/* vietnamese */
+@font-face {
+  font-family: "UAGC-Montserrat";
+  font-style: italic;
+  font-weight: 900;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/montserrat/v15/JTUPjIg1_i6t8kCHKm459WxZSgnz8_ZwnCo.woff2) format("woff2");
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+1EA0-1EF9, U+20AB;
+}
+/* latin-ext */
+@font-face {
+  font-family: "UAGC-Montserrat";
+  font-style: italic;
+  font-weight: 900;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/montserrat/v15/JTUPjIg1_i6t8kCHKm459WxZSgnz8vZwnCo.woff2) format("woff2");
+  unicode-range: U+0100-024F, U+0259, U+1E00-1EFF, U+2020, U+20A0-20AB, U+20AD-20CF, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: "UAGC-Montserrat";
+  font-style: italic;
+  font-weight: 900;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/montserrat/v15/JTUPjIg1_i6t8kCHKm459WxZSgnz_PZw.woff2) format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+2074, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* cyrillic-ext */
+@font-face {
+  font-family: "UAGC-Montserrat";
+  font-style: normal;
+  font-weight: 100;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/montserrat/v15/JTUQjIg1_i6t8kCHKm45_QpRxC7mw9c.woff2) format("woff2");
+  unicode-range: U+0460-052F, U+1C80-1C88, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
+}
+/* cyrillic */
+@font-face {
+  font-family: "UAGC-Montserrat";
+  font-style: normal;
+  font-weight: 100;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/montserrat/v15/JTUQjIg1_i6t8kCHKm45_QpRzS7mw9c.woff2) format("woff2");
+  unicode-range: U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+/* vietnamese */
+@font-face {
+  font-family: "UAGC-Montserrat";
+  font-style: normal;
+  font-weight: 100;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/montserrat/v15/JTUQjIg1_i6t8kCHKm45_QpRxi7mw9c.woff2) format("woff2");
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+1EA0-1EF9, U+20AB;
+}
+/* latin-ext */
+@font-face {
+  font-family: "UAGC-Montserrat";
+  font-style: normal;
+  font-weight: 100;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/montserrat/v15/JTUQjIg1_i6t8kCHKm45_QpRxy7mw9c.woff2) format("woff2");
+  unicode-range: U+0100-024F, U+0259, U+1E00-1EFF, U+2020, U+20A0-20AB, U+20AD-20CF, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: "UAGC-Montserrat";
+  font-style: normal;
+  font-weight: 100;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/montserrat/v15/JTUQjIg1_i6t8kCHKm45_QpRyS7m.woff2) format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+2074, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* cyrillic-ext */
+@font-face {
+  font-family: "UAGC-Montserrat";
+  font-style: normal;
+  font-weight: 200;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/montserrat/v15/JTURjIg1_i6t8kCHKm45_aZA3gTD_u50.woff2) format("woff2");
+  unicode-range: U+0460-052F, U+1C80-1C88, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
+}
+/* cyrillic */
+@font-face {
+  font-family: "UAGC-Montserrat";
+  font-style: normal;
+  font-weight: 200;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/montserrat/v15/JTURjIg1_i6t8kCHKm45_aZA3g3D_u50.woff2) format("woff2");
+  unicode-range: U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+/* vietnamese */
+@font-face {
+  font-family: "UAGC-Montserrat";
+  font-style: normal;
+  font-weight: 200;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/montserrat/v15/JTURjIg1_i6t8kCHKm45_aZA3gbD_u50.woff2) format("woff2");
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+1EA0-1EF9, U+20AB;
+}
+/* latin-ext */
+@font-face {
+  font-family: "UAGC-Montserrat";
+  font-style: normal;
+  font-weight: 200;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/montserrat/v15/JTURjIg1_i6t8kCHKm45_aZA3gfD_u50.woff2) format("woff2");
+  unicode-range: U+0100-024F, U+0259, U+1E00-1EFF, U+2020, U+20A0-20AB, U+20AD-20CF, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: "UAGC-Montserrat";
+  font-style: normal;
+  font-weight: 200;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/montserrat/v15/JTURjIg1_i6t8kCHKm45_aZA3gnD_g.woff2) format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+2074, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* cyrillic-ext */
+@font-face {
+  font-family: "UAGC-Montserrat";
+  font-style: normal;
+  font-weight: 300;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/montserrat/v15/JTURjIg1_i6t8kCHKm45_cJD3gTD_u50.woff2) format("woff2");
+  unicode-range: U+0460-052F, U+1C80-1C88, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
+}
+/* cyrillic */
+@font-face {
+  font-family: "UAGC-Montserrat";
+  font-style: normal;
+  font-weight: 300;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/montserrat/v15/JTURjIg1_i6t8kCHKm45_cJD3g3D_u50.woff2) format("woff2");
+  unicode-range: U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+/* vietnamese */
+@font-face {
+  font-family: "UAGC-Montserrat";
+  font-style: normal;
+  font-weight: 300;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/montserrat/v15/JTURjIg1_i6t8kCHKm45_cJD3gbD_u50.woff2) format("woff2");
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+1EA0-1EF9, U+20AB;
+}
+/* latin-ext */
+@font-face {
+  font-family: "UAGC-Montserrat";
+  font-style: normal;
+  font-weight: 300;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/montserrat/v15/JTURjIg1_i6t8kCHKm45_cJD3gfD_u50.woff2) format("woff2");
+  unicode-range: U+0100-024F, U+0259, U+1E00-1EFF, U+2020, U+20A0-20AB, U+20AD-20CF, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: "UAGC-Montserrat";
+  font-style: normal;
+  font-weight: 300;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/montserrat/v15/JTURjIg1_i6t8kCHKm45_cJD3gnD_g.woff2) format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+2074, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* cyrillic-ext */
+@font-face {
+  font-family: "UAGC-Montserrat";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/montserrat/v15/JTUSjIg1_i6t8kCHKm459WRhyzbi.woff2) format("woff2");
+  unicode-range: U+0460-052F, U+1C80-1C88, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
+}
+/* cyrillic */
+@font-face {
+  font-family: "UAGC-Montserrat";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/montserrat/v15/JTUSjIg1_i6t8kCHKm459W1hyzbi.woff2) format("woff2");
+  unicode-range: U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+/* vietnamese */
+@font-face {
+  font-family: "UAGC-Montserrat";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/montserrat/v15/JTUSjIg1_i6t8kCHKm459WZhyzbi.woff2) format("woff2");
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+1EA0-1EF9, U+20AB;
+}
+/* latin-ext */
+@font-face {
+  font-family: "UAGC-Montserrat";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/montserrat/v15/JTUSjIg1_i6t8kCHKm459Wdhyzbi.woff2) format("woff2");
+  unicode-range: U+0100-024F, U+0259, U+1E00-1EFF, U+2020, U+20A0-20AB, U+20AD-20CF, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: "UAGC-Montserrat";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/montserrat/v15/JTUSjIg1_i6t8kCHKm459Wlhyw.woff2) format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+2074, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* cyrillic-ext */
+@font-face {
+  font-family: "UAGC-Montserrat";
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/montserrat/v15/JTURjIg1_i6t8kCHKm45_ZpC3gTD_u50.woff2) format("woff2");
+  unicode-range: U+0460-052F, U+1C80-1C88, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
+}
+/* cyrillic */
+@font-face {
+  font-family: "UAGC-Montserrat";
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/montserrat/v15/JTURjIg1_i6t8kCHKm45_ZpC3g3D_u50.woff2) format("woff2");
+  unicode-range: U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+/* vietnamese */
+@font-face {
+  font-family: "UAGC-Montserrat";
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/montserrat/v15/JTURjIg1_i6t8kCHKm45_ZpC3gbD_u50.woff2) format("woff2");
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+1EA0-1EF9, U+20AB;
+}
+/* latin-ext */
+@font-face {
+  font-family: "UAGC-Montserrat";
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/montserrat/v15/JTURjIg1_i6t8kCHKm45_ZpC3gfD_u50.woff2) format("woff2");
+  unicode-range: U+0100-024F, U+0259, U+1E00-1EFF, U+2020, U+20A0-20AB, U+20AD-20CF, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: "UAGC-Montserrat";
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/montserrat/v15/JTURjIg1_i6t8kCHKm45_ZpC3gnD_g.woff2) format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+2074, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* cyrillic-ext */
+@font-face {
+  font-family: "UAGC-Montserrat";
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/montserrat/v15/JTURjIg1_i6t8kCHKm45_bZF3gTD_u50.woff2) format("woff2");
+  unicode-range: U+0460-052F, U+1C80-1C88, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
+}
+/* cyrillic */
+@font-face {
+  font-family: "UAGC-Montserrat";
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/montserrat/v15/JTURjIg1_i6t8kCHKm45_bZF3g3D_u50.woff2) format("woff2");
+  unicode-range: U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+/* vietnamese */
+@font-face {
+  font-family: "UAGC-Montserrat";
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/montserrat/v15/JTURjIg1_i6t8kCHKm45_bZF3gbD_u50.woff2) format("woff2");
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+1EA0-1EF9, U+20AB;
+}
+/* latin-ext */
+@font-face {
+  font-family: "UAGC-Montserrat";
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/montserrat/v15/JTURjIg1_i6t8kCHKm45_bZF3gfD_u50.woff2) format("woff2");
+  unicode-range: U+0100-024F, U+0259, U+1E00-1EFF, U+2020, U+20A0-20AB, U+20AD-20CF, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: "UAGC-Montserrat";
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/montserrat/v15/JTURjIg1_i6t8kCHKm45_bZF3gnD_g.woff2) format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+2074, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* cyrillic-ext */
+@font-face {
+  font-family: "UAGC-Montserrat";
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/montserrat/v15/JTURjIg1_i6t8kCHKm45_dJE3gTD_u50.woff2) format("woff2");
+  unicode-range: U+0460-052F, U+1C80-1C88, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
+}
+/* cyrillic */
+@font-face {
+  font-family: "UAGC-Montserrat";
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/montserrat/v15/JTURjIg1_i6t8kCHKm45_dJE3g3D_u50.woff2) format("woff2");
+  unicode-range: U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+/* vietnamese */
+@font-face {
+  font-family: "UAGC-Montserrat";
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/montserrat/v15/JTURjIg1_i6t8kCHKm45_dJE3gbD_u50.woff2) format("woff2");
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+1EA0-1EF9, U+20AB;
+}
+/* latin-ext */
+@font-face {
+  font-family: "UAGC-Montserrat";
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/montserrat/v15/JTURjIg1_i6t8kCHKm45_dJE3gfD_u50.woff2) format("woff2");
+  unicode-range: U+0100-024F, U+0259, U+1E00-1EFF, U+2020, U+20A0-20AB, U+20AD-20CF, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: "UAGC-Montserrat";
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/montserrat/v15/JTURjIg1_i6t8kCHKm45_dJE3gnD_g.woff2) format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+2074, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* cyrillic-ext */
+@font-face {
+  font-family: "UAGC-Montserrat";
+  font-style: normal;
+  font-weight: 800;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/montserrat/v15/JTURjIg1_i6t8kCHKm45_c5H3gTD_u50.woff2) format("woff2");
+  unicode-range: U+0460-052F, U+1C80-1C88, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
+}
+/* cyrillic */
+@font-face {
+  font-family: "UAGC-Montserrat";
+  font-style: normal;
+  font-weight: 800;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/montserrat/v15/JTURjIg1_i6t8kCHKm45_c5H3g3D_u50.woff2) format("woff2");
+  unicode-range: U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+/* vietnamese */
+@font-face {
+  font-family: "UAGC-Montserrat";
+  font-style: normal;
+  font-weight: 800;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/montserrat/v15/JTURjIg1_i6t8kCHKm45_c5H3gbD_u50.woff2) format("woff2");
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+1EA0-1EF9, U+20AB;
+}
+/* latin-ext */
+@font-face {
+  font-family: "UAGC-Montserrat";
+  font-style: normal;
+  font-weight: 800;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/montserrat/v15/JTURjIg1_i6t8kCHKm45_c5H3gfD_u50.woff2) format("woff2");
+  unicode-range: U+0100-024F, U+0259, U+1E00-1EFF, U+2020, U+20A0-20AB, U+20AD-20CF, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: "UAGC-Montserrat";
+  font-style: normal;
+  font-weight: 800;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/montserrat/v15/JTURjIg1_i6t8kCHKm45_c5H3gnD_g.woff2) format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+2074, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* cyrillic-ext */
+@font-face {
+  font-family: "UAGC-Montserrat";
+  font-style: normal;
+  font-weight: 900;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/montserrat/v15/JTURjIg1_i6t8kCHKm45_epG3gTD_u50.woff2) format("woff2");
+  unicode-range: U+0460-052F, U+1C80-1C88, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
+}
+/* cyrillic */
+@font-face {
+  font-family: "UAGC-Montserrat";
+  font-style: normal;
+  font-weight: 900;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/montserrat/v15/JTURjIg1_i6t8kCHKm45_epG3g3D_u50.woff2) format("woff2");
+  unicode-range: U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+/* vietnamese */
+@font-face {
+  font-family: "UAGC-Montserrat";
+  font-style: normal;
+  font-weight: 900;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/montserrat/v15/JTURjIg1_i6t8kCHKm45_epG3gbD_u50.woff2) format("woff2");
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+1EA0-1EF9, U+20AB;
+}
+/* latin-ext */
+@font-face {
+  font-family: "UAGC-Montserrat";
+  font-style: normal;
+  font-weight: 900;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/montserrat/v15/JTURjIg1_i6t8kCHKm45_epG3gfD_u50.woff2) format("woff2");
+  unicode-range: U+0100-024F, U+0259, U+1E00-1EFF, U+2020, U+20A0-20AB, U+20AD-20CF, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: "UAGC-Montserrat";
+  font-style: normal;
+  font-weight: 900;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/montserrat/v15/JTURjIg1_i6t8kCHKm45_epG3gnD_g.woff2) format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+2074, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+html {
+  font-family: "UAGC-Montserrat", sans-serif;
+  font-size: 1.125rem;
+  line-height: 1.35;
+  letter-spacing: -0.1px;
+}
+
+.ui-widget,
+input,
+select,
+button {
+  font-family: "UAGC-Montserrat", sans-serif;
+  font-size: 1.125rem;
+  line-height: 1.35;
+  letter-spacing: -0.1px;
+}
+
+@font-face {
+  font-family: "chaticon";
+  src: url("/themes/uagc/dist/chat-icon.65306fdc.ttf");
+  font-weight: normal;
+  font-display: block;
+  font-style: normal;
+}
+@font-face {
+  font-family: "icomoon";
+  src: url("/themes/uagc/dist/icomoon.f4584dc3.eot?rlq131");
+  src: url("/themes/uagc/dist/icomoon.f4584dc3.eot?rlq131#iefix") format("embedded-opentype"), url("/themes/uagc/dist/icomoon.28d2e065.ttf?rlq131") format("truetype"), url("/themes/uagc/dist/icomoon.b87a53b4.woff?rlq131") format("woff"), url("/themes/uagc/dist/icomoon.def60902.svg?rlq131#icomoon") format("svg");
+  font-weight: normal;
+  font-style: normal;
+  font-display: block;
+}
+.icon-carrot:before, .icon-magnifyGlass:before, .icon-arrow:before {
+  /* use !important to prevent issues with browser extensions that change fonts */
+  font-family: "icomoon" !important;
+  speak: never;
+  font-style: normal;
+  font-weight: normal;
+  font-variant: normal;
+  text-transform: none;
+  line-height: 1;
+  position: absolute;
+  /* Better Font Rendering =========== */
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.icon-carrot:before {
+  content: "\e900";
+}
+
+.icon-magnifyGlass:before {
+  content: "\e901";
+}
+
+.icon-arrow:before {
+  content: "\e902";
+}
+
+html {
+  box-sizing: border-box;
+}
+
+*,
+*:before,
+*:after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+}
+
+p,
+.p {
+  font-size: 1rem;
+  line-height: 1.5;
+  margin-bottom: 8px;
+}
+
+@media (min-width: 1280px) {
+  p,
+  .p {
+    line-height: 1.2;
+  }
+}
+a {
+  text-decoration: none;
+  color: #AB0520;
+  transition: color 0.25s ease-in-out;
+}
+avisited {
+  color: #AB0520;
+}
+a:hover, a:focus, a:active {
+  color: #AB0520;
+}
+
+.h1 {
+  margin-top: 0;
+  color: #0c234B;
+  line-height: 1.2;
+  font-size: 1.9444444444rem;
+  font-weight: 700;
+  letter-spacing: normal;
+}
+@media (min-width: 1025px) {
+  .h1 {
+    line-height: 1.2;
+    font-size: 2.5rem;
+    font-weight: 700;
+  }
+}
+
+.h2 {
+  margin-top: 0;
+  color: #0c234B;
+  line-height: 1.3;
+  font-size: 1.6666666667rem;
+  font-weight: 500;
+  letter-spacing: normal;
+}
+@media (min-width: 1025px) {
+  .h2 {
+    line-height: 1.3;
+    font-size: 2.1111111111rem;
+    font-weight: 500;
+  }
+}
+
+.h3 {
+  margin-top: 0;
+  color: #0c234B;
+  line-height: 1.4;
+  font-size: 1.3333333333rem;
+  font-weight: 700;
+  letter-spacing: normal;
+}
+@media (min-width: 1025px) {
+  .h3 {
+    line-height: 1.1;
+    font-size: 1.9444444444rem;
+    font-weight: 700;
+  }
+}
+
+.h4 {
+  margin-top: 0;
+  color: #0c234B;
+  line-height: 1.25;
+  font-size: 1.7777777778rem;
+  font-weight: 400;
+  letter-spacing: normal;
+}
+@media (min-width: 1025px) {
+  .h4 {
+    line-height: 1.25;
+    font-size: 1.7777777778rem;
+    font-weight: 400;
+  }
+}
+
+.mobile-tour__text-container-header a, .mobile-tour__text-container-header, .mobile-tour__header-text, .h5 {
+  margin-top: 0;
+  color: #0c234B;
+  line-height: 1.2;
+  font-size: 1.3333333333rem;
+  font-weight: 700;
+  letter-spacing: normal;
+}
+@media (min-width: 1025px) {
+  .mobile-tour__text-container-header a, .mobile-tour__text-container-header, .mobile-tour__header-text, .h5 {
+    line-height: 1.2;
+    font-size: 1.3333333333rem;
+    font-weight: 700;
+  }
+}
+
+.h6 {
+  margin-top: 0;
+  color: #0c234B;
+  line-height: 1.2;
+  font-size: 1.1111111111rem;
+  font-weight: 700;
+  letter-spacing: normal;
+}
+@media (min-width: 1025px) {
+  .h6 {
+    line-height: 1.2;
+    font-size: 1.1111111111rem;
+    font-weight: 700;
+  }
+}
+
+.mobile-tour__get-started-button, .mobile-tour__next-button, .enrollment-tour .price-calculator__content .button, .enrollment-tour .enrollment-slider .slide-controls .slide-next, .footer__wrapper .footer__cta-button a, .enrollment-tour .slide-bottom-content .slide-controls .slide-apply, button {
+  -webkit-appearance: none;
+  display: flex;
+  justify-content: center;
+  align-content: center;
+  box-sizing: border-box;
+  background-color: #ffffff;
+  font-size: 0.7777777778rem;
+  font-weight: 700;
+  line-height: 1.4;
+  letter-spacing: 0.9333px;
+  padding-top: 12px;
+  padding-bottom: 12px;
+  padding-left: 20px;
+  padding-right: 20px;
+  border: 0;
+  margin: 0;
+}
+.mobile-tour__get-started-button:hover, .mobile-tour__next-button:hover, .enrollment-tour .price-calculator__content .button:hover, .enrollment-tour .enrollment-slider .slide-controls .slide-next:hover, .footer__wrapper .footer__cta-button a:hover, .enrollment-tour .slide-bottom-content .slide-controls .slide-apply:hover, button:hover, .mobile-tour__get-started-button:active, .mobile-tour__next-button:active, .enrollment-tour .price-calculator__content .button:active, .enrollment-tour .enrollment-slider .slide-controls .slide-next:active, .footer__wrapper .footer__cta-button a:active, .enrollment-tour .slide-bottom-content .slide-controls .slide-apply:active, button:active, .mobile-tour__get-started-button:focus, .mobile-tour__next-button:focus, .enrollment-tour .price-calculator__content .button:focus, .enrollment-tour .enrollment-slider .slide-controls .slide-next:focus, .footer__wrapper .footer__cta-button a:focus, .enrollment-tour .slide-bottom-content .slide-controls .slide-apply:focus, button:focus {
+  cursor: pointer;
+  transition: background-color 0.2s ease-in-out;
+  color: currentColor;
+}
+.enrollment-tour .slide-bottom-content .slide-controls .slide-apply {
+  background-color: #ef9600;
+  color: #0c234B;
+}
+.enrollment-tour .slide-bottom-content .slide-controls .slide-apply:hover, .enrollment-tour .slide-bottom-content .slide-controls .slide-apply:active, .enrollment-tour .slide-bottom-content .slide-controls .slide-apply:focus {
+  background-color: #ffad23;
+  color: #0c234B;
+}
+
+.mobile-tour__get-started-button, .mobile-tour__next-button, .enrollment-tour .price-calculator__content .button, .enrollment-tour .enrollment-slider .slide-controls .slide-next, .footer__wrapper .footer__cta-button a {
+  background-color: #0076AB;
+  color: #ffffff;
+}
+.mobile-tour__get-started-button:hover, .mobile-tour__next-button:hover, .enrollment-tour .price-calculator__content .button:hover, .enrollment-tour .enrollment-slider .slide-controls .slide-next:hover, .footer__wrapper .footer__cta-button a:hover, .mobile-tour__get-started-button:active, .mobile-tour__next-button:active, .enrollment-tour .price-calculator__content .button:active, .enrollment-tour .enrollment-slider .slide-controls .slide-next:active, .footer__wrapper .footer__cta-button a:active, .mobile-tour__get-started-button:focus, .mobile-tour__next-button:focus, .enrollment-tour .price-calculator__content .button:focus, .enrollment-tour .enrollment-slider .slide-controls .slide-next:focus, .footer__wrapper .footer__cta-button a:focus {
+  background-color: #005378;
+  color: #ffffff;
+}
+
+:target {
+  padding-top: 150px !important;
+  margin-top: -150px !important;
+  border-top: solid 1px transparent;
+}
+
+blockquote p {
+  display: block;
+  border-width: 2px 0;
+  border-style: solid;
+  border-color: #eee;
+  padding: 1.5em 0;
+  margin: 1.5em 0;
+  position: relative;
+}
+
+blockquote p:before {
+  content: "“";
+  position: absolute;
+  top: 0em;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background: #fff;
+  width: 3rem;
+  height: 2rem;
+  font: 6em/1.08em "PT Sans", sans-serif;
+  color: #666;
+  text-align: center;
+}
+
+.admin-edit-tabs {
+  list-style-type: none;
+  margin-top: 80px;
+}
+
+.section--offset-header-content-block .button {
+  margin-top: 16px;
+  margin-bottom: 16px;
+}
+
+section.section.section--offset-header-content-block > div > div > p {
+  margin-bottom: 24px;
+}
+
+section.section.section--offset-header-content-block ul {
+  margin: 16px 0;
+}
+
+.section--wysiwyg img {
+  width: initial;
+}
+
+.nondiscrimination-policy {
+  display: table;
+  width: 100%;
+}
+
+.benefits-icons {
+  padding-left: 4px;
+}
+.benefits-icons li {
+  display: block;
+  list-style: none;
+  min-height: 35px;
+  padding-bottom: 5px;
+}
+@media (max-width: 700px) {
+  .benefits-icons li {
+    min-height: 65px;
+  }
+}
+.benefits-icons li:before {
+  background-size: 30px;
+  background-repeat: no-repeat;
+  content: " ";
+  display: block;
+  float: left;
+  height: 38px;
+  padding-right: 56px;
+}
+@media (max-width: 700px) {
+  .benefits-icons li:before {
+    height: 65px;
+  }
+}
+.benefits-icons li:nth-child(1):before {
+  background-image: url("/themes/uagc/dist/zes-icons/affordable-icon.png");
+}
+.benefits-icons li:nth-child(2):before {
+  background-image: url("/themes/uagc/dist/zes-icons/convenient-icon.png");
+}
+.benefits-icons li:nth-child(3):before {
+  background-image: url("/themes/uagc/dist/zes-icons/5week-icon.png");
+}
+.benefits-icons li:nth-child(4):before {
+  background-image: url("/themes/uagc/dist/zes-icons/transfer-icon.png");
+}
+.benefits-icons li:nth-child(5):before {
+  background-image: url("/themes/uagc/dist/zes-icons/247-icon.png");
+}
+.benefits-icons li:nth-child(6):before {
+  background-image: url("/themes/uagc/dist/zes-icons/promise-icon.png");
+}
+.benefits-icons li:nth-child(7):before {
+  background-image: url("/themes/uagc/dist/zes-icons/tuition-icon.png");
+}
+
+/* SITE VARIABLES */
+/* ---------- UNIVERSAL STYLING ---------- */
+.enrollment-tour {
+  position: relative;
+  top: 50px;
+}
+@media (min-width: 768px) {
+  .enrollment-tour {
+    top: 0px;
+  }
+}
+
+.enrollment-tour .layout-constrain--narrow {
+  max-width: 1145px;
+}
+
+.enrollment-tour .slide-bottom-content {
+  position: relative;
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  margin: 2em auto;
+}
+.enrollment-tour .slide-bottom-content.\--split-controls {
+  justify-content: space-between;
+}
+
+.enrollment-tour .slide-bottom-content .slide-controls .slide-next,
+.enrollment-tour .slide-bottom-content .slide-controls .slide-prev,
+.enrollment-tour .slide-bottom-content .slide-controls .slide-apply {
+  z-index: 1;
+  cursor: pointer;
+  text-transform: uppercase;
+}
+
+.enrollment-tour .slide-bottom-content .slide-controls .slide-prev {
+  margin-right: 20px;
+  align-self: center;
+  font-size: 1rem;
+  color: #0076AB;
+  font-weight: 700;
+}
+
+.enrollment-tour .slide-bottom-content .slide-controls .slide-apply {
+  padding: 15px;
+  border: none;
+  cursor: pointer;
+}
+
+.enrollment-tour .next-btn {
+  padding: 16px 32px;
+  border: none;
+  text-transform: uppercase;
+  cursor: pointer;
+}
+
+@media screen and (min-width: 768px) {
+  .enrollment-tour .next-btn {
+    padding: 18px 63px;
+    display: inline-block;
+  }
+}
+.enrollment-tour .enrollment-nav {
+  margin-top: 30px;
+  margin-bottom: 30px;
+  padding: 0;
+}
+
+.enrollment-tour .enrollment-nav .slick-track .nav-item {
+  outline: none;
+  display: flex !important;
+  justify-content: space-around;
+  align-items: center;
+  margin: 0 5px;
+}
+
+.enrollment-tour .enrollment-nav .slick-track .nav-item h4 {
+  text-transform: uppercase;
+  text-align: center;
+  cursor: pointer;
+  margin-bottom: 0;
+}
+
+.enrollment-tour .enrollment-nav .slick-track .nav-item.slick-active.slick-current h4 {
+  text-decoration: underline;
+}
+
+@media screen and (min-width: 925px) {
+  .enrollment-tour .enrollment-nav .slick-track {
+    padding: 0 20px;
+  }
+  .enrollment-tour .enrollment-nav .slick-track .nav-item {
+    justify-content: center;
+  }
+  .enrollment-tour .enrollment-nav .slick-track .slick-slide .step,
+  .enrollment-tour .enrollment-nav .slick-track .slick-slide img {
+    display: none;
+  }
+}
+.enrollment-tour .enrollment-nav img {
+  display: inline-block;
+}
+
+.enrollment-tour .progress {
+  position: relative;
+  display: block;
+  width: 90%;
+  height: 10px;
+  border-radius: 10px;
+  overflow: hidden;
+  margin-bottom: 1em;
+  background-repeat: no-repeat;
+  background-size: 0 100%;
+  transition: background-size 0.3s ease-in-out;
+}
+
+.enrollment-tour .progress #progress-dot {
+  position: absolute;
+  top: 0px;
+  left: 0;
+  border-radius: 50%;
+  width: 10px;
+  height: 10px;
+  background-color: #0076AB;
+}
+
+@media screen and (min-width: 925px) {
+  .enrollment-tour .progress {
+    width: 63em;
+    max-width: 885px;
+    left: 10px;
+  }
+}
+.enrollment-tour .progress .sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  border: 0;
+}
+
+.enrollment-tour .slick-counter {
+  font-style: italic;
+  display: inline-block;
+  position: relative;
+  left: 2px;
+  margin: 0 5px 10px;
+  transition: all 0.5s ease-in-out;
+}
+
+@media screen and (min-width: 925px) {
+  .enrollment-tour .slick-counter {
+    display: none;
+  }
+}
+.enrollment-tour .enrollment-slider .slider-content:focus {
+  outline: none;
+}
+
+.enrollment-tour .enrollment-slider .slider-content.first-slide {
+  position: relative;
+  max-height: 550px;
+}
+
+.enrollment-tour .enrollment-slider .slider-content.first-slide img {
+  width: 100%;
+}
+
+.enrollment-tour .enrollment-slider .slider-content.first-slide .text-container {
+  padding: 25px;
+  text-align: center;
+}
+
+.enrollment-tour .enrollment-slider .slider-content.first-slide .text-container .intro {
+  margin-bottom: 0.5em;
+}
+
+.enrollment-tour .enrollment-slider .slider-content.first-slide .text-container .intro .larger-txt {
+  text-transform: uppercase;
+}
+
+.enrollment-tour .enrollment-slider .slider-content.first-slide #firstSlideNext {
+  position: relative;
+  left: 50%;
+  transform: translateX(-50%);
+  padding: 23px 68px;
+  margin-top: 10px;
+}
+
+@media screen and (min-width: 768px) {
+  .enrollment-tour .enrollment-slider .slider-content.first-slide .text-container {
+    position: absolute;
+    top: 50%;
+    left: 200px;
+    max-width: 400px;
+    transform: translateY(-50%);
+  }
+  .enrollment-tour .enrollment-slider .slider-content.first-slide #firstSlideNext {
+    position: absolute;
+    bottom: 32px;
+    right: 160px;
+    left: initial;
+    transform: none;
+  }
+}
+.enrollment-tour .enrollment-slider .slider-content.payment-tuition-fees-slide h4 {
+  text-transform: uppercase;
+}
+
+.enrollment-tour .enrollment-slider .slider-content .stripes {
+  padding: 0 0 15px 0;
+}
+
+.enrollment-tour .enrollment-slider .slider-content .stripes .slide-headline {
+  text-align: center;
+  width: 100%;
+  display: none;
+  text-transform: uppercase;
+  padding: 5px 0;
+  clip-path: polygon(2% 0%, 100% 0%, 98% 100%, 0% 100%);
+  margin-bottom: 15px;
+}
+@media (min-width: 768px) {
+  .enrollment-tour .enrollment-slider .slider-content .stripes .slide-headline {
+    display: block;
+  }
+}
+
+.enrollment-tour .enrollment-slider .slider-content .slide-headline {
+  text-align: center;
+  width: 100%;
+  display: none;
+  text-transform: uppercase;
+  padding: 5px 0;
+  clip-path: polygon(2% 0%, 100% 0%, 98% 100%, 0% 100%);
+  margin-bottom: 15px;
+}
+@media (min-width: 768px) {
+  .enrollment-tour .enrollment-slider .slider-content .slide-headline {
+    display: block;
+  }
+}
+
+.enrollment-tour .enrollment-slider .slider-content .slide-paragraph {
+  display: block;
+  text-align: left;
+  width: 100%;
+  padding: 0px;
+  margin: 0px;
+}
+@media (min-width: 1025px) {
+  .enrollment-tour .enrollment-slider .slider-content .slide-paragraph {
+    text-align: center;
+    width: 75%;
+    padding: 5px 0;
+    margin: 15px auto;
+  }
+}
+
+.enrollment-tour .enrollment-slider .slider-content .stripes .flexer-content {
+  display: flex;
+  justify-content: center;
+  align-items: stretch;
+  flex-wrap: wrap;
+  padding: 20px;
+}
+
+.enrollment-tour .enrollment-slider .slider-content .stripes .flexer-content.white {
+  background: #fff;
+}
+
+.enrollment-tour .enrollment-slider .slider-content .stripes .flexer-content .img-container {
+  width: 100%;
+}
+
+.enrollment-tour .enrollment-slider .slider-content .stripes .flexer-content .img-container img {
+  width: 100%;
+}
+
+.enrollment-tour .enrollment-slider .slider-content .stripes .flexer-content .slide-text {
+  width: 100%;
+  margin-top: 2em;
+}
+
+.enrollment-tour .enrollment-slider .slider-content .stripes .flexer-content .slide-text a {
+  text-decoration: underline;
+}
+
+.enrollment-tour .enrollment-slider .slider-content .stripes .flexer-content .slide-text ul {
+  list-style: none;
+}
+
+.enrollment-tour .enrollment-slider .slider-content .stripes .flexer-content .slide-text ul li::before {
+  content: "•";
+  display: inline-block;
+  width: 1em;
+  margin-left: -1em;
+}
+
+.enrollment-tour .enrollment-slider .slider-content .stripes .flexer-content .slide-text ul.lighter-list {
+  list-style: initial;
+}
+
+.enrollment-tour .enrollment-slider .slider-content .stripes .flexer-content .slide-text ul.lighter-list .split {
+  margin-bottom: 0;
+}
+
+.enrollment-tour .enrollment-slider .slider-content .stripes .flexer-content .slide-text ul.lighter-list li::before {
+  content: none;
+}
+
+.enrollment-tour .enrollment-slider .slider-content .stripes .flexer-content .hover-content-container {
+  width: 100%;
+  position: relative;
+  background-size: cover;
+  background-position: center;
+}
+.enrollment-tour .enrollment-slider .slider-content .stripes .flexer-content .hover-content-container .hover-content-container-image {
+  padding-top: 80%;
+}
+
+.enrollment-tour .enrollment-slider .slider-content .stripes .flexer-content .hover-content-container img {
+  width: 100%;
+}
+
+.enrollment-tour .enrollment-slider .slider-content .stripes .flexer-content .hover-content-container .info-slide {
+  position: absolute;
+  bottom: 0;
+  width: 100%;
+  height: 0;
+  padding: 0 3em;
+  overflow: hidden;
+  text-align: center;
+  transition: height 0.4s ease-in-out;
+}
+
+.enrollment-tour .enrollment-slider .slider-content .stripes .flexer-content .hover-content-container .info-slide .text-container {
+  position: relative;
+  top: 50%;
+  transform: translateY(-50%);
+}
+.enrollment-tour .enrollment-slider .slider-content .stripes .flexer-content .hover-content-container .info-slide .text-container p.italic {
+  margin-top: 0;
+}
+
+.enrollment-tour .enrollment-slider .slider-content .stripes .flexer-content .hover-content-container .info-slide p.italic {
+  font-style: italic;
+}
+
+.enrollment-tour .enrollment-slider .slider-content .stripes .flexer-content .hover-content-container:not(:last-child) {
+  margin-bottom: 20px;
+}
+
+.enrollment-tour .enrollment-slider .slider-content .stripes .flexer-content .hover-content-container:hover .info-slide,
+.enrollment-tour .enrollment-slider .slider-content .stripes .flexer-content .hover-content-container:active .info-slide {
+  height: 100%;
+}
+
+.enrollment-tour .enrollment-slider .slider-content .stripes .flexer-content .split {
+  width: 100%;
+}
+
+.enrollment-tour .enrollment-slider .slider-content .stripes .flexer-content .split:not(:last-child) {
+  margin-bottom: 25px;
+}
+
+.enrollment-tour .enrollment-slider .slider-content .stripes .flexer-content .split.expectations {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin: 1.5em 5px;
+  width: 100%;
+}
+
+.enrollment-tour .enrollment-slider .slider-content .stripes .flexer-content .split.expectations .img-container {
+  width: 10%;
+}
+
+.enrollment-tour .enrollment-slider .slider-content .stripes .flexer-content .split.expectations p {
+  width: calc(90% - 10px);
+  margin-bottom: 0;
+  font-size: 1rem;
+  color: #0c234B;
+  margin-top: 0;
+}
+
+.enrollment-tour .enrollment-slider .slider-content .stripes .flexer-content .start-steps {
+  margin: 0.5em 0;
+  margin-bottom: 30px;
+}
+
+.enrollment-tour .enrollment-slider .slider-content .stripes .flexer-content .start-steps img:first-child {
+  margin: 0 auto;
+  margin-bottom: 20px;
+  height: 55px;
+}
+
+.enrollment-tour .enrollment-slider .slider-content .stripes .flexer-content .start-steps .step-text {
+  display: flex;
+  justify-content: space-between;
+  align-items: stretch;
+}
+
+.enrollment-tour .enrollment-slider .slider-content .stripes .flexer-content .start-steps .step-text span {
+  border-radius: 50%;
+  width: 40px;
+  height: 40px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.enrollment-tour .enrollment-slider .slider-content .stripes .flexer-content .start-steps .step-text p {
+  width: calc(100% - 55px);
+  margin-bottom: 0;
+}
+
+.enrollment-tour .enrollment-slider .slider-content .stripes .flexer-content .start-steps .step-text p a {
+  text-decoration: underline;
+  margin-top: 10px;
+  display: block;
+}
+
+.enrollment-tour .enrollment-slider .slider-content .stripes .flexer-content .start-callout {
+  width: 100%;
+  background: #f4f4f4;
+  padding: 10px;
+}
+
+.enrollment-tour .enrollment-slider .slider-content .stripes .flexer-content .start-callout .flexer-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.enrollment-tour .enrollment-slider .slider-content .stripes .flexer-content .start-callout .flexer-container .img-container {
+  width: 60px;
+  margin-right: 15px;
+}
+
+.enrollment-tour .enrollment-slider .slider-content .stripes .flexer-content .start-callout .flexer-container p {
+  text-transform: uppercase;
+  margin-bottom: 10px;
+  text-align: center;
+}
+
+@media screen and (min-width: 768px) {
+  .enrollment-tour .enrollment-slider .slider-content .stripes .flexer-content {
+    justify-content: space-between;
+    align-items: stretch;
+  }
+  .enrollment-tour .enrollment-slider .slider-content .stripes .flexer-content.expect {
+    justify-content: space-around;
+    min-height: 320px;
+  }
+  .enrollment-tour .enrollment-slider .slider-content .stripes .flexer-content .img-container {
+    width: calc(50% - 15px);
+  }
+  .enrollment-tour .enrollment-slider .slider-content .stripes .flexer-content .slide-text {
+    width: calc(50% - 30px);
+  }
+  .enrollment-tour .enrollment-slider .slider-content .stripes .flexer-content .slide-text ul.lighter-list {
+    margin-left: 0;
+    display: flex;
+    justify-content: space-between;
+  }
+  .enrollment-tour .enrollment-slider .slider-content .stripes .flexer-content .hover-content-container {
+    width: calc(33.3% - 5px);
+  }
+  .enrollment-tour .enrollment-slider .slider-content .stripes .flexer-content .hover-content-container:not(:last-child) {
+    margin-bottom: 0;
+  }
+  .enrollment-tour .enrollment-slider .slider-content .stripes .flexer-content .split {
+    width: calc(50% - 15px);
+  }
+  .enrollment-tour .enrollment-slider .slider-content .stripes .flexer-content .split.expectations .img-container {
+    width: 5%;
+    margin-top: 0;
+  }
+  .enrollment-tour .enrollment-slider .slider-content .stripes .flexer-content .split.expectations p {
+    width: calc(95% - 10px);
+  }
+  .enrollment-tour .enrollment-slider .slider-content .stripes .flexer-content .half-step {
+    width: calc(50% - 10px);
+  }
+  .enrollment-tour .enrollment-slider .slider-content .stripes .flexer-content .one-third-step {
+    width: calc(34% - 10px);
+  }
+  .enrollment-tour .enrollment-slider .slider-content .stripes .flexer-content .one-third-step.complete-enrollment {
+    margin-right: 13px;
+  }
+}
+@media screen and (min-width: 768px) and (max-width: 900px) {
+  .enrollment-tour .enrollment-slider .slider-content .stripes .flexer-content .one-third-step.complete-enrollment {
+    left: 25px;
+    bottom: 17px;
+    position: relative;
+  }
+}
+.enrollment-tour .enrollment-slider .slider-content .stripes .why-desktop {
+  display: none;
+}
+
+.enrollment-tour .enrollment-slider .slider-content .stripes .why-mobile {
+  padding: 15px;
+}
+
+.enrollment-tour .enrollment-slider .slider-content .stripes .why-mobile .item-container {
+  border: 1px solid #0c234B;
+}
+
+.enrollment-tour .enrollment-slider .slider-content .stripes .why-mobile .item-container:not(:last-child) {
+  margin-bottom: 15px;
+}
+
+.enrollment-tour .enrollment-slider .slider-content .stripes .why-mobile .item-container .show-btn {
+  position: relative;
+  margin: 0;
+  padding: 15px;
+}
+
+.enrollment-tour .enrollment-slider .slider-content .stripes .why-mobile .item-container .arrow {
+  position: absolute;
+  right: 20px;
+  top: 18px;
+}
+
+.enrollment-tour .enrollment-slider .slider-content .stripes .why-mobile .item-container .arrow.rotate {
+  transform: rotate(180deg);
+}
+
+.enrollment-tour .enrollment-slider .slider-content .stripes .why-mobile .item-container ul {
+  margin: 0 20px 0;
+  padding-bottom: 20px;
+}
+
+.enrollment-tour .enrollment-slider .slider-content .stripes .why-mobile .item-container ul h6 {
+  text-transform: capitalize;
+  border-bottom: 1px solid #fff;
+  padding-bottom: 4px;
+  margin-bottom: 4px;
+}
+
+.enrollment-tour .enrollment-slider .slider-content .stripes .why-mobile .item-container ul li {
+  margin-left: 20px;
+}
+
+.enrollment-tour .enrollment-slider .slider-content .stripes .why-mobile .item-container ul li a {
+  color: #0c234B;
+  text-decoration: none;
+}
+
+.enrollment-tour .enrollment-slider .slider-content .stripes .why-mobile .item-container ul a {
+  text-decoration: underline;
+}
+
+.enrollment-tour .enrollment-slider .slider-content .stripes .flexer-content.about-au-content {
+  padding: 0;
+}
+
+.enrollment-tour .enrollment-slider .slider-content .stripes .flexer-content.tuition-content {
+  align-items: flex-start;
+}
+
+.enrollment-tour .enrollment-slider .slider-content .stripes .flexer-content.tuition-content .payment {
+  width: 100%;
+}
+
+.enrollment-tour .enrollment-slider .slider-content .stripes .flexer-content.tuition-content .payment .payment-copy {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+
+.enrollment-tour .enrollment-slider .slider-content .stripes .flexer-content.tuition-content .tuition {
+  width: 100%;
+}
+
+.enrollment-tour .enrollment-slider .slider-content .stripes .flexer-content.tuition-content .tuition ul {
+  padding: 0;
+}
+
+.enrollment-tour .enrollment-slider .slider-content .stripes .flexer-content.tuition-content .tuition ul li {
+  margin: 15px 0;
+}
+
+.enrollment-tour .enrollment-slider .slider-content .stripes .flexer-content.tuition-content .half {
+  width: 100%;
+}
+
+.enrollment-tour .enrollment-slider .slider-content .stripes .flexer-content.tuition-content .flexer-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 15px;
+}
+
+.enrollment-tour .enrollment-slider .slider-content .stripes .flexer-content.tuition-content .flexer-container .img-container {
+  width: 45px;
+}
+
+.enrollment-tour .enrollment-slider .slider-content .stripes .flexer-content.tuition-content .flexer-container p {
+  width: calc(100% - 55px);
+  margin-bottom: 0;
+  margin-top: 0;
+}
+
+.enrollment-tour .price-calculator-link {
+  display: flex;
+  width: 50%;
+  margin: 0 auto;
+  background-color: #F1F1F0;
+  display: none;
+}
+.slick-active .enrollment-tour .price-calculator-link {
+  display: flex;
+}
+
+.enrollment-tour .price-calculator-link div {
+  justify-content: center;
+}
+
+.enrollment-tour .price-calculator-link img {
+  display: block;
+  margin: 0 auto;
+}
+
+@media screen and (min-width: 768px) {
+  .enrollment-tour .enrollment-slider .slider-content .stripes .flexer-content.tuition-content .payment {
+    width: 50%;
+  }
+  .enrollment-tour .enrollment-slider .slider-content .stripes .flexer-content.tuition-content .tuition {
+    width: calc(50% - 15px);
+  }
+  .enrollment-tour .enrollment-slider .slider-content .stripes .why-mobile {
+    display: none;
+  }
+  .payment-tuition-fees-slide .why-mobile {
+    padding-bottom: 15px;
+    display: block;
+  }
+  .enrollment-tour .enrollment-slider .slider-content .stripes .why-desktop {
+    display: flex;
+    padding: 20px;
+    justify-content: center;
+    align-items: flex-start;
+  }
+  .enrollment-tour .enrollment-slider .slider-content .stripes .why-desktop .item-nav {
+    margin-top: 100px;
+  }
+  .enrollment-tour .enrollment-slider .slider-content .stripes .why-desktop .item-nav {
+    width: 20%;
+    border-right: 1px solid white;
+    background-color: #0c234B;
+    color: white;
+    padding: 20px;
+  }
+  .enrollment-tour .enrollment-slider .slider-content .stripes .why-desktop .item-nav ul {
+    list-style: none;
+    padding: 20px 0;
+    margin: 0;
+  }
+  .enrollment-tour .enrollment-slider .slider-content .stripes .why-desktop .item-nav ul li {
+    padding: 10px 20px;
+    border-right: 1px solid white;
+    margin: 0;
+    cursor: pointer;
+  }
+  .enrollment-tour .enrollment-slider .slider-content .stripes .why-desktop .item-nav ul li.active {
+    border-right: 7px solid white;
+    width: 102.2%;
+  }
+  .enrollment-tour .enrollment-slider .slider-content .stripes .why-desktop .items {
+    width: 80%;
+    padding-top: 15px;
+    align-self: flex-start;
+  }
+}
+@media screen and (min-width: 768px) and (min-width: 768px) {
+  .enrollment-tour .enrollment-slider .slider-content .stripes .why-desktop .items {
+    min-height: 355px;
+  }
+}
+@media screen and (min-width: 768px) {
+  .enrollment-tour .enrollment-slider .slider-content .stripes .why-desktop .items .item .headline {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding-right: 20px;
+  }
+  .enrollment-tour .enrollment-slider .slider-content .stripes .why-desktop .items .item .headline h4 {
+    margin-bottom: 0;
+    margin-left: 15px;
+    font-size: 1.875rem;
+    width: 100%;
+    border-bottom: 1px solid #0c234B;
+  }
+  .enrollment-tour .enrollment-slider .slider-content .stripes .why-desktop .items .item .headline img {
+    width: 55px;
+  }
+  .enrollment-tour .enrollment-slider .slider-content .stripes .why-desktop .items .item ul {
+    display: flex;
+    margin: 30px auto 0;
+    justify-content: space-between;
+    max-width: 709px;
+  }
+  .enrollment-tour .enrollment-slider .slider-content .stripes .why-desktop .items .item ul .split {
+    width: calc(50% - 15px);
+  }
+  .enrollment-tour .enrollment-slider .slider-content .stripes .why-desktop .items .item ul .split h6 {
+    text-transform: capitalize;
+    border-bottom: 1px solid #fff;
+    padding-bottom: 4px;
+    margin-bottom: 4px;
+  }
+  .enrollment-tour .enrollment-slider .slider-content .stripes .why-desktop .items .item ul .split li {
+    margin-left: 20px;
+  }
+  .enrollment-tour .enrollment-slider .slider-content .stripes .why-desktop .items .item ul a {
+    text-decoration: underline;
+  }
+  .enrollment-tour .enrollment-slider .slider-content .stripes .why-desktop .items .item ul.value-links-list li {
+    margin-bottom: 5px;
+  }
+  .enrollment-tour .enrollment-slider .slider-content .stripes .why-desktop .items #support ul .split li {
+    margin-bottom: 0;
+  }
+  .enrollment-tour .enrollment-slider .slider-content .stripes .why-desktop .items #support ul .split:nth-child(2) li {
+    margin-left: 20px;
+  }
+  .enrollment-tour .enrollment-slider .slider-content .stripes .flexer-content.tuition-content .half {
+    width: calc(50% - 10px);
+  }
+  .enrollment-tour .enrollment-slider .slider-content .stripes .flexer-content.get-started-content {
+    justify-content: space-around;
+    align-items: flex-start;
+    min-height: 320px;
+    background-color: #F1F1F0;
+    align-content: center;
+  }
+}
+.enrollment-tour .enrollment-slider .slider-content .stripes .degrees-container {
+  background: #fff;
+  padding: 5px;
+}
+
+.enrollment-tour .enrollment-slider .slider-content .stripes .degrees-container .flexer-content {
+  padding: 5px;
+}
+
+.enrollment-tour .enrollment-slider .slider-content .stripes .degrees-container .degree-overview {
+  flex: 1;
+  background-color: #0c234B;
+  padding: 15px 30px;
+  justify-content: flex-start;
+  display: flex;
+  align-items: stretch;
+}
+@media (min-width: 768px) {
+  .enrollment-tour .enrollment-slider .slider-content .stripes .degrees-container .degree-overview {
+    padding: 33px;
+  }
+}
+
+.enrollment-tour .enrollment-slider .slider-content .stripes .degrees-container .degree-overview div h3 {
+  margin-bottom: 15px;
+}
+
+.enrollment-tour .enrollment-slider .slider-content .stripes .degrees-container .degree-overview div ul {
+  margin: 0;
+}
+
+.enrollment-tour .enrollment-slider .slider-content .stripes .degrees-container .course-structure {
+  flex: 0 0 100%;
+  background: #f4f4f4;
+  padding: 33px;
+}
+@media (min-width: 768px) {
+  .enrollment-tour .enrollment-slider .slider-content .stripes .degrees-container .course-structure {
+    flex: 0 0 49%;
+  }
+}
+
+.enrollment-tour .enrollment-slider .slider-content .stripes .degrees-container .course-structure .course-content h3 {
+  text-align: center;
+  margin-bottom: 0;
+}
+
+.enrollment-tour .enrollment-slider .slider-content .stripes .degrees-container .split {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+@media screen and (min-width: 768px) {
+  .enrollment-tour .enrollment-slider .slider-content .stripes .degrees-container .degree-overview {
+    width: 35%;
+  }
+  .enrollment-tour .enrollment-slider .slider-content .stripes .degrees-container .course-structure {
+    width: calc(65% - 5px);
+  }
+  .enrollment-tour .enrollment-slider .slider-content .stripes .degrees-container .course-structure .course-content {
+    width: 80%;
+    margin: 0 auto;
+  }
+  .enrollment-tour .enrollment-slider .slider-content .stripes .degrees-container .split {
+    width: calc(25% - 15px);
+  }
+  .enrollment-tour .enrollment-slider .slider-content .stripes .degrees-container .split:not(:last-child) {
+    margin-bottom: 0;
+  }
+}
+.enrollment-tour .video-icon {
+  cursor: pointer;
+}
+
+.enrollment-tour .video-overlay {
+  display: none;
+  position: fixed;
+  z-index: 1000000;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.85);
+  cursor: pointer;
+}
+
+.enrollment-tour .video-overlay:after {
+  content: url("/themes/uagc/dist/close-btn.ece8f992.svg");
+  position: absolute;
+  top: 20%;
+  left: 80%;
+  transform: translate(-50%, -50%);
+}
+
+.enrollment-tour .video-overlay iframe {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  width: 75%;
+  max-width: 640px;
+  border: none;
+}
+
+.enrollment-tour .section--feature-space {
+  padding-top: 32px;
+  padding-bottom: 32px;
+}
+.enrollment-tour .section--feature-space .section__header {
+  max-width: 800px;
+  margin-left: auto;
+  margin-right: auto;
+}
+.enrollment-tour .nav-item {
+  color: #0c234B;
+  text-decoration: none;
+  display: flex;
+  flex-wrap: wrap;
+}
+.enrollment-tour .nav-item .step {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #0c234B;
+  color: #fff;
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  text-decoration: none;
+}
+.enrollment-tour .nav-item.slick-current {
+  color: #AB0520;
+  text-decoration: underline;
+}
+.enrollment-tour .progress {
+  background-color: #F1F1F0;
+  background-image: linear-gradient(14deg, #ef9600 0%, #ef9600 100%);
+  transition: background-size 0.3s ease-in-out;
+}
+.enrollment-tour .enrollment-slider .slider-content .slide-headline {
+  font-weight: 700;
+  background-color: #0c234B;
+  clip-path: none;
+  color: #fff;
+  font-size: 0.8888888889rem;
+  line-height: 1;
+  padding-top: 8px;
+  padding-bottom: 8px;
+}
+.enrollment-tour .enrollment-slider .slider-content .slide-paragraph {
+  color: #3D494C;
+  margin-bottom: 30px;
+}
+.enrollment-tour .enrollment-slider .info-slide {
+  color: #fff;
+  background-color: #0c234B;
+}
+.enrollment-tour .enrollment-slider .info-slide .text-container .italic {
+  font-size: 2rem;
+  line-height: 1.15;
+  font-weight: 500;
+  margin-bottom: 27px;
+}
+.enrollment-tour .enrollment-slider .slide-controls {
+  display: flex;
+}
+.enrollment-tour .enrollment-slider .slide-controls .slide-next {
+  background-color: #AB0520;
+}
+.enrollment-tour .why-desktop,
+.enrollment-tour .why-mobile {
+  background-color: white;
+  color: #0c234B;
+}
+.enrollment-tour .why-desktop .item-nav .active {
+  background-color: #102d61;
+  color: white;
+}
+.enrollment-tour .why-mobile .item-container {
+  background-color: white;
+  border: 1px solid white;
+}
+.enrollment-tour .why-mobile ul {
+  padding-left: 10px;
+}
+.enrollment-tour .degree-overview {
+  color: white;
+}
+.enrollment-tour .degree-overview h3 {
+  font-size: 1.875rem;
+  font-weight: 700;
+}
+.enrollment-tour .degree-overview ul {
+  padding-left: 20px;
+}
+.enrollment-tour .degree-overview li {
+  font-size: 1rem;
+  margin-bottom: 15px;
+}
+.enrollment-tour .course-structure.course-structure.course-structure.course-structure.course-structure {
+  background-color: #F1F1F0;
+  color: #3D494C;
+}
+.enrollment-tour .course-structure.course-structure.course-structure.course-structure.course-structure h3 {
+  color: #0c234B;
+  font-size: 1.875rem;
+  font-weight: 700;
+}
+@media (min-width: 1025px) {
+  .enrollment-tour .course-structure.course-structure.course-structure.course-structure.course-structure h3 {
+    font-size: 1.875rem;
+  }
+}
+.enrollment-tour .tuition-content.tuition-content.tuition-content.tuition-content.tuition-content .tuition h4 {
+  background-color: #F1F1F0;
+  color: #0c234B;
+  padding: 5px;
+  line-height: 1;
+}
+.enrollment-tour .tuition-content.tuition-content.tuition-content.tuition-content.tuition-content .tuition ul {
+  padding-left: 25px;
+}
+.enrollment-tour .tuition-content.tuition-content.tuition-content.tuition-content.tuition-content .tuition ul li {
+  color: #0c234B;
+}
+.enrollment-tour .payment h4 {
+  background-color: #F1F1F0;
+  color: #0c234B;
+  padding: 5px;
+  line-height: 1;
+}
+.enrollment-tour .payment-copy {
+  padding: 15px;
+}
+.enrollment-tour .payment-copy p {
+  color: #0c234B;
+}
+.enrollment-tour .price-calculator__content h2 {
+  font-size: 2rem;
+  font-weight: 400;
+  color: #0c234B;
+}
+.enrollment-tour .price-calculator__content .button {
+  display: inline-block;
+  margin-top: 25px;
+}
+.enrollment-tour .one-third-step .step-text span {
+  color: white;
+  background-color: #AB0520;
+  border-radius: 50%;
+}
+.enrollment-tour .one-third-step .step-text p {
+  align-self: center;
+  font-size: 1.125rem;
+  color: #0c234B;
+  font-weight: 500;
+}
+.enrollment-tour .slick-track .nav-item span.step {
+  height: 20px;
+  width: 20px;
+  font-size: 0.75rem;
+  align-self: flex-start;
+}
+.enrollment-tour .slick-track .nav-item h4 {
+  font-size: 0.625rem;
+  max-width: 170px;
+}
+@media (min-width: 1025px) {
+  .enrollment-tour .slick-track .nav-item h4 {
+    font-size: 1rem;
+  }
+}
+.enrollment-tour .price-calculator-link.price-calculator-link.price-calculator-link.price-calculator-link.price-calculator-link.price-calculator-link {
+  display: none;
+}
+.enrollment-tour .slick-active .price-calculator-link.price-calculator-link.price-calculator-link.price-calculator-link.price-calculator-link.price-calculator-link {
+  display: flex;
+}
+
+.page--node-type-enrollment-tour .enrollment-tour .progress #progress-dot {
+  background-color: #182348;
+}
+.page--node-type-enrollment-tour .footer {
+  background-color: #F1F1F0;
+  padding-top: 30px;
+}
+.page--node-type-enrollment-tour .footer .copyright {
+  text-align: left;
+  padding-bottom: 30px;
+}
+.page--node-type-enrollment-tour .section__header {
+  font-weight: 500;
+  font-size: 1.75rem;
+  display: none;
+}
+@media (min-width: 768px) {
+  .page--node-type-enrollment-tour .section__header {
+    display: block;
+    font-size: 2.625rem;
+  }
+}
+.page--node-type-enrollment-tour .mobile-menu {
+  display: none;
+}
+
+.price-calculator-link {
+  display: none !important;
+}
+
+.skiplinks {
+  display: none;
+}
+
+.mobile-tour__header {
+  display: flex;
+  align-items: center;
+  position: fixed;
+  width: 100%;
+  height: 50px;
+  background-color: white;
+  z-index: 100;
+}
+@media (min-width: 768px) {
+  .mobile-tour__header {
+    display: none;
+  }
+}
+.mobile-tour__slide-image {
+  width: 100%;
+}
+.mobile-tour__blue-header {
+  margin-bottom: 10px;
+  position: relative;
+  top: 50px;
+  background-color: #0c234B;
+}
+@media (min-width: 768px) {
+  .mobile-tour__blue-header {
+    top: 0px;
+  }
+}
+.mobile-tour__blue-header .section__header {
+  margin: 0;
+}
+.mobile-tour__blue-header .section__header img {
+  display: block;
+  margin: 0 auto;
+}
+.mobile-tour__next-button {
+  color: white;
+  display: inline;
+  position: absolute;
+  background-color: #AB0520;
+  right: 0;
+  height: 50px;
+  padding-top: 15px;
+  padding-bottom: 15px;
+}
+.mobile-tour__next-button:active {
+  background-color: #AB0520;
+}
+.mobile-tour__next-button:hover {
+  background-color: #AB0520;
+}
+.mobile-tour__get-started-button {
+  background-color: #ef9600;
+  color: #0c234B;
+  right: 0;
+  padding-top: 15px;
+  padding-bottom: 15px;
+  position: absolute;
+}
+.mobile-tour__header-text {
+  display: block;
+  color: white;
+  text-align: center;
+}
+@media (min-width: 768px) {
+  .mobile-tour__header-text {
+    display: none;
+  }
+}
+.mobile-tour__logo {
+  max-width: 50%;
+  height: 40px;
+  margin-left: 16px;
+  margin-right: 16px;
+  margin-top: 0;
+  margin-bottom: 0;
+}
+.mobile-tour__sticky-footer {
+  z-index: 1000;
+  position: fixed;
+  bottom: 0;
+  height: 80px;
+  display: flex;
+}
+@media (min-width: 768px) {
+  .mobile-tour__sticky-footer {
+    display: none;
+  }
+}
+.mobile-tour__step-link {
+  background-color: white;
+  flex: 0 0 20%;
+  color: #0c234B;
+  border: 1px solid #d0d0ce;
+  font-size: 0.5rem;
+  text-align: center;
+  max-height: 74px;
+  position: relative;
+  top: 6px;
+  padding-top: 10px;
+  padding-left: 5px;
+  padding-bottom: 10px;
+  padding-right: 5px;
+}
+.mobile-tour__step-link.\--active-step {
+  background-color: #ef9600;
+  height: 100%;
+  max-height: 80px;
+  top: 0px;
+}
+.mobile-tour__step-number {
+  font-size: 0.937rem;
+  text-align: center;
+  display: block;
+}
+.mobile-tour__slide-headline {
+  background-color: transparent;
+  color: #0c234B;
+  font-weight: bold;
+  font-size: 1.25rem;
+}
+@media (min-width: 768px) {
+  .mobile-tour__slide-headline {
+    display: none;
+  }
+}
+.mobile-tour__step1-slider-wrapper {
+  display: block;
+}
+@media (min-width: 768px) {
+  .mobile-tour__step1-slider-wrapper {
+    display: none;
+  }
+}
+.mobile-tour__step1-slider-wrapper .slick-dots {
+  width: 90%;
+}
+.mobile-tour__text-container {
+  background-color: #0c234B;
+  color: white;
+  padding: 15px;
+  min-height: 170px;
+  max-height: 150px;
+}
+.mobile-tour__text-container a {
+  color: white;
+}
+.mobile-tour__step5-text-container {
+  background-color: #0c234B;
+  color: white;
+  padding: 15px;
+  min-height: 175px;
+  max-height: 175px;
+}
+.mobile-tour__text-container-header {
+  color: white;
+  margin-bottom: 15px;
+}
+.mobile-tour__text-container-header a {
+  color: white;
+}
+.mobile-tour__text-container-content {
+  font-size: 0.937rem;
+  margin-bottom: 20px;
+}
+.mobile-tour__text-container-content a {
+  font-size: 0.937rem;
+}
+.mobile-tour__stripes-mobile {
+  display: block;
+}
+@media (min-width: 768px) {
+  .mobile-tour__stripes-mobile {
+    display: none;
+  }
+}
+.mobile-tour__stripes-desktop {
+  display: none;
+}
+@media (min-width: 768px) {
+  .mobile-tour__stripes-desktop {
+    display: block;
+  }
+}
+.mobile-tour__step5-desktop.mobile-tour__step5-desktop.mobile-tour__step5-desktop.mobile-tour__step5-desktop.mobile-tour__step5-desktop.mobile-tour__step5-desktop.mobile-tour__step5-desktop {
+  display: none;
+}
+@media (min-width: 768px) {
+  .mobile-tour__step5-desktop.mobile-tour__step5-desktop.mobile-tour__step5-desktop.mobile-tour__step5-desktop.mobile-tour__step5-desktop.mobile-tour__step5-desktop.mobile-tour__step5-desktop {
+    display: flex;
+  }
+}
+.mobile-tour__step5-mobile {
+  display: block;
+}
+@media (min-width: 768px) {
+  .mobile-tour__step5-mobile {
+    display: none;
+  }
+}
+@media (min-width: 768px) {
+  .mobile-tour__small {
+    font-size: 0.75rem;
+    display: block;
+    margin-top: 10px;
+    margin-left: 110px;
+    margin-bottom: 10px;
+    margin-right: 70px;
+  }
+}
+
+.first-slider .stripes {
+  display: none;
+}
+@media (min-width: 768px) {
+  .first-slider .stripes {
+    display: block;
+  }
+}
+
+div[data-slick-index="2"] .stripes .layout-constrain--narrow {
+  padding-left: 0px;
+  padding-right: 0px;
+}
+@media (min-width: 768px) {
+  div[data-slick-index="2"] .stripes .layout-constrain--narrow {
+    padding-left: 20px;
+    padding-right: 20px;
+  }
+}
+div[data-slick-index="2"] .degrees-container.degrees-container.degrees-container.degrees-container.degrees-container,
+div[data-slick-index="2"] .flexer-content.flexer-content.flexer-content.flexer-content.flexer-content.flexer-content {
+  padding-left: 0px;
+  padding-right: 0px;
+}
+@media (min-width: 768px) {
+  div[data-slick-index="2"] .degrees-container.degrees-container.degrees-container.degrees-container.degrees-container,
+  div[data-slick-index="2"] .flexer-content.flexer-content.flexer-content.flexer-content.flexer-content.flexer-content {
+    padding-left: 5px;
+    padding-right: 5px;
+  }
+}
+div[data-slick-index="2"] .slide-paragraph.slide-paragraph.slide-paragraph.slide-paragraph.slide-paragraph {
+  padding-left: 0px;
+  padding-right: 0px;
+  margin-bottom: 10px;
+}
+@media (min-width: 768px) {
+  div[data-slick-index="2"] .slide-paragraph.slide-paragraph.slide-paragraph.slide-paragraph.slide-paragraph {
+    margin-bottom: 30px;
+  }
+}
+
+.why-mobile .payment-copy p {
+  color: #0c234B;
+  padding: 0;
+  margin: auto 10px;
+}
+
+.why-mobile .payment-copy .flexer-container {
+  margin-top: 1.5em;
+}
+
+.payment-tuition-fees-slide .flexer-container {
+  display: flex;
+}
+
+.why-mobile .payment h4 {
+  color: #0c234B;
+  background-color: white;
+}
+@media (min-width: 768px) {
+  .why-mobile .payment h4 {
+    background-color: #F1F1F0;
+    color: #0c234b;
+  }
+}
+
+.slide-bottom-content.slide-bottom-content.slide-bottom-content.slide-bottom-content {
+  display: none;
+}
+@media (min-width: 768px) {
+  .slide-bottom-content.slide-bottom-content.slide-bottom-content.slide-bottom-content {
+    display: flex;
+  }
+}
+
+@media (min-width: 768px) {
+  #value small {
+    margin: 30px auto 0;
+    max-width: 709px;
+  }
+}
+
+.step-4 .img-container {
+  min-width: 57px;
+}
+@media (min-width: 768px) {
+  .step-4 .img-container {
+    min-width: unset;
+  }
+}
+
+.step-2 a {
+  color: #4962e9;
+}
+
+.step-2 .course-content h3 a {
+  color: #0c234B;
+}
+
+.step-2 .degree-overview a {
+  color: white;
+}
+
+.payment a {
+  color: #4962e9;
+}
+@media (min-width: 768px) {
+  .payment a {
+    color: #4962e9;
+  }
+}
+
+.payment h4 a,
+.tuition h4 a {
+  color: #0c234B;
+}
+
+.step-3 .why-desktop .items .item.item.item.item.item.item.item.item.item li a {
+  color: #0c234B;
+  text-decoration: none;
+}
+
+.section--feature-space {
+  padding-top: 15px;
+  padding-bottom: 15px;
+}
+@media (min-width: 768px) {
+  .section--feature-space {
+    padding-top: 0px;
+    padding-bottom: 0px;
+  }
+}
+
+.step-1 .hover-content-container a {
+  color: white;
+}
+
+.payment .show-btn {
+  background-color: white;
+  color: #0c234B;
+}
+
+.payment .payment-copy {
+  color: #0c234B;
+}
+
+.why-desktop ul.full-width {
+  display: block !important;
+  margin-top: 0 !important;
+}
+
+.why-mobile .headline.mob h5 {
+  margin-left: 15px;
+}
+
+.full-width .site-footer__middle-social-links {
+  list-style: none;
+  align-items: flex-start;
+  justify-content: flex-start !important;
+  padding-left: 0;
+  margin-top: 15px !important;
+}
+.full-width .site-footer__middle-social-links li {
+  margin-right: 15px;
+}
+
+/*# sourceMappingURL=/themes/uagc/dist/enrollment.css.map */

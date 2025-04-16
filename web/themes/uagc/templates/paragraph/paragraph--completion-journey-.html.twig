@@ -1,0 +1,12 @@
+{%
+  set paragraph_classes = [
+    'site-layout__article-content-section',
+    'On' in content.field_background_grey.0 ? '--grey' : '--white',
+    '--full-width'
+  ]
+%}
+<section {{ attributes.addClass(paragraph_classes) }}>
+  <div class="completion-journey">
+    {{content}}
+  </div>
+</section>

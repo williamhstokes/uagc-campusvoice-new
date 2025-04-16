@@ -1,0 +1,17 @@
+{%
+  set paragraph_classes = [
+    'quote-with-image',
+    '--quote-content',
+  ]
+%}
+
+<div {{ attributes.addClass(paragraph_classes) }}>
+  <blockquote cite="https://www.huxley.net/bnw/four.html">
+    {{content.field_paragraph_body}}
+    <footer>
+      <span class="autor">{{content.field_autor}}</span>
+      {{content.field_image}}
+      <cite>{{content.field_autor_desc}}</cite>
+    </footer>
+  </blockquote>
+</div>

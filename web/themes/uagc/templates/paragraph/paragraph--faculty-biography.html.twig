@@ -1,0 +1,14 @@
+{%
+  set paragraph_classes = [
+    'faculty-profile-biography',
+  ]
+%}
+{%
+  set pg_attributes = create_attribute()
+%}
+<div {{attributes}}>
+  <div {{ pg_attributes.addClass(paragraph_classes) }}>
+    <h2 class="faculty-profile-biography__heading">{{ 'Biography'|t }}</h2>
+    <div class="faculty-profile-biography__content wizzywig">{{ content.field_content.0 }}</div>
+  </div>
+</div>

@@ -1,0 +1,101 @@
+{{attach_library('uagc/lead-form-logic')}}
+{{attach_library('uagc/two-step-paid')}}
+{{attach_library('uagc/two-step-form')}}
+{{attach_library('uagc/rfi-form-search')}}
+{{attach_library('uagc/rfi-form-new')}}
+
+{% set whiteBackgroundClass = paragraph.field_white_background.value == '1' ? ' --white-background-homepage' : '' %}
+{% set greyBackgroundClass = paragraph.field_display_grey_background.0.value == '1' ? ' --gray-background' : '' %}
+
+{%
+  set paragraph_classes = [
+    'form-one-step-module',
+    '--init-as-two-step',
+    paragraph.field_two_step.value == '1' ? '--init-as-two-step' : '',
+    '--init-as-two-step',
+    '_new-form-design _show-all-inputs',
+  ]
+%}
+
+<div {{ attributes.addClass(paragraph_classes) }} >
+  <div class="rfi-form-new hidden --midpage-rfi {{greyBackgroundClass}} {{whiteBackgroundClass}}">
+    <div class="paid-twostep__wrapper">
+      <h2 class="paid-twostep__header"><span class="--navy-heading">Request Information About Our Degrees</span></h2>
+      {# <div class="rfi-form-search-desc"><p>Choose your state, degree level and area of interest to explore your program options and learn more.</p></div> #}
+      <div class="form paid-twostep__form">
+      {{ drupal_entity('webform', 'lead_flow_system', check_access=false) }}
+      </div>
+      <div class="rfi-form-search-degree-list hidden"></div>
+      <div class="rfi-form-search-degree-pager hidden"></div>
+    </div>
+  </div>
+  <div class="rfi-form-search hidden --midpage-rfi  {{greyBackgroundClass}} {{whiteBackgroundClass}}">
+    <div class="paid-twostep__wrapper">
+      <h2 class="paid-twostep__header"><span class="--navy-heading">Explore</span> <span class="--red-heading">our accredited degree programs</span></h2>
+      <div class="rfi-form-search-desc"><p>Choose your state, degree level and area of interest to explore your program options and learn more.</p></div>
+      <div class="form paid-twostep__form">
+      {{ drupal_entity('webform', 'lead_flow_system', check_access=false) }}
+      </div>
+      <div class="rfi-form-search-degree-list hidden"></div>
+      <div class="rfi-form-search-degree-pager hidden"></div>
+    </div>
+  </div>
+  {# <div class="form-onestep js-form-onestep {{whiteBackgroundClass}}" data-containerid="{{ node.bundle ~ node.getCreatedTime() | clean_class }}">
+    <div class="form-onestep__wrapper">
+      <h2 class="form-onestep__header">{{ (paragraph.field_navy_red_heading is empty) ? 'Questions? Request More Information' : content.field_navy_red_heading }}</h2>
+      <div class="form-onestep__form one-step-webform" data-containerid="{{ node.bundle ~ node.getCreatedTime() | clean_class}}">
+        {{ drupal_entity('webform', 'lead_flow_cta', check_access=false) }}
+      </div>
+    </div>
+  </div> #}
+
+  <div class="paid-twostep {{greyBackgroundClass}} {{whiteBackgroundClass}} js-paid-twostep --midpage-rfi" data-containerid="{{ node.bundle ~ node.getCreatedTime() | clean_class }}">
+    <div class="paid-twostep__wrapper">
+      <h2 class="paid-twostep__header">{{ (paragraph.field_navy_red_heading is empty) ? 'Questions? Request More Information' : content.field_navy_red_heading }}</h2>
+      <div class="paid-twostep__status">
+        <div class="paid-twostep__status-steps --old">
+          <span class="paid-twostep__status-label">Step 1 of 2</span>
+          <div class="paid-twostep__status-bar"></div>
+        </div>
+        <div class="paid-twostep__status-steps --new">
+          <div class="step step-1 active">
+            <span class="paid-twostep__status-label">1. Your Interest</span>
+            <div class="paid-twostep__status-bar"></div>
+          </div>
+          <div class="step step-2">
+            <span class="paid-twostep__status-label">2. About you</span>
+            <div class="paid-twostep__status-bar"></div>
+          </div>
+        </div>
+      </div>
+      <div class="paid-twostep__form two-step-webform" data-containerid="{{ node.bundle ~ node.getCreatedTime() | clean_class}}">
+        {{ drupal_entity('webform', 'lead_flow_system', check_access=false) }}
+      </div>
+    </div>
+  </div>
+  {# <div class="paid-twostep {{greyBackgroundClass}} {{whiteBackgroundClass}} js-paid-twostep --midpage-rfi" data-containerid="{{ node.bundle ~ node.getCreatedTime() | clean_class }}">
+
+  <div class="paid-twostep__wrapper">
+      <h2 class="paid-twostep__header">{{ (paragraph.field_navy_red_heading is empty) ? 'Questions? Request More Information' : content.field_navy_red_heading }}</h2>
+      <div class="paid-twostep__status">
+        <div class="paid-twostep__status-steps">
+          <span class="paid-twostep__status-label">Step 1 of 2</span>
+          <div class="paid-twostep__status-bar"></div>
+        </div>
+      </div>
+      <div class="paid-twostep__form two-step-webform" data-containerid="{{ node.bundle ~ node.getCreatedTime() | clean_class}}">
+        {{ drupal_entity('webform', 'request_information_internationa', check_access=false) }}
+      </div>
+    </div>
+  </div>
+  <div class="form-twostep {{greyBackgroundClass}} {{whiteBackgroundClass}} js-form-twostep --midpage-rfi" data-containerid="{{ node.bundle ~ node.getCreatedTime() | clean_class }}">
+    <div class="form-twostep__wrapper">
+      <h2 class="form-twostep__header">{% if paragraph.field_navy_red_heading is empty %} Questions? Request More Information {% else %} {{ content.field_navy_red_heading }} {% endif %}</h2>
+      <div class="form-twostep__form one-step-webform" data-containerid="{{ node.bundle ~ node.getCreatedTime() | clean_class}}">
+        {{drupal_entity('webform', 'request_information_internationa', check_access=false)}}
+      </div>
+    </div>
+  </div> #}
+</div>
+{{attach_library('uagc/paragraph--rfi-one-step-for-edu-pages')}}
+

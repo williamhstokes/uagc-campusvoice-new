@@ -1,0 +1,564 @@
+@use "../base/vars" as *;
+.page--node-type-degree.--with-sidebar {
+  .embeddedServiceHelpButton .helpButton {
+    // left: 32px !important;
+    // right: 32px !important;
+    top:auto;
+    bottom: 32px;
+  }
+}
+.completion-journey-tabs {
+  display: none;
+}
+.paid-twostep__status-steps.--new {
+  display: none;
+}
+.degree {
+  .paid-twostep__status-steps.--new {
+    display: none;
+  }
+  .footer-form-step-module {
+    display: none;
+  }
+  &.--with-sidebar {
+    .completion-journey-tabs {
+      display: flex;
+      flex-wrap: wrap;
+      // margin-bottom: 32px;
+      a {
+        margin-bottom: 16px;
+        display: inline-block;
+        padding-right: 40px;
+        font-size: 28px;
+        font-style: normal;
+        font-weight: 400;
+        line-height: normal;
+        color: #0C234B;
+        &:hover {
+          text-decoration: underline;
+          font-weight: 700;
+        }
+        &:focus,
+        &.active {
+          text-decoration: underline;
+          font-weight: 700;
+          color: #AB0520;
+        }
+      }
+    }
+    .completion-journey__steps {
+      &.--inited-as-tabs {
+        .completion-journey__step-items {
+          flex: 1;
+        }
+        .completion-journey__steps-slider-wrapper {
+          overflow: hidden;
+        }
+        .completion-journey__steps-wrapper {
+          transition: .4s;
+          display: flex;
+          align-items: flex-start;
+          > div {
+            min-width: 100%;
+          }
+        }
+        .accordion-items__item-toggle {
+          justify-content: flex-start;
+        }
+        .completion-journey__step-items-header,
+        .completion-journey__step-count {
+          display: none;
+        }
+      }
+    }
+    .footer-form-step-module {
+      display: block;
+    }
+    //start hero
+      @media (min-width: $desktop-small) {
+
+        .paid-hero-space {
+          &::after {
+            display: none;
+          }
+          align-items: center;
+          height: 409px;
+          padding-left: 112px;
+          padding-right: 112px;
+          justify-content: space-between;
+          &__image {
+            order: 2;
+            height: 409px;
+            margin: 0;
+            background-size: cover;
+            background-position: center center;
+            clip-path: polygon(0 0, 90% 0, 100% 100%, 10% 100%);
+            max-width: 500px;
+            flex-basis: 500px;
+            &::before {
+              background-color: rgba(12,35,75, 0.6);
+              position: absolute;
+              top: 0;
+              left: 0;
+              right: 0;
+              bottom: 0;
+              clip-path:  polygon(0 0, 6% 0, 17% 100%, 0 100%);
+              border-top: 0;
+              height: 100%;
+              width: 100%;
+            }
+            img {
+              display: none;
+            }
+          }
+          .paid-hero-space__content-wrapper {
+            order: 1;
+            position: static;
+            margin: 0;
+            max-width: none;
+            flex: 1;
+            .paid-hero-space__copy {
+              font-size: 24px;
+              font-style: normal;
+              font-weight: 700;
+              line-height: 32px; /* 133.333% */
+            }
+            .paid-hero-space__content {
+              background: transparent;
+              padding: 0;
+              max-width: 625px;
+            }
+            .paid-hero-space__main-heading {
+              font-size: 50px;
+              font-style: normal;
+              font-weight: 700;
+              line-height: 50px; /* 100% */
+              text-transform: uppercase;
+            }
+          }
+        }
+      }
+    //end hero
+    @media (min-width: $desktop-small) {
+      .paid-hero-space {
+        padding-right: 0;
+      }
+    }
+    @media (min-width: $desktop-small) {
+      .paid-hero-space {
+        padding-right: 278px;
+      }
+    }
+    display: flex;
+    > * {
+      flex: 1;
+    }
+    flex-wrap: wrap;
+    header {
+      min-width: 100%;
+    }
+    .footer {
+      order: 3;
+      min-width: 100%;
+    }
+    .columns__left {
+      .form-one-step-module:first-child {
+        display: none;
+      }
+      order: 2;
+      max-width: none;
+      min-width: 100%;
+      @media (min-width: $desktop-small) {
+        order: 1;
+        max-width: calc(100% - 278px);
+        min-width: auto;
+        &.add-padding-column {
+
+          > * {
+            padding-right: calc(278px + 112px);
+          }
+        }
+
+      }
+
+    }
+    &, .new-form-design {
+      .paid-twostep__form .js-form-type-email  input,
+      .paid-twostep__form .js-form-type-tel input,
+      .paid-twostep__form .js-form-type-textfield input {
+        &:hover, &:focus, &:active, &:focus-visible, &:focus-within {
+          border-top: transparent !important;
+          border-left: transparent !important;
+          border-right: transparent !important;
+          outline: transparent;
+        }
+        padding-left: 0;
+        border-radius: 0;
+        border-top: transparent;
+        border-left: transparent;
+        border-right: transparent;
+      }
+      .paid-twostep__form .js-form-type-select select {
+        &:hover, &:focus, &:active, &:focus-visible, &:focus-within {
+          border-top: transparent !important;
+          border-left: transparent !important;
+          border-right: transparent !important;
+          outline: transparent;
+        }
+        &:disabled {
+          background-image: url('data:image/svg+xml,<svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M6 9L12 15L18 9" stroke="%2398A4AE" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>');
+        }
+        padding-left: 0;
+        border-radius: 0;
+        border-top: transparent;
+        border-left: transparent;
+        border-right: transparent;
+        background-image: url('data:image/svg+xml,<svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M6 9L12 15L18 9" stroke="%230C234B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>');
+      }
+    }
+    .new-form-design {
+      .form-no-label:not(.js-form-type-checkbox) {
+        label {
+          display: none !important;
+        }
+      }
+
+      //mobile
+      @media (max-width: 1023px) {
+        .webform-button--submit {
+          min-width: 100%;
+          margin: 16px 0;
+          display: flex;
+          justify-content: space-between;
+        }
+        .form-actions {
+          padding: 0;
+        }
+        .js-form-type-checkbox span {
+          color: white;
+        }
+        .paid-twostep__header {
+          color: #fff;
+          margin-bottom: 16px;
+        }
+        .paid-twostep {
+          padding-left: 16px;
+          padding-right: 16px;
+        }
+        .paid-twostep__wrapper {
+          background: transparent;
+          padding: 0;
+        }
+        [data-drupal-selector="edit-contact-information"],
+        [data-drupal-selector="edit-interest-information"] {
+          box-shadow: 0px 8px 16px 0px rgba(0, 0, 0, 0.06);
+          padding: 16px 16px;
+          display: block;
+        }
+      }
+      //mobile end
+    }
+    .columns__right {
+      order: 1;
+
+      transition: .3s;
+
+      display: block;
+      width: 100%;
+      max-width: none;
+      &.hide-column {
+        max-width: 0;
+        overflow: hidden;
+      }
+      // background: #D9D9D9;
+      background: #0C234B;
+
+      position: relative;
+      // right: 0;
+
+      // height: 100%;
+      @media (min-width: $desktop) {
+        &::before {
+          position: absolute;
+          top:0;
+          width: 100%;
+          height: 409px;
+          background-color: #0c234b;
+          content: '';
+        }
+      }
+      .form-no-label:not(.js-form-type-checkbox) {
+        label {
+          display: none !important;
+        }
+      }
+    }
+    .columns__right {
+      .webform-actions {
+        padding: 0;
+      }
+      [data-drupal-selector="edit-contact-information"],
+      [data-drupal-selector="edit-interest-information"] {
+        box-shadow: 0px 8px 16px 0px rgba(0, 0, 0, 0.06);
+        padding: 16px 16px;
+        display: block;
+        @media (min-width: $desktop) {
+          .form-item:nth-child(n+2) label {
+            margin-top: 0;
+          }
+        }
+        .form-item {
+          padding-left: 12px;
+          padding-right: 12px;
+          padding-bottom: 16px;
+        }
+      }
+      .paid-twostep__form .form-item.form-item-tcpa-checkbox span {
+        color: white;
+      }
+      .paid-twostep__form .form-disclaimer p {
+        color: white;
+        padding-bottom: 32px;
+      }
+      @media (min-width: $desktop-small) {
+        display: block;
+        order: 2;
+        overflow: auto;
+        max-width: 278px;
+        width: 278px;
+        padding-top: 32px;
+        [data-drupal-selector="edit-contact-information"],
+        [data-drupal-selector="edit-interest-information"] {
+          padding: 16px 8px;
+        }
+        .paid-twostep__status {
+          display: none;
+        }
+      }
+      .paid-twostep {
+
+        position: relative;
+        // margin-top: 32px;
+        background: transparent;
+        top: 0;
+        padding: 0 16px;
+        .paid-twostep__wrapper,
+        .twostep__wrapper {
+          background: transparent;
+          padding: 0;
+        }
+        .paid-twostep__form {
+          transition: .3s;
+        }
+        &.form-open {
+          .paid-twostep__form {
+            opacity: 1;
+            max-height: none;
+          }
+        }
+        &.form-close {
+          .paid-twostep__form {
+            opacity: 0;
+            max-height: 0;
+            overflow: hidden;
+          }
+        }
+        @media (min-width: $desktop-small) {
+
+          &.form-open {
+            .paid-twostep__form {
+              opacity: 1;
+              max-height: none;
+            }
+          }
+          &.form-close {
+            .paid-twostep__form {
+              opacity: 1;
+              max-height: none;
+              overflow: auto;
+            }
+          }
+        }
+
+      }
+      .webform-button--submit {
+        min-width: 100%;
+        margin: 16px 0;
+        display: flex;
+        justify-content: space-between;
+      }
+      .paid-twostep__header {
+        // display: none;
+        padding-top: 0;
+        margin-bottom: 16px;
+        font-size: 28px;
+        font-style: normal;
+        font-weight: 500;
+        line-height: 40px;
+        color: white;
+        a {
+          &::after {
+            content: '';
+            display: inline-block;
+            width: 24px;
+            height: 24px;
+            border-radius: 50%;
+            background-repeat: no-repeat;
+            background-size: 80%;
+            background-position: center;
+            background-color: #D0D0CE;
+            background-image: url('data:image/svg+xml,<svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M6 9L12 15L18 9" stroke="%230C234B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>');
+          }
+          display: flex;
+          padding: 10px 10px 10px 16px;
+          justify-content: space-between;
+          align-items: center;
+          align-self: stretch;
+          font-family: Fira Sans;
+          font-size: 16px;
+          font-style: normal;
+          font-weight: 500;
+          line-height: 24px;
+          color: #0C234B;
+          background-color: #F1F1F0;
+          width: 100%;
+          border-radius: 20px;
+        }
+      }
+      @media (min-width: $desktop-small) {
+        margin-top: -409px;
+        .paid-twostep__header {
+          // display: none;
+          a {
+            cursor: default;
+            &::after {
+              display: none;
+            }
+          }
+        }
+      }
+      .paid-twostep__header,
+      .paid-twostep__form.two-step-webform {
+        padding-left: 0 !important;
+        padding-right: 0 !important;
+      }
+    }
+    .paid-twostep__status {
+      .paid-twostep__status-steps.--old {
+        display: none;
+      }
+      // .paid-twostep__status-steps.--new {
+      //   display: flex;
+      //   flex-direction: row;
+      //   margin: 0 -5px;
+      //   .step {
+      //     flex: 1;
+      //     padding: 0 5px;
+      //     .paid-twostep__status-label {
+      //       font-size: 14px;
+      //       font-style: normal;
+      //       font-weight: 500;
+      //       line-height: 18px;
+      //       color: rgba(#fff, .3);
+      //     }
+      //     &.active {
+      //       .paid-twostep__status-label {
+      //         color: white;
+      //       }
+      //       .paid-twostep__status-bar {
+      //         background-color:  #EF9600;
+      //       }
+      //     }
+      //     .paid-twostep__status-bar {
+      //       border-radius: 10px;
+      //       background-color: rgba(#fff, .3);
+      //       &::after {
+      //         display: none;
+      //       }
+      //     }
+
+      //   }
+      // }
+      @media (min-width: $tablet) {
+        padding: 0 40px;
+      }
+      @media (min-width: $desktop-small) {
+        display: none;
+      }
+      display: flex;
+    }
+    .paid-hero-space__content {
+      background-color: #0C234B;
+    }
+
+  }
+}
+.page--node-type-degree {
+  &.--with-sidebar {
+    .--alter-style {
+      .--tab-open {
+        cursor: default;
+      }
+      .zes-two-column-tabs__desktop-tabs {
+
+        @media (min-width: $tablet) {
+          display: flex;
+          flex-direction: column;
+        }
+        @media (min-width: $desktop-small) {
+          display: flex;
+          flex-direction: column;
+        }
+      }
+      .zes-two-column-tabs__wysiwyg {
+        margin-bottom: 0;
+      }
+    }
+    &.toolbar-vertical .stickyrfi-mobile.--init-two-step {
+      top: 124px;
+    }
+    .header-sticky-rfi-forms {
+      display: none !important;
+    }
+    .stickyrfi-mobile.--init-two-step {
+      top: 84px;
+      bottom: unset;
+      .form-twostep__form .js-form-type-email  input,
+      .form-twostep__form .js-form-type-tel input,
+      .form-twostep__form .js-form-type-textfield input {
+        &:hover, &:focus, &:active, &:focus-visible, &:focus-within {
+          border-top: transparent !important;
+          border-left: transparent !important;
+          border-right: transparent !important;
+          outline: transparent;
+        }
+        padding-left: 0;
+        border-radius: 0;
+        border-top: transparent;
+        border-left: transparent;
+        border-right: transparent;
+      }
+      .form-twostep__form .js-form-type-select select {
+        &:hover, &:focus, &:active, &:focus-visible, &:focus-within {
+          border-top: transparent !important;
+          border-left: transparent !important;
+          border-right: transparent !important;
+          outline: transparent;
+        }
+        padding-left: 0;
+        border-radius: 0;
+        border-top: transparent;
+        border-left: transparent;
+        border-right: transparent;
+        background-image: url('data:image/svg+xml,<svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M6 9L12 15L18 9" stroke="%230C234B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>');
+      }
+      .stickyrfi-mobile-wrapper-two-step {
+
+        border-top-left-radius: 0px;
+        border-top-right-radius: 0px;
+        border-bottom-left-radius: 40px;
+        border-bottom-right-radius: 40px;
+      }
+    }
+  }
+}

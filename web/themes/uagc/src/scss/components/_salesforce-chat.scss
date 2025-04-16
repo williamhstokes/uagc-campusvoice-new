@@ -1,0 +1,72 @@
+div.embeddedServiceHelpButton, div.embeddedServiceHelpButton.embeddedServiceBottomTabBar {
+  .helpButton {
+    width: 64px;
+    height: 64px;
+    min-width: 64px;
+    bottom: calc(50vh - 100px);
+    right: 32px;
+    button.helpButtonDisabled {
+      opacity: .8;
+    }
+    button.helpButtonEnabled, button.helpButtonDisabled {
+      width: inherit;
+      height: inherit;
+      min-width: inherit;
+      border-radius: 100%;
+      background: #0C234B url("../images/chat.png") no-repeat center;
+      background-size: cover;
+      color: transparent;
+
+      &:focus::before,
+      &:hover::before {
+        content: none;
+      }
+    }
+  }
+}
+div.embeddedServiceSidebar {
+  button.embeddedServiceSidebarMinimizedDefaultUI {
+    right: 31px;
+  }
+  button.embeddedServiceSidebarMinimizedDefaultUI {
+    width: 64px;
+    height: 64px;
+    min-width: 64px;
+    bottom: calc(50vh - 100px);
+    right: 32px;
+    padding: 0;
+    border-radius: 100%;
+    background: #0C234B url("../images/chat.png") no-repeat center;
+    background-size: cover;
+
+    div.minimizedImage {
+      display: none;
+    }
+    div.minimizedText {
+
+      span.message {
+        display: none;
+      }
+    }
+  }
+}
+.embeddedServiceSidebar.layout-docked {
+  div.dockableContainer {
+
+    button {
+      &.minimizeButton,
+      &.closeButton {
+        padding: 0;
+
+        svg {
+          width: 20px;
+          height: 30px;
+        }
+      }
+    }
+  }
+}
+
+div.ivy-main {
+  display: none!important;
+}

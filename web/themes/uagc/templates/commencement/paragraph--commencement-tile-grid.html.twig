@@ -1,0 +1,9 @@
+{%
+  set paragraph_classes = [
+    'commencement-tile-container',
+  ]
+%}
+
+<div {{ attributes.addClass(paragraph_classes) }}>
+  {{content.field_grid_items}}
+</div>

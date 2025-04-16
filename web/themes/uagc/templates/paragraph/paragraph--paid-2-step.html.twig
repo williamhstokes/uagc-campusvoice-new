@@ -1,0 +1,27 @@
+{%
+  set paragraph_classes = [
+    'paid-twostep',
+    'js-paid-twostep',
+    '--midpage-rfi',
+    paragraph.field_display_grey_background.0.value == '1' ? '--gray-background' : '',
+  ]
+%}
+
+<div {{ attributes.addClass(paragraph_classes) }} data-containerid="{{ node.bundle ~ node.getCreatedTime() | clean_class }}">
+  <div class="paid-twostep__wrapper">
+    <h2 class="paid-twostep__header">{{ content.field_form_header.0 }}</h2>
+    <div class="paid-twostep__status">
+      <div class="paid-twostep__status-steps">
+        <span class="paid-twostep__status-label">Step 1 of 2</span>
+        <div class="paid-twostep__status-bar"></div>
+      </div>
+    </div>
+
+    <div class="paid-twostep__form two-step-webform" data-containerid="{{ node.bundle ~ node.getCreatedTime() | clean_class}}">
+      {{drupal_entity('webform', 'lead_flow_system', check_access=false)}}
+    </div>
+  </div>
+</div>
+
+{{attach_library('uagc/two-step-paid')}}
+{{attach_library('uagc/paragraph--paid-2-step')}}

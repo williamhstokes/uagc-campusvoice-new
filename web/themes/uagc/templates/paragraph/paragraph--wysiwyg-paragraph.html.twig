@@ -1,0 +1,117 @@
+{% set globalPaddingUpdate = paragraph.field_update_global_padding.0.value %}
+{% set useLargeP = content.field_use_large_text_on_summary.0['#markup'] == 1 ? '--use-large-paragraph' : '' %}
+{% set footnotesClass = paragraph.field_footnotes_used.value == 1 ? '--footnotes' : '' %}
+
+
+{% if globalPaddingUpdate == '--remove-top-bottom-padding' %}
+    {% set globalPaddingUpdate = "--remove-top-bottom-padding" %}
+{% elseif globalPaddingUpdate == '--remove-top-padding' %}
+    {% set globalPaddingUpdate = "--remove-top-padding" %}
+{% elseif globalPaddingUpdate == '--remove-bottom-padding' %}
+    {% set globalPaddingUpdate = "--remove-bottom-padding" %}
+{% endif %}
+
+
+{%
+  set paragraph_classes = [
+    'site-layout__article-content-section',
+  ]
+%}
+
+<div {{ attributes.addClass(paragraph_classes) }}>
+    <div class="site-layout__article-content-section-wizzywig {{globalPaddingUpdate}}">
+        <div class="wizzywig {{ footnotesClass }}">
+        {% if content.field_summary_paragraph is not empty %}
+            {% if content.field_show_tldr_button.0['#markup'] == 1 %}
+                <div class="wizzywig__tldr">TL:DR</div>
+            {% endif %}
+            {% if paragraph.field_summary_paragraph is not empty %}
+                <div class="wizzywig__summary {{ useLargeP }}">
+                    {{ content.field_summary_paragraph.0['#text'] }}
+                </div>
+            {% endif %}
+        {% endif %}
+        {% if related_nodes is not empty %}
+            <style type="text/css">.hero-no-image  {
+            background-color: #f1f1f0;
+            }
+            .site-layout__article-content &gt; .site-layout__article-content-section &gt; .site-layout__article-content-section-wizzywig &gt; .wizzywig {
+            margin-bottom: 0;
+            }
+            .icon-text-block__inner-wrapper {
+            padding-bottom: 0;
+            }
+            .site-layout__article-content-section-wizzywig {
+            padding-top: 0;
+            }
+            p.credits {
+                color: #53565A;
+                font-style: normal !important;
+                font-weight: 500 !important;
+                font-size: 20px !important;
+                line-height: 24px !important;
+                padding: 0 !important;
+                margin-bottom: 16px !important;
+            }
+            p.emphasis-description {
+                color: #000000;
+                padding: 0 !important;
+                margin-bottom: 40px !important;
+            
+            }
+            p#last {
+            margin-bottom: 0 !important;
+            }
+            h4 {
+            font-style: normal;
+            font-weight: 500 !important;
+            font-size: 28px !important;
+            line-height: 40px !important;
+            color: #0C234B;
+            padding-bottom: 0;
+            margin: 0 !important;
+            }
+            h3 {
+                font-style: normal;
+                font-style: normal;
+                font-weight: 500 !important;
+                font-size: 36px !important;
+                line-height: 48px !important;
+                text-transform: capitalize;
+                color: #0c234B;
+                padding-bottom: 0;
+                margin: 80px 0 24px !important;
+                text-align: center;
+            }
+            @media only screen and (max-width: 600px) {
+            h3 {
+                font-weight: 500 !important;
+                font-size: 28px !important;
+                line-height: 32px !important;
+                margin-top: 72px !important;
+            }
+            h4 {
+                font-size: 24px !important;
+                line-height: 32px !important;
+            }
+            p.credits {
+                font-size: 16px !important;
+            }
+            p.emphasis-description {
+                font-size: 16px !important;
+                line-height: 24px !important;
+            }
+            }
+            </style>
+            <h3>Undergraduate {{ term_title }} Emphasis Courses</h3>
+        {% for node in related_nodes %}
+            <h4>{{node.title.value}}</h4>
+            <p class="credits">{{node.field_course_credits.value}} Credits</p>
+            <p class="emphasis-description">{{node.body.value|striptags('<u>,<strong>,<b>,<em>,<i>,<s>,<sup>,<sub>,<ul>,<ol>,<li>,<h1>,<h2>,<h3>,<h4>,<h5>')|raw}}</p>
+        {% endfor %}
+        {% else %}
+            {{ content.field_wysiwyg }}
+        {% endif %}
+        </div>
+    </div>
+</div>

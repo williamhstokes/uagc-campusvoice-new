@@ -1,0 +1,336 @@
+@use "../base/fonts";
+@import "../base/colors";
+@import "../base/vars";
+
+.d-none {
+  display: none;
+}
+.countdown-banner-wrapper {
+  padding: 0 112px;
+  width: 100%;
+  @media (min-width: 900px) {
+    background: linear-gradient(to right, white 50%, $azBlue 50%);
+    &.no-bg {
+      background: none;
+    }
+  }
+  @media (max-width: 1279px) {
+    padding: 0 72px;
+  }
+  @media (max-width: 899px) {
+    padding: 0;
+  }
+}
+.banner-flex-container.countdown-banner {
+  display: flex;
+  flex-direction: row;
+  max-width: 1440px;
+  margin: 0 auto;
+
+  @media (max-width: 899px) {
+    flex-direction: column;
+  }
+
+  .banner-left-flex {
+    flex: 50%;
+    padding-top: 80px;
+    padding-bottom: 80px;
+    padding-right: 112px;
+
+    @media (max-width: 1279px) {
+      padding-right: 40px;
+    }
+    @media (max-width: 899px) {
+      padding: 40px 24px;
+
+      .img-container {
+        flex-direction: column;
+        align-items: center;
+      }
+      .ls-header {
+        text-align: center;
+      }
+      .ls-header:before {
+        margin-left: auto;
+      }
+      .ls-txt p {
+        text-align: center;
+      }
+    }
+
+    .cvs-img {
+      margin: 0;
+    }
+
+    p {
+      font-size: 1.25rem;
+      line-height: 1.2;
+      margin-bottom: 24px;
+    }
+
+    .ls-btn {
+      &:after {
+        content: "\2192";
+        font-size: 1.2rem;
+        line-height: 0;
+        position: relative;
+        top: 1px;
+      }
+    }
+  }
+
+  .banner-right-flex {
+    flex: 50%;
+
+    .outer-box {
+      background-color: $azBlue;
+      display: flex;
+      justify-content: center;
+      flex-direction: column;
+      word-break: break-word;
+
+      .inner-box {
+        padding: 80px 0 80px 112px;
+
+        @media (max-width: 1279px) {
+          padding-left: 40px;
+        }
+        @media (max-width: 899px) {
+          padding: 40px 24px;
+        }
+      }
+
+      .inner-box-t {
+        background-color: white;
+        border-radius: 16px;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        padding: 32px;
+
+        .hero-with-countdown__dollar {
+          width: 157px;
+        }
+      }
+      .rs-header {
+        color: $azBlue;
+        font-weight: 500;
+        font-size: 32px;
+        line-height: 1.2em;
+        padding-top: 24px;
+        padding-bottom: 16px;
+        margin: 0;
+        display: flex;
+        align-items: center;
+        text-align: center;
+
+        &::before,
+        &::after {
+          content: "";
+          border-top: 2px solid $azBlue;
+          width: 3rem;
+          margin: 0 1rem;
+        }
+      }
+      .dollar-amount {
+        font-weight: bold;
+        font-size: 82px;
+        line-height: 82px;
+        color: $azRed;
+        margin: 0;
+        white-space: nowrap;
+      }
+      .inner-box-b {
+        background-color: $lighterGray;
+        border-radius: 0 0 16px 16px;
+        display: flex;
+        flex-direction: column;
+        padding-bottom: 32px;
+        padding-top: 24px;
+        padding-left: 32px;
+        padding-right: 32px;
+
+        #clockdiv {
+          color: #fff;
+          display: flex;
+          font-weight: 100;
+          text-align: center;
+          justify-content: center;
+          font-size: 30px;
+          gap: 2px;
+          width: auto;
+          flex-direction: row;
+
+          > div {
+            display: flex;
+            justify-content: center;
+            flex-direction: column;
+            background: $azRed;
+            flex-basis: 30%;
+            padding-top: 8px;
+            padding-bottom: 8px;
+
+            > span {
+              background: $azRed;
+              display: inline;
+              color: white;
+              font-weight: 800;
+              font-size: 32px;
+              line-height: 24px;
+            }
+          }
+          .banner-days {
+            border-radius: 12px 0 0 12px;
+          }
+          .banner-minutes {
+            border-radius: 0 12px 12px 0;
+          }
+          .smalltext {
+            padding-top: 8px;
+            font-weight: normal;
+            font-size: 16px;
+            line-height: 11px;
+            text-transform: uppercase;
+          }
+        }
+      }
+      .banner-header p {
+        font-weight: 500;
+        font-size: 28px;
+        line-height: 40px;
+        color: $azBlue;
+        text-align: center;
+        margin-bottom: 16px;
+
+        a {
+          color: $azRed;
+
+          &:hover {
+            text-decoration: underline;
+          }
+        }
+      }
+    }
+    @media (max-width: $tablet-large) {
+      .outer-box {
+        .rs-header {
+          font-size: 28px;
+        }
+        .dollar-amount {
+          font-size: 56px !important;
+          line-height: 56px;
+        }
+        .banner-header p {
+          font-size: 24px;
+          line-height: 32px;
+        }
+        .smalltext {
+          font-size: 14px !important;
+          line-height: 11px !important;
+        }
+      }
+    }
+  }
+}
+
+.img-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 24px;
+}
+
+img.cvs-img {
+  max-width: 225px;
+}
+.ls-txt-info {
+  margin-top: 15px;
+  ul {
+    list-style-type: disc;
+    padding-left: 40px;
+  }
+}
+.ls-header-sub,
+.ls-header {
+  font-weight: 500  !important;
+  font-size: 36px !important;
+  line-height: 48px !important;
+  color: $azBlue !important;
+}
+.ls-header-sub.ls-header-sub {
+  color: $azRed !important;
+}
+.ls-header:before {
+  border-top: 2px solid $azRed;
+  content: "";
+  width: 80px;
+  display: block;
+  margin-right: auto;
+  margin-top: 24px;
+  margin-bottom: 24px;
+}
+
+.ls-btn {
+  font-size: 1rem;
+  line-height: 1.5;
+  text-align: center;
+  position: relative;
+  padding-left: 24px;
+  padding-right: 24px;
+  padding-top: 7px;
+  padding-bottom: 7px;
+  color: $azBlue !important;
+  border-radius: 20px;
+  transition: background-color 0.25s ease, color 0.25s ease;
+  font-weight: 500;
+  box-sizing: border-box;
+  cursor: pointer;
+  background: $orange !important;
+  border: solid 1px $orange !important;
+  display: inline-block;
+  text-decoration: none !important;
+  margin-right: 10px;
+  margin-bottom: 10px;
+}
+
+.ls-btn:hover {
+  background-color: $orangeLight !important;
+  color: $azBlue !important;
+  border: solid 1px $orangeLight !important;
+}
+.ls-btn-outline {
+  @extend .ls-btn;
+  border-color: $azBlue !important;
+  background-color: transparent !important;
+  color: $azBlue;
+  &:hover,
+  &:active,
+  &:focus {
+    background-color: $azBlue !important;
+    color: white !important;
+    border-color: $azBlue !important;
+  }
+}
+
+@media (min-width: 900px) and (max-width: 1024px) {
+  .dollar-amount {
+    font-size: 48px !important;
+  }
+
+  .rs-header {
+    font-size: 28px !important;
+    line-height: 32px !important;
+  }
+}
+
+@media (min-width: 1024px) and (max-width: 1215px) {
+  .dollar-amount {
+    font-size: 56px !important;
+  }
+}
+
+@media (min-width: $desktop-small) and (max-width: $desktop) {
+  .rs-header {
+    font-size: 28px !important;
+    line-height: 28px !important;
+  }
+}

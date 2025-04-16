@@ -1,0 +1,167 @@
+@use "base/fonts";
+
+.section--scholarship-banner {
+  background-color: $azBlue;
+  font-family: "Fira Sans";
+  font-style: normal;
+  font-weight: 700;
+}
+
+.flex-banner {
+  display: flex;
+  flex-direction: row;
+  background-color: $azBlue;
+  align-items: center;
+  justify-content: center;
+  margin: auto auto;
+  padding-top: 40px;
+  padding-bottom: 40px;
+  max-width: 1440px;
+}
+.flex-item-a {
+  flex-basis: 40%;
+}
+.flex-item-b {
+  flex-basis: 40%;
+}
+.flex-item-c {
+  flex-basis: 20%;
+}
+.mp-header {
+  font-weight: bold;
+  font-size: 42px !important;
+  line-height: 52px !important;
+  text-align: center;
+  color: #FFFFFF;
+}
+.mp-amount {
+  font-weight: bold;
+  font-size: 104px !important;
+  line-height: 104px !important;
+  color: #EF9600;
+  text-align: center;
+}
+
+/* Responsive layout - makes a one column-layout instead of two-column layout */
+@media (max-width: 767px) {
+  .flex-banner {
+    flex-direction: column;
+  }
+}
+
+
+/* make section full width */
+div.site-layout__article-content > div:nth-child(4) > div {
+  max-width: none !important;
+  padding-top: 0;
+  padding-bottom: 0;
+  padding-left: 0;
+  padding-right: 0;
+}
+
+div.site-layout__article-content > div:nth-child(4) > div > div {
+  margin-bottom: 0;
+  background-color: #0c234b
+}
+
+/* make borders around first flex item */
+.flex-item-a:after {
+  border-bottom: 2px solid #AB0520;
+  content: "";
+  width: 175px;
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+  margin-top: 20px;
+}
+
+.flex-item-a:before {
+  border-top: 2px solid #AB0520;
+  content: "";
+  width: 175px;
+  display: block;
+  margin-top: 0px;
+  margin-left: auto;
+  margin-right: auto;
+  margin-bottom: 20px;
+}
+
+/* style custom button */
+.custom-button a {
+  @extend %button-secondary-white;
+  @extend %arrow-to-right;
+  text-decoration: none;
+  font-size: 1rem;
+  line-height: 1.5;
+  position: relative;
+  padding-left: 24px;
+  padding-right: 24px;
+  padding-top: 7px;
+  padding-bottom: 7px;
+  border-radius: 20px;
+  transition: background-color 0.25s ease, color 0.25s ease;
+  font-weight: 500;
+  box-sizing: border-box;
+  cursor: pointer;
+  border: solid 1px #fff;
+  display: inline-block;
+  background-color: transparent;
+  color: #fff !important;
+}
+
+@media (min-width: 1280px) and (max-width: 1663px) {
+  .section--scholarship-banner__wrapper {
+    padding: 0 112px;
+  }
+}
+
+@media (min-width: 1024px) and (max-width: 1279px) {
+  .section--scholarship-banner__wrapper {
+    padding: 0 72px;
+  }
+
+  .mp-amount {
+    font-size: 88px !important;
+    line-height: 104px !important;
+  }
+
+  .mp-header {
+    font-size: 32px !important;
+    line-height: 40px !important;
+  }
+}
+
+@media (min-width: 768px) and (max-width: 1023px) {
+  .flex-item-c {
+    flex-basis: 25%;
+  }
+  .section--scholarship-banner__wrapper {
+    padding: 0 72px;
+  }
+
+  .mp-amount {
+    font-size: 56px !important;
+    line-height: 104px !important;
+  }
+
+  .mp-header {
+    font-size: 30px !important;
+    line-height: 40px !important;
+  }
+}
+
+@media (max-width: 767px) {
+  .section--scholarship-banner__wrapper {
+    padding: 0 24px;
+  }
+
+  .mp-amount {
+    font-size: 56px !important;
+    line-height: 104px !important;
+  }
+
+  .mp-header {
+    font-size: 30px !important;
+    line-height: 40px !important;
+  }
+}

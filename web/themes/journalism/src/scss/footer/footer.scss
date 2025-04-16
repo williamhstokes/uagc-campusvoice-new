@@ -1,0 +1,204 @@
+@use "../../../../uagc/src/scss/base/colors" as *;
+@use "../../../../uagc/src/scss/base/mixins" as *;
+@use "../../../../uagc/src/scss/base/vars" as *;
+// @use "../../../../uagc/src/scss/elements/buttons" as *;
+@use "../../../../uagc/src/scss/base/typographyMixins" as *;
+
+.site-footer.journalism {
+    .site-footer__top {
+        display: block;
+    }
+    .layout__3-col {
+        margin-left: -16px;
+        margin-right: -16px;
+        width: 100%;
+        display: flex;
+        flex-wrap: wrap;
+        > div {
+            flex: 1;
+            padding-left: 16px;
+            padding-right: 16px;
+        }
+        
+        .col-left {
+            max-width: 300px;
+            min-width: 300px;
+        }
+        .col-right { 
+            max-width: 280px;
+            min-width: 280px;
+        }
+        .col-center {
+            max-width: 100%;
+        }
+        
+        @media (max-width: $tablet-large) {
+            .col-left, .col-right, .col-center {
+                max-width: 100%;
+                min-width: 100%;
+            }
+        }
+        @media (min-width: $tablet-large) and (max-width: $desktop) {
+            .col-right {
+                max-width: 100%;
+                min-width: 100%;
+            }
+        }
+        
+    }
+    
+    .site-footer__middle-connect-links {
+        flex-wrap: wrap;
+        .site-footer__middle-connect-button {
+            margin-bottom: 32px;
+        }
+        .site-footer__middle-connect-link-items {
+            min-width: 100%;
+        }
+    }
+    .site-footer__middle-social {
+        flex-wrap: wrap;
+        margin-top: 32px;
+        .site-footer__middle-social-links {
+            min-width: 100%;
+            border: 0;
+            margin: 0;
+            padding: 0;
+        }
+    }
+    .site-footer__top-group {
+        display: block;
+        .site-footer__top-accred {
+            margin-top: 18px;
+            .wizzywig p {
+                font-style: normal;
+                font-weight: 400;
+                font-size: 14px;
+                line-height: 18px;
+            }
+        }
+        padding-bottom: 0;
+        border-bottom: 0;
+        margin-bottom: 0;
+        @media (max-width: $tablet-large) {
+            margin-top: 32px;
+        }
+    }
+    .site-footer__top-wasc {
+        img {
+            width: 117;
+            height: 86px;
+            @media (min-width: $tablet) {
+                width: 117px;
+                height: auto;
+            }
+        }
+    }
+    .site-footer__middle-menus-main-title {
+        color: $azBlue;
+        font-style: normal;
+        font-weight: 500;
+        font-size: 24px;
+        line-height: 32px;
+        border-bottom: 1px solid rgba($azBlue, .2);
+        padding-bottom: 16px;
+        @media (max-width: $tablet-large) {
+            margin-top: 32px;
+        }
+    }
+    .site-footer__bottom-legal {
+        margin-top: 40px;
+        @media (max-width: $tablet-large) {
+            margin-top: 32px;
+        }
+    }
+    .site-footer__bottom-legal-item {
+        margin-right: 16px;
+        margin-bottom: 16px;
+        a {
+            font-style: normal;
+            font-weight: 400;
+            font-size: 14px;
+            line-height: 18px;
+        }
+    }
+    .site-footer__bottom-pages-items {
+        display: flex;
+        flex-wrap: wrap;
+    }
+    .site-footer__bottom-pages-item {
+        margin-right: 24px;
+        margin-bottom: 16px;
+        a {
+            color: $azBlue;
+            font-style: normal;
+            font-weight: 500;
+            font-size: 16px;
+            line-height: 24px;
+        }
+    }
+    .site-footer__middle-connect-links a {
+        color: $azBlue;
+        &:hover {
+            color: $azRed;
+        }
+    }
+    .site-footer__middle-social-text {
+        margin-bottom: 16px;
+        @media (max-width: $tablet-large) {
+            margin-top: 32px;
+        }
+    }
+    .site-footer__top-logo-content {
+        padding: 0;
+        margin: 0;
+        border: 0;
+        margin-top: 32px;
+        padding-top: 32px;
+        border-top: 1px solid rgba($azBlue, .2);
+        .site-footer__top-logo-content-text,
+        .site-footer__top-logo-content-link {
+            font-style: normal;
+            font-weight: 400;
+            font-size: 20px;
+            line-height: 24px;
+        }
+    }
+    .site-footer__bottom-non {
+        margin-top: 32px;
+        padding-top: 32px;
+        border-top: 1px solid rgba($azBlue, .2);
+    }
+    .site-footer__bottom-non-content {
+        @media (max-width: $tablet-large) {
+            margin-bottom: 32px;
+            padding-bottom: 32px;
+        }
+        p {
+            @media (max-width: $tablet-large) {
+                color: $black;
+                font-style: normal;
+                font-weight: 400;
+                font-size: 14px;
+                line-height: 18px;
+            }
+        }
+    }
+
+    .site-footer__bottom-copyright-two,
+    .site-footer__bottom-copyright-one {
+        color: $black;
+        @media (max-width: $tablet-large) {
+            color: $azBlue;
+            font-style: normal;
+            font-weight: 400;
+            font-size: 14px;
+            line-height: 18px;
+        }
+    }
+    .site-footer__bottom-copyright-two {
+        @media (max-width: $tablet-large) {
+            margin-top: 32px;
+        }
+    }
+}

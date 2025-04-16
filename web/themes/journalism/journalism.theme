@@ -1,0 +1,28 @@
+<?php
+
+/**
+ * Implements template_preprocess_page().
+ */
+function journalism_preprocess_page(&$variables) {
+  //$variables['jump_links'] = [];
+  //$variables['brandPortalNav'] = FALSE;
+  //$variables['old_header_footer'] = FALSE;
+  $variables['header_sticky_rfi_form'] = '';
+  $menu = get_menu_items('footer-pages-links');
+  $filteredMenu = buildMenu($menu);
+  $variables['footerPages'] = $filteredMenu;
+}
+
+/**
+ * Implements template_preprocess_paragraph().
+ */
+function journalism_preprocess_paragraph(&$variables) {
+  $node = \Drupal::request()->attributes->get('node');
+  $variables['node'] = $node;
+  $paragraph = $variables["elements"]["#paragraph"];
+  $paragraph_type = $paragraph->getType();
+
+  if ($paragraph_type == 'blog_listing') {
+    $variables['#attached']['library'][] = 'uagc/blog-landing-page';
+  }
+}

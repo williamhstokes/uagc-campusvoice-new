@@ -1,0 +1,42 @@
+{%
+  set paragraph_classes = [
+    'form-twostep',
+    'js-form-twostep',
+    '--midpage-rfi',
+  ]
+%}
+<div class="rfi-form-new hidden --midpage-rfi  {{greyBackgroundClass}} {{whiteBackgroundClass}}">
+  <div class="paid-twostep__wrapper">
+    <h2 class="paid-twostep__header"><span class="--navy-heading">Request Information About Our Degrees</span></h2>
+    {# <div class="rfi-form-search-desc"><p>Choose your state, degree level and area of interest to explore your program options and learn more.</p></div> #}
+    <div class="form paid-twostep__form">
+    {{ drupal_entity('webform', 'lead_flow_system', check_access=false) }}
+    </div>
+    <div class="rfi-form-search-degree-list hidden"></div>
+    <div class="rfi-form-search-degree-pager hidden"></div>
+  </div>
+</div>
+<div class="rfi-form-search hidden --midpage-rfi  {{greyBackgroundClass}} {{whiteBackgroundClass}}">
+  <div class="paid-twostep__wrapper">
+    <h2 class="paid-twostep__header"><span class="--navy-heading">Explore</span> <span class="--red-heading">our accredited degree programs</span></h2>
+    <div class="rfi-form-search-desc"><p>Choose your state, degree level and area of interest to explore your program options and learn more.</p></div>
+    <div class="form paid-twostep__form">
+    {{ drupal_entity('webform', 'lead_flow_system', check_access=false) }}
+    </div>
+    <div class="rfi-form-search-degree-list hidden"></div>
+    <div class="rfi-form-search-degree-pager hidden"></div>
+  </div>
+</div>
+
+<div {{ attributes.addClass(paragraph_classes) }} data-containerid="{{ node.bundle ~ node.getCreatedTime() | clean_class }}">
+  <div class="form-twostep__wrapper">
+    <h2 class="form-twostep__header">{% if paragraph.field_navy_red_heading is empty %} Questions? Request More Information {% else %} {{ content.field_navy_red_heading }} {% endif %}</h2>
+    <div class="form-twostep__form one-step-webform" data-containerid="{{ node.bundle ~ node.getCreatedTime() | clean_class}}">
+      {{drupal_entity('webform', 'lead_flow_system', check_access=false)}}
+    </div>
+  </div>
+</div>
+
+{{attach_library('uagc/lead-form-logic')}}
+{{attach_library('uagc/two-step-form')}}
+{{attach_library('uagc/rfi-form-search')}}

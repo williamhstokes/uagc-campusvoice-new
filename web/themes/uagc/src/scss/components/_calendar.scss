@@ -1,0 +1,128 @@
+@use "../base/colors" as *;
+@use "../base/mixins" as *;
+@use "../base/typographyMixins" as *;
+@use "../base/vars" as *;
+@use "sass:math";
+
+.calendar.listing-view {
+
+  @include globalGutters;
+  max-width: 1440px;
+  margin: {
+    left: auto;
+    right: auto;
+  }
+
+  @media (min-width: $desktop-medium-large) {
+    &:not(.columns__left &) {
+      max-width: 1440px;
+      padding: {
+        left: 0;
+        right: 0;
+      }
+      margin: {
+        left: auto;
+        right: auto;
+      }
+    }
+  }
+  .fc-button {
+    background-color: $azBlue;
+    color: white;
+    text-transform: capitalize;
+  }
+  .fc-header-toolbar {
+    @media (max-width: $desktop-small) {
+      padding-top: 2.5rem;
+      position: relative;
+    }
+  }
+  .fc-toolbar {
+    flex-wrap: wrap;
+    @media (max-width: $desktop-small) {
+      .fc-center {
+        position: absolute;
+        top: 0;
+      }
+    }
+    h2 {
+      color: $azBlue;
+    }
+  }
+  .fc-day-header {
+    background-color: $azBlue;
+    color: white;
+    padding: 12px;
+    border: none;
+  }
+  .fc-content {
+    padding: 10px;
+  }
+  .fc-dayGrid-view {
+    .fc-day-number {
+      float: none;
+      text-align: center;
+      display: block;
+      padding: 8px;
+    }
+  }
+  .fc-dayGridMonth-view {
+    .fc-day {
+      &:nth-child(odd) {
+        background-color: #f1f1f0;
+      }
+      &.fc-today {
+        background-color: rgba(171, 5, 32, .3);
+      }
+    }
+    .fc-time {
+      display: block;
+    }
+  }
+  .fc-title {
+    white-space: normal;
+  }
+}
+.clandar-popper {
+  border-radius: 16px;
+  padding: 32px;
+  background-color: white;
+  max-width: 645px;
+  min-width: 300px;
+  max-height: 400px;
+  z-index: 999;
+  overflow: auto;
+  box-shadow: 0 0 6px 4px rgb(0 0 0 / 20%);
+  .modal-close {
+    position: absolute;
+    right: 8px;
+    top: 4px;
+    width: 20px;
+    cursor: pointer;
+    z-index: 100;
+    path {
+      transition: stroke 0.25s ease;
+      stroke: #111111;
+    }
+  }
+  h3 {
+    a {
+      font-size: 1.25rem;
+      line-height: 1.2;
+      font-weight: 500;
+      color: #0c234b;
+    }
+  }
+  .description, .time {
+    margin-top: 8px;
+    font-size: 1rem;
+    line-height: 1.45;
+    p {
+      font-size: 1rem;
+    }
+  }
+  .button {
+    margin-top: 12px;
+    display: inline-block;
+  }
+}

@@ -1,0 +1,57 @@
+div.embeddedServiceHelpButton .helpButton, div.embeddedServiceHelpButton.embeddedServiceBottomTabBar .helpButton {
+  width: 64px;
+  height: 64px;
+  min-width: 64px;
+  bottom: calc(50vh - 100px);
+  right: 32px;
+}
+div.embeddedServiceHelpButton .helpButton button.helpButtonDisabled, div.embeddedServiceHelpButton.embeddedServiceBottomTabBar .helpButton button.helpButtonDisabled {
+  opacity: 0.8;
+}
+div.embeddedServiceHelpButton .helpButton button.helpButtonEnabled, div.embeddedServiceHelpButton .helpButton button.helpButtonDisabled, div.embeddedServiceHelpButton.embeddedServiceBottomTabBar .helpButton button.helpButtonEnabled, div.embeddedServiceHelpButton.embeddedServiceBottomTabBar .helpButton button.helpButtonDisabled {
+  width: inherit;
+  height: inherit;
+  min-width: inherit;
+  border-radius: 100%;
+  background: #0C234B url("/themes/uagc/dist/images/chat.png") no-repeat center;
+  background-size: cover;
+  color: transparent;
+}
+div.embeddedServiceHelpButton .helpButton button.helpButtonEnabled:focus::before, div.embeddedServiceHelpButton .helpButton button.helpButtonEnabled:hover::before, div.embeddedServiceHelpButton .helpButton button.helpButtonDisabled:focus::before, div.embeddedServiceHelpButton .helpButton button.helpButtonDisabled:hover::before, div.embeddedServiceHelpButton.embeddedServiceBottomTabBar .helpButton button.helpButtonEnabled:focus::before, div.embeddedServiceHelpButton.embeddedServiceBottomTabBar .helpButton button.helpButtonEnabled:hover::before, div.embeddedServiceHelpButton.embeddedServiceBottomTabBar .helpButton button.helpButtonDisabled:focus::before, div.embeddedServiceHelpButton.embeddedServiceBottomTabBar .helpButton button.helpButtonDisabled:hover::before {
+  content: none;
+}
+
+div.embeddedServiceSidebar button.embeddedServiceSidebarMinimizedDefaultUI {
+  right: 31px;
+}
+div.embeddedServiceSidebar button.embeddedServiceSidebarMinimizedDefaultUI {
+  width: 64px;
+  height: 64px;
+  min-width: 64px;
+  bottom: calc(50vh - 100px);
+  right: 32px;
+  padding: 0;
+  border-radius: 100%;
+  background: #0C234B url("/themes/uagc/dist/images/chat.png") no-repeat center;
+  background-size: cover;
+}
+div.embeddedServiceSidebar button.embeddedServiceSidebarMinimizedDefaultUI div.minimizedImage {
+  display: none;
+}
+div.embeddedServiceSidebar button.embeddedServiceSidebarMinimizedDefaultUI div.minimizedText span.message {
+  display: none;
+}
+
+.embeddedServiceSidebar.layout-docked div.dockableContainer button.minimizeButton, .embeddedServiceSidebar.layout-docked div.dockableContainer button.closeButton {
+  padding: 0;
+}
+.embeddedServiceSidebar.layout-docked div.dockableContainer button.minimizeButton svg, .embeddedServiceSidebar.layout-docked div.dockableContainer button.closeButton svg {
+  width: 20px;
+  height: 30px;
+}
+
+div.ivy-main {
+  display: none !important;
+}
+
+/*# sourceMappingURL=/themes/uagc/dist/global.css.map */

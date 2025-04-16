@@ -1,0 +1,25 @@
+
+{% set videoBackground = '' %}
+{% set bg = paragraph.field_style.value %}
+{%
+  set paragraph_classes = [
+    'video-component',
+    bg ? '--' ~ bg : '--none',
+  ]
+%}
+
+<div {{ attributes.addClass(paragraph_classes) }}>
+  <div class="video-component__wrapper">
+    <div class="video-component__header-wrapper">
+      {% if paragraph.field_navy_red_heading.0 %}
+          {{content.field_navy_red_heading}}
+      {% endif %}
+    </div>
+    <div class="video-component__description">{{ content.field_content }}</div>
+    <div class="video-component__video-wrapper">
+      <div class="video-component__video" >
+        {{ content.field_media_video }}
+      </div>
+    </div>
+  </div>
+</div>
