@@ -1,0 +1,14 @@
+services:
+  uagc_module.commands:
+    class: Drupal\uagc_module\Commands\UagcModuleCommands
+    arguments:
+      - '@entity_type.manager'
+      - '@service_container'
+      - '@module_handler'
+      - '@database'
+      - '@renderer'
+      - '@file_system'
+
+
+    tags:
+      - { name: drush.command }

@@ -1,0 +1,15 @@
+uagc_maxmind.get_info:
+  path: '/api/uagc-maxmind'
+  defaults:
+    _title: 'API'
+    _controller: '\Drupal\uagc_maxmind\Controller\UagcMaxmindController::build'
+  requirements:
+    _permission: 'access content'
+
+uagc_maxmind.settings_form:
+  path: '/admin/config/system/uagc-maxmind'
+  defaults:
+    _title: 'MaxMind settings'
+    _form: 'Drupal\uagc_maxmind\Form\SettingsForm'
+  requirements:
+    _permission: 'administer uagc_maxmind configuration'

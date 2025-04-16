@@ -1,0 +1,5 @@
+name: 'uagc_import_program_date'
+type: module
+description: 'Import Program Start date'
+package: Custom
+core_version_requirement: ^10

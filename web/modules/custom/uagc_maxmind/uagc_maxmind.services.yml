@@ -1,0 +1,7 @@
+services:
+  uagc_maxmind.update_db:
+    class: Drupal\uagc_maxmind\UpdateFileDB
+    arguments: ['@http_client', '@config.factory', '@file_system', '@cache_tags.invalidator']
+  uagc_maxmind.detect_country:
+    class: Drupal\uagc_maxmind\DetectCountry
+    arguments: ['@config.factory', '@request_stack', '@cache.default', '@uagc_maxmind.update_db']

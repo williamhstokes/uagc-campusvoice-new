@@ -1,0 +1,7 @@
+uagc_import_program_date.import:
+  path: '/admin/import-program-date/import'
+  defaults:
+    _title: 'Import'
+    _form: 'Drupal\uagc_import_program_date\Form\ImportForm'
+  requirements:
+    _permission: 'access administration pages'

@@ -1,0 +1,30 @@
+uagc_module.admin:
+  route_name: uagc_module.admin
+  parent: system.admin_config
+  title: UAGC
+
+uagc_module.unsent_submissions_page:
+  title: 'Unsent submissions list page'
+  description: 'List of unsent submissions to LFS.'
+  parent: uagc_module.admin
+  route_name: uagc_module.unsent_submissions_list_page
+  weight: 100
+
+uagc_module.data_export:
+  title: 'Search & Export Data'
+  description: 'Search and export pages by a specific criteria.'
+  parent: uagc_module.admin
+  route_name: uagc_module.data_export
+  weight: 50
+
+uagc_module.chat_settings:
+  title: Chat settings
+  parent: system.admin_config_system
+  route_name: uagc_module.chat_settings
+  weight: 10
+
+uagc_module.modal_rfi:
+  title: Modal RFI
+  parent: system.admin_config_system
+  route_name: uagc_module.modal_rfi
+  weight: 10

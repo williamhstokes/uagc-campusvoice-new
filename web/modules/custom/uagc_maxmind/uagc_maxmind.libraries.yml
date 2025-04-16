@@ -1,0 +1,6 @@
+# Custom module library for general purposes.
+uagc_maxmind:
+  js:
+    js/uagc-maxmind.js: {}
+  dependencies:
+    - core/drupalSettings

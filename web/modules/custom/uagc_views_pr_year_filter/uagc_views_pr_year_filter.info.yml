@@ -1,0 +1,5 @@
+name: UAGC Views Filter By Year
+description: "Filter Press Releases By Year"
+type: module
+package: UAGC
+core_version_requirement: ^9 || ^10
