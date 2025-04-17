@@ -16,7 +16,8 @@
 # Ignore SimpleTest multi-site environment.
 /web/sites/simpletest
 
-
+salt.txt
+phpcs.xml.dist
 # Ignore custom modules managed by Composer.
 #
 # When a development team creates one or more custom modules that
