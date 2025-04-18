@@ -289,11 +289,11 @@
         "post-update-cmd": [
           "DrupalProject\\composer\\ScriptHandler::createRequiredFiles"
         ],
-        "clear-permissions" : "chmod u+w docroot/sites/default",
+        "clear-permissions" : "chmod u+w web/sites/default",
         "clear-vendor": [
             "rm -rf vendor/",
-            "rm -rf docroot/core/",
-            "rm -rf docroot/modules/contrib/"
+            "rm -rf web/core/",
+            "rm -rf web/modules/contrib/"
         ],
         "post-drupal-scaffold-cmd": [
           "echo '** -text diff' >> vendor/google/.gitattributes"
@@ -305,12 +305,12 @@
             "drupal/core": "-p2"
         },
         "installer-paths": {
-          "docroot/core": ["type:drupal-core"],
-          "docroot/modules/contrib/{$name}": ["type:drupal-module"],
-          "docroot/profiles/contrib/{$name}": ["type:drupal-profile"],
-          "docroot/themes/{$name}": ["type:drupal-theme", "type:drupal-custom-theme"],
+          "web/core": ["type:drupal-core"],
+          "web/modules/contrib/{$name}": ["type:drupal-module"],
+          "web/profiles/contrib/{$name}": ["type:drupal-profile"],
+          "web/themes/{$name}": ["type:drupal-theme", "type:drupal-custom-theme"],
           "drush/contrib/{$name}": ["type:drupal-drush"],
-          "docroot/libraries/{$name}": [
+          "web/libraries/{$name}": [
             "type:drupal-library",
             "type:bower-asset",
             "type:npm-asset"
@@ -326,7 +326,7 @@
                 ".gitattributes": "../.gitattributes"
             },
             "locations": {
-                "web-root": "./docroot"
+                "web-root": "./web"
             },
           "file-mapping": {
             "sites/example.sites.php": false,
