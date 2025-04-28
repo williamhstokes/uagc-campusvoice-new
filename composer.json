@@ -349,8 +349,7 @@
             },
             "drupal/field_group": {
                 "2787179: Ensure visibility of invalid fields": "https://www.drupal.org/files/issues/2024-08-05/2787179-highlight-html5-validation-101.patch",
-                "2894351: Tabs with invalid input are not focused": "https://www.drupal.org/files/issues/2024-08-05/2894351-32.patch",
-                "2969051: HTML5 Validation Prevents Submission in Tabs": "https://www.drupal.org/files/issues/2023-04-24/2969051-99.patch"
+                "2894351: Tabs with invalid input are not focused": "https://www.drupal.org/files/issues/2024-08-05/2894351-32.patch"
             },
             "drupal/fullcalendar_view": {
                 "Fix render delay": "patches/fullcalendar_code.patch",
@@ -367,10 +366,7 @@
             },
             "drupal/simple_sitemap": {
                 "#3289654: Automated Drupal 10 compatibility fixes": "https://git.drupalcode.org/project/simple_sitemap/-/merge_requests/64.diff"
-            },
-            "drupal/rabbit_hole": {
-                "3375025: TypeError: array_map(): Argument #2": "https://www.drupal.org/files/issues/2023-07-17/3375025-2.patch"
-            },
+            },           
             "drupal/views_infinite_scroll": {
                 "2852080: Different item count for 1st and other pages": "https://git.drupalcode.org/project/views_infinite_scroll/-/merge_requests/21.diff"
             }
