@@ -96,3 +96,4 @@ phpcs.xml.dist
 
 # Ignore .env files as they are personal
 #/.env
+web/sites/default/services.yml
