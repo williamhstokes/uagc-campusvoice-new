@@ -32,7 +32,7 @@ jobs:
       run: |
         git remote add pantheon $pantheon_repo
         git push -f pantheon HEAD:master
-        terminus remote:drush $pantheon_site_name.dev cr
+        # terminus remote:drush $pantheon_site_name.dev cr
         # terminus remote:drush $pantheon_site_name.dev cim -y
         # terminus remote:drush $pantheon_site_name.dev cr
 #        commit_message=$(git log -1 --pretty=%B)
