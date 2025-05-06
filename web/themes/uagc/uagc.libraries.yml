@@ -343,6 +343,7 @@ story-rfi:
   css:
     theme:
       dist/scss/storyrfi.css: { }
+      dist/scss/custom.css: { }
 
   dependencies:
     - core/js-cookie

@@ -64,7 +64,7 @@ const paidTwoStep = {
     this.militaryRadios = this.form.querySelectorAll('input[type="radio"][name="are_you_a_member_of_the_military_"]');
     this.militaryMessage = this.form.querySelector('[id*="edit-military-validation-message"].js-form-type-processed-text');
 
-    this.hideElements([this.contactContainer, this.tcpaContainer, this.formInfo, this.preSubmit, this.submitButton, this.actionsContainer]);
+    this.hideElements([this.contactContainer, this.tcpaContainer, this.formInfo, this.preSubmit, this.submitButton, this.actionsContainer, this.militaryRadiosContainer]);
 
     this.state.classList.add('--grey-default');
     this.college.classList.add('--grey-default');
@@ -128,8 +128,8 @@ const paidTwoStep = {
 
     this.submitButton.value = 'Submit Request';
 
-    this.hideElements([this.informationContainer, this.nextButton, this.validateMessage]);
-    this.showElements([this.submitButton, this.disclaimer, this.tcpaContainer, this.actionsContainer]);
+    this.hideElements([this.informationContainer, this.nextButton, this.validateMessage, this.militaryMessage]);
+    this.showElements([this.submitButton, this.disclaimer, this.tcpaContainer, this.actionsContainer,this.militaryRadiosContainer]);
 
     this.preSubmit.style.display = '';
     this.formInfo.style.display = '';

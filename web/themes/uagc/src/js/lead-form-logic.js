@@ -403,7 +403,7 @@ const leadForm = {
       this.checkdegree();
 
     this.handleNursing();
-    this.handleMilitary();
+    // this.handleMilitary();
     this.populateInterestDropdown();
     this.college.dispatchEvent(new CustomEvent('selectGrayBackgroundTest'));
     this.degree.dispatchEvent(new CustomEvent('selectGrayBackgroundTest'));

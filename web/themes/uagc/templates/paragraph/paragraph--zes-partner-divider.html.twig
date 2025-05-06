@@ -6,8 +6,10 @@
     paragraph.field_dark_blue_background.value == 1 ? '--dark-blue-background' : '',
   ]
 %}
-
-<div {{ attributes.addClass(paragraph_classes) }}>
+{%
+  set paragraph_id = paragraph.field_jumplink_label_ids.value ?: attributes.id
+%}
+<div {{ attributes.setAttribute('id', paragraph_id).addClass(paragraph_classes) }}>
     <div class="partner-divider__wrapper">
         <div class="partner-divider__red-line"></div>
 

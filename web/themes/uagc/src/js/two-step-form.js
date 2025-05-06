@@ -125,7 +125,8 @@ function nonPaidTwoStep() {
       this.hideElements([
         this.contactContainer,
         this.tcpaContainer,
-        this.internationalTranscripts
+        this.internationalTranscripts,
+        this.militaryRadiosContainer
       ]);
 
       this.state && this.state.classList.add('--grey-default');
@@ -284,7 +285,7 @@ function nonPaidTwoStep() {
         this.nextButton.innerHTML = '<span>Next</span> | Step ' + this.currentStep + ' of ' + this.steps.length;
       }
       else {
-        this.hideElements([this.nextButton]);
+        this.hideElements([this.nextButton,this.militaryMessage]);
       }
       if (this.statusLabel) {
         this.statusLabel.innerHTML = 'Step ' + this.currentStep + ' of ' + + this.steps.length;
@@ -298,10 +299,11 @@ function nonPaidTwoStep() {
           this.submitButton,
           this.disclaimer,
           this.tcpaContainer,
-          this.internationalTranscripts
+          this.internationalTranscripts,
+          this.militaryRadiosContainer
         ]);
         this.submitButton.setAttribute('disabled', 'disabled');
-
+        this.militaryRadiosContainer.style.display = 'flex';
         this.contactContainer.style.display = 'flex';
 
         this.tcpaContainer.style.display = 'flex';

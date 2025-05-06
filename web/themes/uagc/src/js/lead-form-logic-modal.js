@@ -50,7 +50,6 @@ const leadFormModal = {
 
     this.degreeContainer = this.degree ? this.degree.closest('.js-form-item') : null;
 
-    this.hideElements([this.degreeContainer]);
 
     this.nursingRadiosContainer = this.form.querySelector('fieldset[data-drupal-selector="edit-registerednurse"]');
     this.nursingRadios = this.form.querySelectorAll('input[type="radio"][name="registerednurse"]');
@@ -62,6 +61,8 @@ const leadFormModal = {
 
     this.nursingMessage && (this.nursingMessage.style.display = 'none');
     this.nursingRadiosContainer && (this.nursingRadiosContainer.style.display = 'none');
+
+    this.hideElements([this.degreeContainer,this.militaryMessage ]);
 
     this.fixLabels();
 
@@ -125,7 +126,7 @@ const leadFormModal = {
       this.clearState();
       this.clearInterest();
       this.clearDegree();
-      this.handleMilitary();
+      // this.handleMilitary();
 
       this.defaultStateDropdown();
 
@@ -394,7 +395,7 @@ const leadFormModal = {
     this.clearInterest();
     this.clearDegree();
     this.handleNursing();
-    this.handleMilitary();
+    // this.handleMilitary();
     this.populateInterestDropdown();
     this.hideElements(this.degreeContainer);
   },

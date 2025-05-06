@@ -81,7 +81,8 @@ const twoStepForm = {
       this.degree ? this.degree.closest('.js-form-item') : null,
       this.contactContainer,
       this.tcpaContainer,
-      this.internationalTranscripts
+      this.internationalTranscripts,
+      this.militaryRadiosContainer
     ];
     this.hideElements(elementToHide);
 
@@ -233,8 +234,9 @@ const twoStepForm = {
     evt.stopPropagation();
     evt.preventDefault();
 
-    this.hideElements([this.informationContainer, this.nextButton]);
+    this.hideElements([this.informationContainer, this.nextButton,this.militaryMessage]);
     this.showElements([this.submitButton, this.disclaimer]);
+    this.militaryRadiosContainer.style.display = 'flex';
     this.contactContainer.style.display = '';
 
     this.tcpaContainer.style.display = 'flex';

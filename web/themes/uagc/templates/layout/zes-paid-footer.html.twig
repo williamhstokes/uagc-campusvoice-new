@@ -1,8 +1,14 @@
 {{attach_library('uagc/zes-old-footer')}}
 
 <footer class="paid-footer --mobile-height">
-  <p class="p-medium">The <a href="/" class="paid-footer__link">University of Arizona Global Campus</a>, 180 South Arizona Avenue, Suite #301 Chandler, AZ 85225</p>
-  <p class="p-medium"><a href="/privacy-policy" class="paid-footer__link">Privacy Policy</a> | <a href="/terms-and-conditions" class="paid-footer__link">Terms and Conditions</a> | <a href="/do-not-sell" class="paid-footer__link">Do not sell my information</a> | Forbes School of Business and Technology® is used under license. </p>
+  <p class="p-medium p-medium-custom">The <a href="/" class="paid-footer__link">University of Arizona Global Campus</a>, 180 South Arizona Avenue, Suite #301 Chandler, AZ 85225</p>
+  <div class="site-footer__bottom-non sms-custom-x" id="smstc">
+  <div class="site-footer__bottom-non-title sms-custom-t">{{ 'SMS Terms and Conditions'|t }}</div>
+    <div class="site-footer__bottom-non-content sms-custom-x">
+      {{ drupal_entity('block_content', '81') }}
+    </div>
+</div>
+  <p class="p-medium p-medium-custom"><a href="/privacy-policy" class="paid-footer__link">Privacy Policy</a> | <a href="/terms-and-conditions" class="paid-footer__link">Terms and Conditions</a> | <a href="/do-not-sell" class="paid-footer__link">Do not sell my information</a> | Forbes School of Business and Technology® is used under license. </p>
 
   {% if page.footer %}
     {{ page.footer }}
