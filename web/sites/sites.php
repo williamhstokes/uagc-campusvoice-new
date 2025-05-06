@@ -20,8 +20,7 @@ $sitesDomainsMap = [
     'china-dev.uagc.edu',
     'china-stg.uagc.edu',
     'china-prod.uagc.edu',
-    'china.uagc.edu',
-    'dev-uagc-portal.pantheonsite.io',
+    'china.uagc.edu',        
   ],
   'journalism' => [
     'journalism.uagc.docksal.site',
@@ -31,6 +30,7 @@ $sitesDomainsMap = [
     'journalism-stg.uagc.edu',
     'journalism-prod.uagc.edu',
     'journalism.uagc.edu',
+    'dev-uagc-portal.pantheonsite.io',
     'dev.globalcampusvoice.com',
     'stg.globalcampusvoice.com',
     'globalcampusvoice.com',
