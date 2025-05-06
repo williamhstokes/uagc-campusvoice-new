@@ -1,10 +1,4 @@
 <?php
-
-/**
- * Load services definition file.
- */
-$settings['container_yamls'][] = __DIR__ . '/services.yml';
-
 /**
  * Include the Pantheon-specific settings file.
  *
@@ -24,17 +18,19 @@ include __DIR__ . "/settings.pantheon.php";
  * https://www.drupal.org/project/drupal/issues/3091285
  */
 // $settings['skip_permissions_hardening'] = TRUE;
-
+/**
+ * Load services definition file.
+ */
+// $settings['container_yamls'][] = __DIR__ . '/services.yml';
 /**
  * If there is a local settings file, then include it
  */
+$settings['hash_salt'] = 'T1FhuQjrpyGr_srE6orTRYy7M1fqtkdEbnNMpA_Nig-CBmMjNSDURpfIacT4fNAXCxpjC-nreA';
+$databases['default']['default']['prefix'] = 'china_';
+
+//  $config['system.logging']['error_level'] = 'verbose';
 
 $local_settings = __DIR__ . "/settings.local.php";
 if (file_exists($local_settings)) {
   include $local_settings;
 }
-
-$config['system.logging']['error_level'] = 'verbose';
-error_reporting(E_ALL);
-ini_set('display_errors', TRUE);
-ini_set('display_startup_errors', TRUE);
