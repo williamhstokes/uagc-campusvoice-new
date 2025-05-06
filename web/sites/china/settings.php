@@ -28,6 +28,10 @@ include __DIR__ . "/settings.pantheon.php";
 $settings['hash_salt'] = 'T1FhuQjrpyGr_srE6orTRYy7M1fqtkdEbnNMpA_Nig-CBmMjNSDURpfIacT4fNAXCxpjC-nreA';
 $databases['default']['default']['prefix'] = 'china_';
 
+$settings['file_private_path'] = 'sites/default/files/china/files-private';
+$settings['file_public_path'] = 'sites/default/files/china/files';
+
+
 //  $config['system.logging']['error_level'] = 'verbose';
 
 $local_settings = __DIR__ . "/settings.local.php";

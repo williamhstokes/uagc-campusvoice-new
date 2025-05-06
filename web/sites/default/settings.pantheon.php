@@ -47,8 +47,6 @@ if (file_exists($pantheon_services_file)) {
  * environment, but may be exposed if you migrate your site to
  * another environment.
  */
-$settings['file_private_path'] = 'sites/default/files/default/files-private';
-$settings['file_public_path'] = 'sites/default/files/default/files';
 
 
 // Check to see if we are serving an installer page.
