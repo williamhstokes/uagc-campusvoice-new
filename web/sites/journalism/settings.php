@@ -26,7 +26,7 @@ include __DIR__ . "/settings.pantheon.php";
  * If there is a local settings file, then include it
  */
 $settings['hash_salt'] = 'T1FhuQjrpyGr_srE6orTRYy7M1fqtkdEbnNMpA_Nig-CBmMjNSDURpfIacT4fNAXCxpjC-nreA';
-$databases['default']['default']['prefix'] = 'journalism_';
+// $databases['default']['default']['prefix'] = 'journalism_';
 $settings['file_private_path'] = 'sites/default/files/journalism/files-private';
 $settings['file_public_path'] = 'sites/default/files/journalism/files';
 //  $config['system.logging']['error_level'] = 'verbose';
