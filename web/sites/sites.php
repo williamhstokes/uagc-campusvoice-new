@@ -36,7 +36,8 @@ $sitesDomainsMap = [
     'globalcampusvoice.com',
     'dev-global-campus-voice-portal.pantheonsite.io',
     'dev-uagc-campusvoice-new.pantheonsite.io',
-    'test-uagc-campusvoice-new.pantheonsite.io'
+    'test-uagc-campusvoice-new.pantheonsite.io',
+    'live-uagc-campusvoice-new.pantheonsite.io'
   ],
 ];
 
