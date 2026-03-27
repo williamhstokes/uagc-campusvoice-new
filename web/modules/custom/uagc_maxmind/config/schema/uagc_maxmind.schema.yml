@@ -1,8 +1,0 @@
-# Schema for the configuration files of the uagc_maxmind module.
-uagc_maxmind.settings:
-  type: config_object
-  label: 'uagc_maxmind settings'
-  mapping:
-    geolite2_key:
-      type: string
-      label: 'geolite2 key'

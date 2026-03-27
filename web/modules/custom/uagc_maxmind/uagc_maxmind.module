@@ -1,8 +1,0 @@
-<?php
-
-/**
- * Implements template_preprocess_page().
- */
-function uagc_maxmind_preprocess_page(&$variables) {
-  $variables['#attached']['library'][] = 'uagc_maxmind/uagc_maxmind';
-}

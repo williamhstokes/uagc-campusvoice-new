@@ -1,8 +1,0 @@
-uuid: b231e220-3806-459b-8763-0b84b6a5dec4
-langcode: en
-status: true
-dependencies: {  }
-id: catalog-sidebar-accessibility
-label: 'Catalog Sidebar Accessibility'
-description: ''
-locked: false

@@ -1,8 +1,0 @@
-uuid: a176fb9a-0d2f-43b2-bfcc-a31b8c5619c2
-langcode: en
-status: true
-dependencies: {  }
-id: commencement-submenu
-label: 'Commencement Submenu'
-description: ''
-locked: false

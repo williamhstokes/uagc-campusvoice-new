@@ -1,8 +1,0 @@
-uuid: 7ebbe291-f58f-4539-ba98-ac272da488fc
-langcode: en
-status: true
-dependencies: {  }
-id: footer-stacked-nav-top
-label: 'Footer Stacked Nav Top'
-description: ''
-locked: false

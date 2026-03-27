@@ -1,6 +1,0 @@
-uagc_maxmind.settings_form:
-  title: 'MaxMind Settings'
-  description: 'Configure MaxMind DB.'
-  parent: system.admin_config_system
-  route_name: uagc_maxmind.settings_form
-  weight: 10

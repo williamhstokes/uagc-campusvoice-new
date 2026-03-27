@@ -1,8 +1,0 @@
-uuid: e9c584e5-f67e-4054-a26f-55ab066637d2
-langcode: en
-status: true
-dependencies: {  }
-id: catalog-sidebar-undergraduate-pr
-label: 'Catalog Sidebar Undergraduate Programs'
-description: ''
-locked: false

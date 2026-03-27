@@ -1,5 +1,0 @@
-name: UAGC Blog Audio
-type: module
-description: UAGC Blog Audio
-core_version_requirement: ^9 || ^10
-package: UAGC

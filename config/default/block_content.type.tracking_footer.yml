@@ -1,8 +1,0 @@
-uuid: dac00237-92fd-4b47-b324-35dcdb37bcba
-langcode: en
-status: true
-dependencies: {  }
-id: tracking_footer
-label: 'Tracking Footer'
-revision: false
-description: ''

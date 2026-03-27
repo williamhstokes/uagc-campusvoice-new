@@ -1,7 +1,0 @@
-name: UAGC Sitemaps
-type: module
-description: Sitemap logic handler.
-core_version_requirement: ^9 || ^10
-package: UAGC
-
-

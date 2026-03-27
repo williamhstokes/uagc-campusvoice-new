@@ -1,8 +1,0 @@
-uuid: 298d86b5-cb01-4c0b-9093-95418c208d20
-langcode: en
-status: true
-dependencies: {  }
-id: catalog-sidebar-doctoral-program
-label: 'Catalog Sidebar Doctoral Programs'
-description: ''
-locked: false

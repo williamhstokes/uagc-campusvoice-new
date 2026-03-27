@@ -1,8 +1,0 @@
-uuid: 57ac669d-5af1-4e84-b931-64361a985128
-langcode: en
-status: true
-dependencies: {  }
-id: catalog_autocomplete_search
-label: 'Catalog Autocomplete Search'
-revision: false
-description: ''

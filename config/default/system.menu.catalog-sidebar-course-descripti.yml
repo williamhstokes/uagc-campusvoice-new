@@ -1,8 +1,0 @@
-uuid: 07dcfd32-b1dd-47cc-b60c-e66884185115
-langcode: en
-status: true
-dependencies: {  }
-id: catalog-sidebar-course-descripti
-label: 'Catalog Sidebar Course Description'
-description: ''
-locked: false

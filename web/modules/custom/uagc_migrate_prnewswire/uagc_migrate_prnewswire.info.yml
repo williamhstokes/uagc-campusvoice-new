@@ -1,9 +1,0 @@
-name: UAGC Migrate PR NewsWire
-description: "Import PR NewsWire content"
-type: module
-package: UAGC
-core_version_requirement: ^9 || ^10
-dependencies:
-  - drupal:migrate
-  - migrate_plus:migrate_plus
-  - migrate_tools:migrate_tools

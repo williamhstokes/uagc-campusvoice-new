@@ -1,9 +1,0 @@
-uuid: 42725ed4-6c6e-4bf4-a6a8-0d6916bebdee
-langcode: en
-status: true
-dependencies: {  }
-name: 'Learn More Background'
-vid: learn_more_background
-description: null
-weight: 0
-new_revision: false

@@ -1,9 +1,0 @@
-uuid: f50694e3-e139-4a90-93cd-720005ac8868
-langcode: en
-status: true
-dependencies: {  }
-name: College
-vid: college
-description: null
-weight: 0
-new_revision: false

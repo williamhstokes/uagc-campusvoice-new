@@ -1,8 +1,0 @@
-uuid: 8bc44aef-48b1-4a2c-8039-0c5bc572c5fb
-langcode: en
-status: true
-dependencies: {  }
-id: footer-legal-links
-label: 'Footer Legal Links'
-description: ''
-locked: false

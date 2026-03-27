@@ -1,9 +1,0 @@
-uuid: cb00e81a-82ea-4f23-a810-4b5fa704b9c5
-langcode: en
-status: true
-dependencies: {  }
-id: taxonomy_term_interest
-label: 'Taxonomy Term Interest'
-category: ''
-likert: false
-options: ''

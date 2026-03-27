@@ -1,8 +1,0 @@
-uuid: 017ec94e-7f84-4aea-9243-e35153fb04cb
-langcode: en
-status: true
-dependencies: {  }
-id: catalog-sidebar-certificates
-label: 'Catalog Sidebar Certificates'
-description: ''
-locked: false

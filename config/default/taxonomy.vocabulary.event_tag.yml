@@ -1,9 +1,0 @@
-uuid: c86f0b1d-9c51-4592-8f62-0668aede7339
-langcode: en
-status: true
-dependencies: {  }
-name: 'Event Tag'
-vid: event_tag
-description: null
-weight: 0
-new_revision: false

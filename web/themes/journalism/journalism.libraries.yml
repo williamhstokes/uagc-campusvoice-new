@@ -1,7 +1,0 @@
-global:
-  version: VERSION
-  css:
-    theme:
-      dist/scss/styles.css: { }
-  js:
-    /themes/uagc/src/js/main-nav.js: { }

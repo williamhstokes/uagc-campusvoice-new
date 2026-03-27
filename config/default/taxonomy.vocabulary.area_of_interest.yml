@@ -1,9 +1,0 @@
-uuid: 2506a5d4-ca08-4877-a374-6a4a373e7cfa
-langcode: en
-status: true
-dependencies: {  }
-name: 'Area of Interest'
-vid: area_of_interest
-description: null
-weight: 0
-new_revision: false

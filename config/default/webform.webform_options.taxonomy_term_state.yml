@@ -1,9 +1,0 @@
-uuid: 7da79c93-bdc0-4c94-b36a-b8a27b6333a4
-langcode: en
-status: true
-dependencies: {  }
-id: taxonomy_term_state
-label: 'Taxonomy Term State'
-category: ''
-likert: false
-options: ''

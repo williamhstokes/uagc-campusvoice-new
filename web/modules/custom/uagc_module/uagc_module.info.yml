@@ -1,5 +1,0 @@
-name: UAGC
-type: module
-description: General Site Basics
-core_version_requirement: ^9 || ^10
-package: UAGC

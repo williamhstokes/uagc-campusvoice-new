@@ -1,8 +1,0 @@
-uuid: 287dfbf1-8c36-41e0-abe4-1eb66bed5839
-langcode: en
-status: true
-dependencies: {  }
-id: top-utility-menu
-label: 'Top Utility Menu'
-description: ''
-locked: false

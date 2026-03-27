@@ -1,9 +1,0 @@
-uuid: 88c2834e-3246-4d1c-bfd9-f1bf31c3c2c9
-langcode: zh-hant
-status: true
-dependencies: {  }
-id: zh-hant
-label: Chinese
-direction: ltr
-weight: 1
-locked: false
